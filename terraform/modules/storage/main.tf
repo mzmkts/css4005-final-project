@@ -129,7 +129,7 @@ resource "google_storage_bucket_iam_member" "db_reads_backups" {
 
   condition {
     title      = "backups-prefix-only-read"
-    expression = "resource.name.startsWith(\"projects/_/buckets/${google_storage_bucket.ops.name}/objects/backups/\")"
+    expression = "resource.name.startsWith(\"projects/_/buckets/${google_storage_bucket.ops.name}/objects/backups/\") || api.getAttribute(\"storage.googleapis.com/objectListPrefix\", \"\").startsWith(\"backups/\")"
   }
 }
 

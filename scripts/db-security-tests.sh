@@ -6,9 +6,11 @@ RW_PW=$(gcloud secrets versions access latest --secret="$PREFIX-db-app-rw")
 RO_PW=$(gcloud secrets versions access latest --secret="$PREFIX-db-app-ro")
 echo "### grants";            vm "$DB_PRIMARY" "$ZONE_A" "sudo mysql -e \"SHOW GRANTS FOR 'app_rw'@'10.88.10.%'; SHOW GRANTS FOR 'app_ro'@'10.88.10.%'; SHOW GRANTS FOR 'admin'@'localhost';\""
 echo "### app_ro: INSERT must be DENIED (run from a k3s node, the only allowed source)"
-vm "$SERVER" "$ZONE_A" "sudo apt-get install -y -q mysql-client >/dev/null 2>&1; MYSQL_PWD='$RO_PW' mysql -h db.$PREFIX.internal -u app_ro campus -e \"INSERT INTO items(title,description) VALUES('x','y')\"" || echo "(denied as expected)"
+R=$(vm "$SERVER" "$ZONE_A" "sudo apt-get install -y -q default-mysql-client >/dev/null 2>&1; MYSQL_PWD='$RO_PW' mysql -h db.$PREFIX.internal -u app_ro campus -e \"INSERT INTO items(title,description) VALUES('x','y')\" 2>&1" 2>&1); echo "$R" | grep -v -e WARNING -e NumPy -e tunnel -e '^$'
+echo "$R" | grep -q "denied" && echo "(denied as expected)" || echo "!! NOT DENIED or test error - check output above"
 echo "### app_rw: DROP DATABASE must be DENIED"
-vm "$SERVER" "$ZONE_A" "MYSQL_PWD='$RW_PW' mysql -h db.$PREFIX.internal -u app_rw -e 'DROP DATABASE campus'" || echo "(denied as expected)"
+R=$(vm "$SERVER" "$ZONE_A" "MYSQL_PWD='$RW_PW' mysql -h db.$PREFIX.internal -u app_rw -e 'DROP DATABASE campus' 2>&1" 2>&1); echo "$R" | grep -v -e WARNING -e NumPy -e tunnel -e '^$'
+echo "$R" | grep -q "denied" && echo "(denied as expected)" || echo "!! NOT DENIED or test error - check output above"
 echo "### weak password must be REJECTED by validate_password (min length 15 + symbol)"
 vm "$DB_PRIMARY" "$ZONE_A" "sudo mysql -e \"SET sql_log_bin=0; CREATE USER 'weak1'@'localhost' IDENTIFIED BY 'short1'\"" || echo "(rejected: too short)"
 vm "$DB_PRIMARY" "$ZONE_A" "sudo mysql -e \"SET sql_log_bin=0; CREATE USER 'weak2'@'localhost' IDENTIFIED BY 'LongEnoughButNoSymbol1'\"" || echo "(rejected: no symbol)"
