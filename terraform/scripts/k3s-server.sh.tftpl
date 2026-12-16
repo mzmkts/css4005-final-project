@@ -39,6 +39,7 @@ unset K3S_TOKEN
 export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
 for i in $(seq 1 60); do kubectl get nodes >/dev/null 2>&1 && break; sleep 5; done
 
+mkdir -p /var/lib/rancher/k3s/server/manifests
 # ---- Traefik as NodePort 30080: the cloud HTTP(S) LB forwards to this port on every agent
 cat > /var/lib/rancher/k3s/server/manifests/traefik-config.yaml <<EOT
 apiVersion: helm.cattle.io/v1

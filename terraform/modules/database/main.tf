@@ -125,6 +125,12 @@ resource "google_compute_instance_from_template" "db" {
 
   # the replica waits for the primary (startup script), so create the primary first
   depends_on = [google_compute_disk_resource_policy_attachment.snap]
+
+  # Stateful nodes are never replaced automatically: a changed startup script/template must
+  # not recreate a running database. Roll out changes deliberately (or via the DR runbook).
+  lifecycle {
+    ignore_changes = [source_instance_template]
+  }
 }
 
 ############################################
