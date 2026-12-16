@@ -4,8 +4,8 @@ locals {
   #   steady          -> target tracking with a modest target, long cool-down
   #   scheduled-peaks -> same target tracking, plus scheduled min-size actions (add in the autoscaler below)
   scaling = {
-    spiky           = { cpu_target = 0.60, cooldown = 60, scale_in_window = 300, scale_in_max = 1 }
-    steady          = { cpu_target = 0.70, cooldown = 120, scale_in_window = 600, scale_in_max = 1 }
+    spiky             = { cpu_target = 0.60, cooldown = 60, scale_in_window = 300, scale_in_max = 1 }
+    steady            = { cpu_target = 0.70, cooldown = 120, scale_in_window = 600, scale_in_max = 1 }
     "scheduled-peaks" = { cpu_target = 0.65, cooldown = 90, scale_in_window = 600, scale_in_max = 1 }
   }
   scale = local.scaling[var.traffic_pattern]
@@ -168,11 +168,11 @@ resource "google_compute_region_instance_group_manager" "agents" {
   }
 
   update_policy {
-    type                           = "PROACTIVE"
-    minimal_action                 = "REPLACE"
-    max_surge_fixed                = 3 # >= number of zones
-    max_unavailable_fixed          = 0
-    replacement_method             = "SUBSTITUTE"
+    type                  = "PROACTIVE"
+    minimal_action        = "REPLACE"
+    max_surge_fixed       = 3 # >= number of zones
+    max_unavailable_fixed = 0
+    replacement_method    = "SUBSTITUTE"
   }
 
   depends_on = [google_compute_instance_from_template.server]
