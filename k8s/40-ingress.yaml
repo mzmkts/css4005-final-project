@@ -1,0 +1,21 @@
+# Path: Internet -> Cloud HTTPS LB (443) -> NodePort 30080 on every agent -> Traefik -> this Ingress -> Service -> pods.
+# No host rule on purpose: the LB health check (/readyz) and requests by IP must match.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: course-feedback
+  namespace: app
+  labels:
+    project: ci-s23069584-6519
+spec:
+  ingressClassName: traefik
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: course-feedback
+                port:
+                  name: http

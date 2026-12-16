@@ -1,0 +1,36 @@
+# Manual rollback to the previous ReplicaSet (kubectl rollout undo) or to a given image tag (git SHA).
+name: rollback
+
+on:
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: "git SHA to roll back to (empty = previous revision)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.CI_SERVICE_ACCOUNT }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - run: |
+          if [ -n "${{ inputs.sha }}" ]; then
+            IMAGE="${{ vars.GCP_REGION }}-docker.pkg.dev/${{ vars.GCP_PROJECT_ID }}/ci-s23069584-6519-repo/course-feedback:${{ inputs.sha }}"
+            CMD="sudo kubectl -n app set image deployment/course-feedback app=$IMAGE"
+          else
+            CMD="sudo kubectl -n app rollout undo deployment/course-feedback"
+          fi
+          gcloud compute ssh "${{ vars.K3S_SERVER }}" --zone "${{ vars.K3S_ZONE }}" --tunnel-through-iap --quiet --command "
+            set -e
+            $CMD
+            sudo kubectl -n app rollout status deployment/course-feedback --timeout=240s
+            sudo kubectl -n app rollout history deployment/course-feedback"

@@ -1,0 +1,20 @@
+# Non-secret configuration. $VARS are filled by envsubst at deploy time (see terraform/scripts/k3s-server.sh.tftpl
+# and .github/workflows/ci.yml). DB_URL keeps the literal ${DB_PASSWORD}: the app substitutes it from DB_PASSWORD_FILE.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: app
+  labels:
+    project: ci-s23069584-6519
+data:
+  APP_NAME: "${APP_NAME}"
+  APP_OWNER: "${APP_OWNER}"
+  DB_URL: "${DB_URL}"
+  STORAGE_BACKEND: "gcs"
+  BUCKET: "${FILES_BUCKET}"
+  LOG_LEVEL: "INFO"
+  LOG_FORMAT: "json"
+  PASSWORD_MIN_LENGTH: "${PASSWORD_MIN_LENGTH}"
+  PASSWORD_REQUIRE_SYMBOL: "${PASSWORD_REQUIRE_SYMBOL}"
+  SIGNED_URL_TTL: "300"

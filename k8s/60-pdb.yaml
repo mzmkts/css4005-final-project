@@ -1,0 +1,12 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: course-feedback
+  namespace: app
+  labels:
+    project: ci-s23069584-6519
+spec:
+  minAvailable: 1 # kubectl drain must never take the last pod
+  selector:
+    matchLabels:
+      app: course-feedback

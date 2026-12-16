@@ -64,6 +64,24 @@ class GCSStorage:
         except Exception:
             return False
 
+    def signed_url(self, key: str, filename: str, ttl: int) -> str:
+        """V4 signed URL created with the VM service account (IAM signBlob, no key file)."""
+        import datetime
+
+        import google.auth
+        from google.auth.transport import requests as google_requests
+
+        creds, _ = google.auth.default()
+        creds.refresh(google_requests.Request())
+        return self.bucket.blob(key).generate_signed_url(
+            version="v4",
+            expiration=datetime.timedelta(seconds=ttl),
+            method="GET",
+            service_account_email=creds.service_account_email,
+            access_token=creds.token,
+            response_disposition=f'attachment; filename="{filename}"',
+        )
+
 
 def make_storage(backend: str, bucket: str):
     return {"local": LocalStorage, "s3": S3Storage, "gcs": GCSStorage}[backend](bucket)

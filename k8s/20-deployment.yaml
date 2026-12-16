@@ -1,0 +1,107 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: course-feedback
+  namespace: app
+  labels:
+    app: course-feedback
+    project: ci-s23069584-6519
+spec:
+  replicas: 2
+  revisionHistoryLimit: 10 # kubectl rollout undo needs history
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0 # zero failed requests during a rollout
+      maxSurge: 1
+  selector:
+    matchLabels:
+      app: course-feedback
+  template:
+    metadata:
+      labels:
+        app: course-feedback
+        project: ci-s23069584-6519
+    spec:
+      terminationGracePeriodSeconds: 30
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      # spread over both zones (node label topology.kubernetes.io/zone is set by the k3s startup scripts)
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: topology.kubernetes.io/zone
+          whenUnsatisfiable: ScheduleAnyway # soft: a zone drain must still be able to reschedule everything into the surviving zone
+          labelSelector:
+            matchLabels:
+              app: course-feedback
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app: course-feedback
+      containers:
+        - name: app
+          image: ${IMAGE}
+          imagePullPolicy: IfNotPresent # tags are immutable (git SHA)
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: app-config
+          env:
+            - name: DB_PASSWORD_FILE # secrets are read from files, never from env values
+              value: /secrets/DB_PASSWORD
+            - name: SECRET_KEY_FILE
+              value: /secrets/SECRET_KEY
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            failureThreshold: 3
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 2
+          startupProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            periodSeconds: 3
+            failureThreshold: 30
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: secrets
+              mountPath: /secrets
+              readOnly: true
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: secrets
+          secret:
+            secretName: app-secrets # created at boot from Secret Manager
+            defaultMode: 0440
+        - name: tmp
+          emptyDir: {}

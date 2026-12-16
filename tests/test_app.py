@@ -86,3 +86,29 @@ def test_secrets_from_files(tmp_path, monkeypatch):
     assert s.secret_key == GOOD_KEY
     assert s.db_url == "postgresql+psycopg://app_rw:p%40ss%2Fword@db:5432/campus"
     assert s.db_engine == "postgresql"
+
+
+# --- variant password policy: min length 15, symbol required -----------------
+VARIANT_MIN_LENGTH = 15
+
+
+def test_variant_policy_rejects_weak_passwords():
+    for weak in ["Short1!", "NoSymbolButLongPassw0rd", "alllowercaselongpassword!", "Password123456789"]:
+        assert check_password(weak, VARIANT_MIN_LENGTH, True)["ok"] is False, weak
+
+
+def test_variant_policy_accepts_strong_password():
+    assert check_password("Str0ng!Passw0rd#2026", VARIANT_MIN_LENGTH, True)["ok"] is True
+
+
+def test_check_password_endpoint_uses_variant_env(tmp_path, monkeypatch):
+    monkeypatch.setenv("SECRET_KEY", GOOD_KEY)
+    monkeypatch.setenv("DB_URL", "sqlite://")
+    monkeypatch.setenv("STORAGE_BACKEND", "local")
+    monkeypatch.setenv("BUCKET", str(tmp_path / "uploads"))
+    monkeypatch.setenv("PASSWORD_MIN_LENGTH", "15")
+    monkeypatch.setenv("PASSWORD_REQUIRE_SYMBOL", "true")
+    with TestClient(create_app()) as c:
+        weak = c.post("/api/admin/check-password", json={"password": "Abcdefgh1!xyz"}).json()
+        assert weak["ok"] is False and weak["min_length"] == 15
+        assert c.post("/api/admin/check-password", json={"password": "Str0ng!Passw0rd#2026"}).json()["ok"] is True

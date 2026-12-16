@@ -1,0 +1,65 @@
+#!/bin/bash
+# k3s AGENT -- startup script of the autoscaled instance template (MIG, 2 zones).
+# Joins the cluster at boot; the join token is read from Secret Manager (never hard-coded).
+# Rendered by Terraform templatefile(): shell variables use $VAR (no braces) on purpose.
+set -euo pipefail
+exec > >(tee -a /var/log/ci-startup.log) 2>&1
+
+PREFIX="${prefix}"
+PROJECT="${project_id}"
+SERVER_IP="${server_ip}"
+K3S_VERSION="${k3s_version}"
+MARK=/var/lib/ci-bootstrap.done
+[ -f "$MARK" ] && { echo "already bootstrapped"; exit 0; }
+
+export DEBIAN_FRONTEND=noninteractive
+apt-get update -y
+apt-get install -y jq curl ca-certificates unattended-upgrades
+cat > /etc/apt/apt.conf.d/20auto-upgrades <<EOT
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Unattended-Upgrade "1";
+EOT
+
+META=http://metadata.google.internal/computeMetadata/v1
+token() { curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token; }
+secret() { curl -sf -H "Authorization: Bearer $(token)" "https://secretmanager.googleapis.com/v1/projects/$PROJECT/secrets/$PREFIX-$1/versions/latest:access" | jq -r .payload.data | base64 -d; }
+ZONE=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/zone | awk -F/ '{print $NF}')
+
+# wait for the control plane
+for i in $(seq 1 90); do curl -sk --max-time 3 "https://$SERVER_IP:6443/ping" | grep -q pong && break; sleep 10; done
+
+K3S_TOKEN=$(secret k3s-token)
+curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION="$K3S_VERSION" K3S_URL="https://$SERVER_IP:6443" K3S_TOKEN="$K3S_TOKEN" sh -s - agent \
+  --node-label "topology.kubernetes.io/zone=$ZONE"
+unset K3S_TOKEN
+
+# ---- Ops Agent: node metrics + pod JSON logs -> Cloud Monitoring / Logging
+curl -sSf -o /tmp/add-ops-repo.sh https://dl.google.com/cloudagents/add-google-cloud-ops-agent-repo.sh
+bash /tmp/add-ops-repo.sh --also-install
+cat > /etc/google-cloud-ops-agent/config.yaml <<'EOT'
+logging:
+  receivers:
+    pods:
+      type: files
+      include_paths: [/var/log/pods/app_*/*/*.log]
+      record_log_file_path: true
+  processors:
+    parse_cri:
+      type: parse_regex
+      field: message
+      regex: '^(?<time>[^ ]+) (?<stream>stdout|stderr) (?<flag>[^ ]*) (?<log>.*)$'
+      time_key: time
+      time_format: '%Y-%m-%dT%H:%M:%S.%L%z'
+    parse_app_json:
+      type: parse_json
+      field: log
+  service:
+    pipelines:
+      pods:
+        receivers: [pods]
+        processors: [parse_cri, parse_app_json]
+EOT
+systemctl restart google-cloud-ops-agent
+
+touch "$MARK"
+echo "k3s agent bootstrap finished"

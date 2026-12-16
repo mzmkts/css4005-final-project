@@ -1,0 +1,186 @@
+#!/bin/bash
+# k3s SERVER (control plane + a worker) -- instance-template startup script.
+# Rendered by Terraform templatefile(): shell variables use $VAR (no braces) on purpose.
+# No keys or passwords here: secrets come from Secret Manager at boot.
+set -euo pipefail
+exec > >(tee -a /var/log/ci-startup.log) 2>&1
+
+PREFIX="${prefix}"
+PROJECT="${project_id}"
+REGION="${region}"
+OPS_BUCKET="${ops_bucket}"
+SERVER_IP="${server_ip}"
+K3S_VERSION="${k3s_version}"
+MARK=/var/lib/ci-bootstrap.done
+[ -f "$MARK" ] && { echo "already bootstrapped"; exit 0; }
+
+export DEBIAN_FRONTEND=noninteractive
+apt-get update -y
+apt-get install -y jq curl ca-certificates gettext-base unattended-upgrades
+cat > /etc/apt/apt.conf.d/20auto-upgrades <<EOT
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Unattended-Upgrade "1";
+EOT
+
+META=http://metadata.google.internal/computeMetadata/v1
+token() { curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token; }
+secret() { curl -sf -H "Authorization: Bearer $(token)" "https://secretmanager.googleapis.com/v1/projects/$PROJECT/secrets/$PREFIX-$1/versions/latest:access" | jq -r .payload.data | base64 -d; }
+ZONE=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/zone | awk -F/ '{print $NF}')
+
+# ---- k3s server: join token from the secret store, zone label for topology spreading
+K3S_TOKEN=$(secret k3s-token)
+curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION="$K3S_VERSION" K3S_TOKEN="$K3S_TOKEN" sh -s - server \
+  --disable servicelb \
+  --secrets-encryption \
+  --tls-san "$SERVER_IP" \
+  --node-label "topology.kubernetes.io/zone=$ZONE"
+unset K3S_TOKEN
+
+export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
+for i in $(seq 1 60); do kubectl get nodes >/dev/null 2>&1 && break; sleep 5; done
+
+# ---- Traefik as NodePort 30080: the cloud HTTP(S) LB forwards to this port on every agent
+cat > /var/lib/rancher/k3s/server/manifests/traefik-config.yaml <<EOT
+apiVersion: helm.cattle.io/v1
+kind: HelmChartConfig
+metadata:
+  name: traefik
+  namespace: kube-system
+spec:
+  valuesContent: |-
+    service:
+      type: NodePort
+    ports:
+      web:
+        nodePort: 30080
+      websecure:
+        nodePort: 30443
+    deployment:
+      replicas: 2
+EOT
+
+# ---- namespace + image pull secret (refreshed every 30 min from the node's SA token)
+kubectl create namespace app --dry-run=client -o yaml | kubectl apply -f -
+cat > /usr/local/bin/refresh-regcred.sh <<'EOS'
+#!/bin/bash
+set -euo pipefail
+export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
+META=http://metadata.google.internal/computeMetadata/v1
+REGION=$(cat /etc/ci-region)
+T=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token)
+kubectl -n app create secret docker-registry regcred --docker-server="$REGION-docker.pkg.dev" \
+  --docker-username=oauth2accesstoken --docker-password="$T" --dry-run=client -o yaml | kubectl apply -f -
+kubectl -n app patch serviceaccount default -p '{"imagePullSecrets":[{"name":"regcred"}]}'
+EOS
+chmod 0750 /usr/local/bin/refresh-regcred.sh
+echo "$REGION" > /etc/ci-region
+/usr/local/bin/refresh-regcred.sh
+cat > /etc/systemd/system/refresh-regcred.service <<EOT
+[Unit]
+Description=Refresh the Artifact Registry pull secret
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/refresh-regcred.sh
+EOT
+cat > /etc/systemd/system/refresh-regcred.timer <<EOT
+[Unit]
+Description=Refresh the pull secret every 30 minutes
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=30min
+[Install]
+WantedBy=timers.target
+EOT
+
+# ---- application Secret created from Secret Manager (never in git); mounted as files by the pods
+umask 077
+SECDIR=$(mktemp -d /dev/shm/appsecrets.XXXX)
+secret db-app-rw > "$SECDIR/DB_PASSWORD"
+secret secret-key > "$SECDIR/SECRET_KEY"
+kubectl -n app create secret generic app-secrets \
+  --from-file=DB_PASSWORD="$SECDIR/DB_PASSWORD" --from-file=SECRET_KEY="$SECDIR/SECRET_KEY" \
+  --dry-run=client -o yaml | kubectl apply -f -
+rm -rf "$SECDIR"
+umask 022
+
+# ---- manifests from the ops bucket (uploaded by Terraform), rendered with envsubst
+export IMAGE='${image}' APP_NAME='${app_name}' APP_OWNER='${app_owner}' FILES_BUCKET='${files_bucket}'
+export DB_URL='${db_url}' HPA_CPU='${hpa_cpu_target}' PASSWORD_MIN_LENGTH='${password_min_length}'
+export PASSWORD_REQUIRE_SYMBOL='${password_require_symbol}'  # DB_URL keeps a literal $DB_PASSWORD placeholder: the app fills it from DB_PASSWORD_FILE
+mkdir -p /opt/ci/manifests
+for f in ${manifest_files}; do
+  curl -sf -H "Authorization: Bearer $(token)" "https://storage.googleapis.com/storage/v1/b/$OPS_BUCKET/o/deploy%2F$f?alt=media" -o "/opt/ci/manifests/$f"
+done
+VARS='$IMAGE $APP_NAME $APP_OWNER $FILES_BUCKET $DB_URL $HPA_CPU $PASSWORD_MIN_LENGTH $PASSWORD_REQUIRE_SYMBOL'
+for f in /opt/ci/manifests/*.yaml; do envsubst "$VARS" < "$f" | kubectl apply -f - ; done
+
+# ---- cluster metrics -> Cloud Monitoring (ready pods, restarts, HPA replicas, nodes)
+cat > /usr/local/bin/k8s-metrics.sh <<'EOS'
+#!/bin/bash
+set -euo pipefail
+export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
+META=http://metadata.google.internal/computeMetadata/v1; H='Metadata-Flavor: Google'
+PROJECT=$(curl -sf -H "$H" $META/project/project-id); ID=$(curl -sf -H "$H" $META/instance/id)
+ZONE=$(curl -sf -H "$H" $META/instance/zone | awk -F/ '{print $NF}'); NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+READY=$(kubectl -n app get pods -o json | jq '[.items[] | select(.status.phase=="Running" and ([.status.containerStatuses[]?.ready] | all))] | length')
+RESTARTS=$(kubectl -n app get pods -o json | jq '[.items[].status.containerStatuses[]?.restartCount] | add // 0')
+HPA=$(kubectl -n app get hpa -o jsonpath='{.items[0].status.currentReplicas}' 2>/dev/null || echo 0); HPA=$${HPA:-0}
+NODES=$(kubectl get nodes --no-headers | awk '$2=="Ready"' | wc -l)
+T=$(curl -sf -H "$H" $META/instance/service-accounts/default/token | jq -r .access_token)
+series() { jq -n --arg m "$1" --argjson v "$2" --arg p "$PROJECT" --arg i "$ID" --arg z "$ZONE" --arg t "$NOW" \
+  '{metric:{type:("custom.googleapis.com/k8s/"+$m)},resource:{type:"gce_instance",labels:{project_id:$p,instance_id:$i,zone:$z}},points:[{interval:{endTime:$t},value:{int64Value:$v}}]}'; }
+jq -n --argjson a "$(series ready_pods $READY)" --argjson b "$(series pod_restarts $RESTARTS)" \
+      --argjson c "$(series hpa_replicas $HPA)" --argjson d "$(series ready_nodes $NODES)" '{timeSeries:[$a,$b,$c,$d]}' \
+ | curl -sf -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d @- \
+   "https://monitoring.googleapis.com/v3/projects/$PROJECT/timeSeries" >/dev/null
+EOS
+chmod 0750 /usr/local/bin/k8s-metrics.sh
+cat > /etc/systemd/system/k8s-metrics.service <<EOT
+[Unit]
+Description=Publish Kubernetes metrics
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/k8s-metrics.sh
+EOT
+cat > /etc/systemd/system/k8s-metrics.timer <<EOT
+[Unit]
+Description=Publish Kubernetes metrics every minute
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=1min
+[Install]
+WantedBy=timers.target
+EOT
+systemctl daemon-reload
+systemctl enable --now refresh-regcred.timer k8s-metrics.timer
+
+# ---- Ops Agent: node metrics + pod JSON logs (request_id preserved) -> Cloud Logging
+curl -sSf -o /tmp/add-ops-repo.sh https://dl.google.com/cloudagents/add-google-cloud-ops-agent-repo.sh
+bash /tmp/add-ops-repo.sh --also-install
+cat > /etc/google-cloud-ops-agent/config.yaml <<'EOT'
+logging:
+  receivers:
+    pods:
+      type: files
+      include_paths: [/var/log/pods/app_*/*/*.log]
+      record_log_file_path: true
+  processors:
+    parse_cri:
+      type: parse_regex
+      field: message
+      regex: '^(?<time>[^ ]+) (?<stream>stdout|stderr) (?<flag>[^ ]*) (?<log>.*)$'
+      time_key: time
+      time_format: '%Y-%m-%dT%H:%M:%S.%L%z'
+    parse_app_json:
+      type: parse_json
+      field: log
+  service:
+    pipelines:
+      pods:
+        receivers: [pods]
+        processors: [parse_cri, parse_app_json]
+EOT
+systemctl restart google-cloud-ops-agent
+
+touch "$MARK"
+echo "k3s server bootstrap finished"

@@ -1,5 +1,7 @@
-# Starting point only: lint + tests. Extending it (build, security scans,
-# push to a registry, deploy, rollback) is part of your project.
+# lint -> test -> secret scan -> IaC checks -> build -> image scan -> push (immutable tag = git SHA) -> deploy -> smoke test
+# Repository VARIABLES needed (Settings > Secrets and variables > Actions > Variables; none of them is secret):
+#   GCP_PROJECT_ID, GCP_REGION, WIF_PROVIDER, CI_SERVICE_ACCOUNT, K3S_SERVER, K3S_ZONE, LB_IP
+# (terraform output ci / lb_ip prints all of them). Authentication is GitHub OIDC -> Workload Identity Federation: no JSON keys.
 name: ci
 
 on:
@@ -9,6 +11,9 @@ on:
 
 permissions:
   contents: read
+
+env:
+  APP_NAME: course-feedback
 
 jobs:
   test:
@@ -22,4 +27,119 @@ jobs:
           cache-dependency-path: requirements-dev.txt
       - run: pip install -r requirements-dev.txt
       - run: ruff check . && ruff format --check .
-      - run: pytest -q
+      - run: pytest -q # includes the variant password-policy tests (min length 15, symbol required)
+
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # whole git history
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  iac:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+      - run: terraform fmt -check -recursive
+        working-directory: terraform
+      - run: terraform init -backend=false -input=false
+        working-directory: terraform
+      - run: terraform validate
+        working-directory: terraform
+      - name: IaC scan (Trivy config) - fail on CRITICAL
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          scan-type: config
+          scan-ref: terraform
+          severity: CRITICAL
+          exit-code: "1"
+      - name: Kubernetes manifests scan (Trivy config) - report
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          scan-type: config
+          scan-ref: k8s
+          severity: CRITICAL,HIGH
+          exit-code: "0"
+
+  build:
+    needs: [test, secret-scan, iac]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # OIDC token for Workload Identity Federation
+    outputs:
+      image: ${{ steps.meta.outputs.image }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: meta
+        run: |
+          REG="${{ vars.GCP_REGION }}-docker.pkg.dev/${{ vars.GCP_PROJECT_ID }}/ci-s23069584-6519-repo"
+          echo "image=$REG/$APP_NAME:${GITHUB_SHA}" >> "$GITHUB_OUTPUT"
+      - name: Build image (tag = git SHA, immutable)
+        run: docker build -t "${{ steps.meta.outputs.image }}" --build-arg GIT_SHA="${GITHUB_SHA}" .
+      - name: Image scan (Trivy) - fail on CRITICAL
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          image-ref: ${{ steps.meta.outputs.image }}
+          severity: CRITICAL
+          exit-code: "1"
+          ignore-unfixed: true
+      - name: Push only from main
+        if: github.ref == 'refs/heads/main'
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.CI_SERVICE_ACCOUNT }}
+      - if: github.ref == 'refs/heads/main'
+        uses: google-github-actions/setup-gcloud@v2
+      - name: Push (skipped when this immutable tag already exists)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          gcloud auth configure-docker "${{ vars.GCP_REGION }}-docker.pkg.dev" --quiet
+          if gcloud artifacts docker images describe "${{ steps.meta.outputs.image }}" >/dev/null 2>&1; then
+            echo "tag already exists, not pushing again"
+          else
+            docker push "${{ steps.meta.outputs.image }}"
+          fi
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.CI_SERVICE_ACCOUNT }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Rolling update, gated by readiness (fails the job -> automatic rollback)
+        run: |
+          IMAGE="${{ needs.build.outputs.image }}"
+          gcloud compute ssh "${{ vars.K3S_SERVER }}" --zone "${{ vars.K3S_ZONE }}" --tunnel-through-iap --quiet --command "
+            set -e
+            D='-n app deployment/course-feedback'
+            sudo kubectl rollout pause \$D
+            sudo kubectl set image \$D app=$IMAGE
+            sudo kubectl set env \$D GIT_SHA=${GITHUB_SHA} APP_VERSION=${GITHUB_SHA::7}
+            sudo kubectl rollout resume \$D
+            if ! sudo kubectl rollout status \$D --timeout=240s; then
+              echo 'rollout failed -> rolling back'; sudo kubectl rollout undo \$D; exit 1
+            fi
+            sudo kubectl -n app get pods -o wide"
+      - name: Smoke test through the load balancer
+        run: |
+          for i in $(seq 1 20); do
+            code=$(curl -sk -o /dev/null -w '%{http_code}' "https://${{ vars.LB_IP }}/readyz" || true)
+            [ "$code" = "200" ] && { echo "LB answers 200"; exit 0; }
+            sleep 6
+          done
+          echo "LB did not return 200"; exit 1

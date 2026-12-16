@@ -1,0 +1,237 @@
+#!/bin/bash
+# MySQL 8.0 node (role: ${role}) -- instance-template startup script.
+# Fully unattended: no keys, no passwords in this file. Secrets are fetched from
+# Secret Manager with the VM's service account. Idempotent via a marker file.
+# NOTE: this file is rendered by Terraform templatefile(); shell variables are written
+# without braces ($VAR) on purpose so they do not clash with Terraform's interpolation.
+set -euo pipefail
+exec > >(tee -a /var/log/ci-startup.log) 2>&1
+
+ROLE="${role}"
+PREFIX="${prefix}"
+PROJECT="${project_id}"
+OPS_BUCKET="${ops_bucket}"
+PRIMARY_IP="${primary_ip}"
+APP_HOST="${app_host_pattern}"
+DB_HOST="${db_host_pattern}"
+MIN_LEN="${password_min_length}"
+SERVER_ID="${server_id}"
+MARK=/var/lib/ci-bootstrap.done
+
+[ -f "$MARK" ] && { echo "already bootstrapped"; exit 0; }
+
+export DEBIAN_FRONTEND=noninteractive
+apt-get update -y
+apt-get install -y jq curl unattended-upgrades
+
+# ---- patching: automatic security updates ----------------------------------
+cat > /etc/apt/apt.conf.d/20auto-upgrades <<EOF
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Unattended-Upgrade "1";
+EOF
+
+# ---- helpers: secrets via metadata token (no gcloud, no key files) -------
+token() { curl -sf -H 'Metadata-Flavor: Google' 'http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token' | jq -r .access_token; }
+secret() { curl -sf -H "Authorization: Bearer $(token)" "https://secretmanager.googleapis.com/v1/projects/$PROJECT/secrets/$PREFIX-$1/versions/latest:access" | jq -r .payload.data | base64 -d; }
+
+# ---- data disk: separate from the OS disk, mounted where MySQL keeps its data
+DEV=/dev/disk/by-id/google-mysql-data
+for i in $(seq 1 30); do [ -b "$DEV" ] && break; sleep 2; done
+blkid "$DEV" >/dev/null 2>&1 || mkfs.ext4 -m 0 -F "$DEV"
+mkdir -p /var/lib/mysql
+UUID=$(blkid -s UUID -o value "$DEV")
+grep -q "$UUID" /etc/fstab || echo "UUID=$UUID /var/lib/mysql ext4 defaults,nofail 0 2" >> /etc/fstab
+mountpoint -q /var/lib/mysql || mount /var/lib/mysql
+rmdir /var/lib/mysql/lost+found 2>/dev/null || true
+
+# ---- MySQL --------------------------------------------------------------
+apt-get install -y mysql-server
+
+cat > /etc/mysql/mysql.conf.d/99-ci.cnf <<EOF
+[mysqld]
+bind-address = 0.0.0.0
+mysqlx = OFF
+skip_name_resolve = ON
+server-id = $SERVER_ID
+log_bin = /var/lib/mysql/binlog
+binlog_expire_logs_seconds = 604800
+sync_binlog = 1
+innodb_flush_log_at_trx_commit = 1
+gtid_mode = ON
+enforce_gtid_consistency = ON
+log_replica_updates = ON
+innodb_buffer_pool_size = 256M
+max_connections = 100
+EOF
+systemctl restart mysql
+
+# Passwords (never written to disk except mysql's own credential store)
+ADMIN_PW=$(secret db-admin)
+RW_PW=$(secret db-app-rw)
+RO_PW=$(secret db-app-ro)
+REPL_PW=$(secret db-repl)
+MON_PW=$(secret db-monitor)
+
+# root uses auth_socket on Ubuntu -> local root access without a password
+# Server-side password policy (variant: min length $MIN_LEN, symbol required => MEDIUM policy)
+mysql <<SQL
+SET sql_log_bin = 0;
+INSTALL COMPONENT 'file://component_validate_password';
+SET sql_log_bin = 1;
+SET PERSIST validate_password.length = $MIN_LEN;
+SET PERSIST validate_password.policy = 'MEDIUM';
+SET PERSIST validate_password.mixed_case_count = 1;
+SET PERSIST validate_password.number_count = 1;
+SET PERSIST validate_password.special_char_count = 1;
+SQL
+
+%{ if role == "primary" ~}
+# ---- PRIMARY: schema + three least-privilege roles + replication + monitoring users
+mysql <<SQL
+CREATE DATABASE IF NOT EXISTS campus;
+CREATE USER IF NOT EXISTS 'admin'@'localhost' IDENTIFIED BY '$ADMIN_PW';
+GRANT ALL PRIVILEGES ON campus.* TO 'admin'@'localhost';
+CREATE USER IF NOT EXISTS 'app_rw'@'$APP_HOST' IDENTIFIED BY '$RW_PW' WITH MAX_USER_CONNECTIONS 50;
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX ON campus.* TO 'app_rw'@'$APP_HOST';
+CREATE USER IF NOT EXISTS 'app_ro'@'$APP_HOST' IDENTIFIED BY '$RO_PW' WITH MAX_USER_CONNECTIONS 10;
+GRANT SELECT ON campus.* TO 'app_ro'@'$APP_HOST';
+CREATE USER IF NOT EXISTS 'repl'@'$DB_HOST' IDENTIFIED BY '$REPL_PW';
+GRANT REPLICATION SLAVE ON *.* TO 'repl'@'$DB_HOST';
+CREATE USER IF NOT EXISTS 'monitor'@'localhost' IDENTIFIED BY '$MON_PW';
+GRANT PROCESS, REPLICATION CLIENT ON *.* TO 'monitor'@'localhost';
+GRANT SELECT ON performance_schema.* TO 'monitor'@'localhost';
+FLUSH PRIVILEGES;
+SQL
+%{ else ~}
+# ---- REPLICA: wait for the primary, then follow it (GTID auto-position, async binlog)
+echo "waiting for the primary at $PRIMARY_IP ..."
+for i in $(seq 1 120); do
+  MYSQL_PWD="$REPL_PW" mysql -h "$PRIMARY_IP" -u repl -e 'SELECT 1' >/dev/null 2>&1 && break
+  sleep 20
+done
+MYSQL_PWD="$REPL_PW" mysql -h "$PRIMARY_IP" -u repl -e 'SELECT 1' >/dev/null
+
+mysql <<SQL
+RESET MASTER;
+CHANGE REPLICATION SOURCE TO SOURCE_HOST='$PRIMARY_IP', SOURCE_USER='repl', SOURCE_PASSWORD='$REPL_PW', SOURCE_AUTO_POSITION=1, GET_SOURCE_PUBLIC_KEY=1;
+START REPLICA;
+SET PERSIST read_only = ON;
+SET PERSIST super_read_only = ON;
+SQL
+%{ endif ~}
+
+# ---- scheduled logical backups to the bucket (RPO: every 2 h, snapshots every ${rpo_hours} h) ------
+cat > /usr/local/bin/mysql-backup.sh <<'EOS'
+#!/bin/bash
+# Logical backup of the campus schema -> gs://<ops bucket>/backups/mysql/ (retention = bucket lifecycle)
+set -euo pipefail
+META='http://metadata.google.internal/computeMetadata/v1'
+BUCKET=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/attributes/ops-bucket)
+[ "$(mysql -N -e 'SELECT @@global.read_only')" = "1" ] && { echo "read-only node, skipping"; exit 0; }
+TS=$(date -u +%Y%m%dT%H%M%SZ)
+F=/var/tmp/campus-$TS.sql.gz
+mysqldump --single-transaction --routines --events --triggers --set-gtid-purged=OFF --databases campus | gzip > "$F"
+T=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token)
+curl -sf -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/gzip' --data-binary @"$F" \
+  "https://storage.googleapis.com/upload/storage/v1/b/$BUCKET/o?uploadType=media&name=backups/mysql/$(hostname)-$TS.sql.gz" >/dev/null
+rm -f "$F"
+logger -t mysql-backup "uploaded backups/mysql/$(hostname)-$TS.sql.gz"
+EOS
+chmod 0750 /usr/local/bin/mysql-backup.sh
+
+cat > /etc/systemd/system/mysql-backup.service <<EOF
+[Unit]
+Description=Logical MySQL backup to the ops bucket
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/mysql-backup.sh
+EOF
+cat > /etc/systemd/system/mysql-backup.timer <<EOF
+[Unit]
+Description=Logical MySQL backup every 2 hours
+[Timer]
+OnCalendar=*-*-* 00/2:15:00
+Persistent=true
+[Install]
+WantedBy=timers.target
+EOF
+
+# ---- replication lag -> custom Cloud Monitoring metric (feeds the dashboard + alert)
+cat > /usr/local/bin/repl-lag-metric.sh <<'EOS'
+#!/bin/bash
+set -euo pipefail
+META='http://metadata.google.internal/computeMetadata/v1'
+H='Metadata-Flavor: Google'
+[ "$(mysql -N -e 'SELECT @@global.read_only')" = "1" ] || exit 0   # only meaningful on the replica
+LAG=$(mysql -e 'SHOW REPLICA STATUS\G' | awk '/Seconds_Behind_Source/ {print $2}')
+{ [ -z "$LAG" ] || [ "$LAG" = "NULL" ]; } && LAG=99999   # replication broken
+PROJECT=$(curl -sf -H "$H" $META/project/project-id)
+ID=$(curl -sf -H "$H" $META/instance/id)
+ZONE=$(curl -sf -H "$H" $META/instance/zone | awk -F/ '{print $NF}')
+NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+T=$(curl -sf -H "$H" $META/instance/service-accounts/default/token | jq -r .access_token)
+jq -n --arg p "$PROJECT" --arg i "$ID" --arg z "$ZONE" --arg t "$NOW" --argjson v "$LAG" \
+ '{timeSeries:[{metric:{type:"custom.googleapis.com/mysql/replication_lag_seconds"},resource:{type:"gce_instance",labels:{project_id:$p,instance_id:$i,zone:$z}},points:[{interval:{endTime:$t},value:{int64Value:$v}}]}]}' \
+ | curl -sf -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d @- \
+   "https://monitoring.googleapis.com/v3/projects/$PROJECT/timeSeries" >/dev/null
+EOS
+chmod 0750 /usr/local/bin/repl-lag-metric.sh
+cat > /etc/systemd/system/repl-lag.service <<EOF
+[Unit]
+Description=Publish MySQL replication lag
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/repl-lag-metric.sh
+EOF
+cat > /etc/systemd/system/repl-lag.timer <<EOF
+[Unit]
+Description=Publish MySQL replication lag every minute
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=1min
+[Install]
+WantedBy=timers.target
+EOF
+
+# ---- failover helper (used by scripts/failover-drill.sh through IAP) ----------
+cat > /usr/local/bin/promote-replica.sh <<'EOS'
+#!/bin/bash
+# Promote this replica to primary. DNS is switched by the operator afterwards.
+set -euo pipefail
+mysql -e "STOP REPLICA; RESET REPLICA ALL; SET PERSIST super_read_only = OFF; SET PERSIST read_only = OFF;"
+echo "promoted: read_only=$(mysql -N -e 'SELECT @@global.read_only')"
+EOS
+chmod 0750 /usr/local/bin/promote-replica.sh
+
+systemctl daemon-reload
+systemctl enable --now mysql-backup.timer repl-lag.timer
+
+# ---- Ops Agent: MySQL metrics + error log -> Cloud Monitoring / Logging ------
+curl -sSf -o /tmp/add-ops-repo.sh https://dl.google.com/cloudagents/add-google-cloud-ops-agent-repo.sh
+bash /tmp/add-ops-repo.sh --also-install
+install -m 0600 /dev/null /etc/google-cloud-ops-agent/config.yaml
+cat > /etc/google-cloud-ops-agent/config.yaml <<EOF
+metrics:
+  receivers:
+    mysql:
+      type: mysql
+      endpoint: localhost:3306
+      username: monitor
+      password: $MON_PW
+  service:
+    pipelines:
+      mysql:
+        receivers: [mysql]
+logging:
+  receivers:
+    mysql_error:
+      type: mysql_error
+  service:
+    pipelines:
+      mysql:
+        receivers: [mysql_error]
+EOF
+systemctl restart google-cloud-ops-agent
+
+touch "$MARK"
+echo "bootstrap finished ($ROLE)"

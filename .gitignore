@@ -18,3 +18,12 @@ data/
 # keys
 *.pem
 *.key
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+# evidence collected during drills may contain internal IPs; keep out of git unless reviewed
+evidence/

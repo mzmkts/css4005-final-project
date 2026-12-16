@@ -1,0 +1,29 @@
+variable "prefix" { type = string }
+variable "project_id" { type = string }
+variable "region" { type = string }
+variable "zones" { type = list(string) }
+variable "subnet_id" { type = string }
+variable "server_ip" { type = string }
+variable "sa_email" { type = string }
+variable "server_machine_type" { type = string }
+variable "agent_machine_type" { type = string }
+variable "agent_min" { type = number }
+variable "agent_max" { type = number }
+variable "traffic_pattern" { type = string }
+variable "k3s_version" {
+  type    = string
+  default = "v1.31.4+k3s1"
+}
+variable "ops_bucket" { type = string }
+variable "files_bucket" { type = string }
+variable "image" { type = string }
+variable "app_name" { type = string }
+variable "app_owner" { type = string }
+variable "db_url" { type = string }
+variable "hpa_cpu_target" { type = number }
+variable "password_min_length" { type = number }
+variable "password_require_symbol" { type = bool }
+variable "manifest_files" { type = list(string) }
+variable "server_script_path" { type = string }
+variable "agent_script_path" { type = string }
+variable "labels" { type = map(string) }
