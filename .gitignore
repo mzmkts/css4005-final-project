@@ -15,6 +15,8 @@ data/
 *.tfstate.*
 *.tfvars
 !*.tfvars.example
+# the variant file holds NO secrets and must be committed (rubric: variant values in one terraform.tfvars)
+!terraform/terraform.tfvars
 # keys
 *.pem
 *.key

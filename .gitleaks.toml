@@ -1,0 +1,15 @@
+# gitleaks configuration for ci-s23069584-6519
+# Default rules stay ON; only well-known dummy values are allow-listed by path.
+title = "ci-s23069584-6519 gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "dummy passwords used in examples and tests (not real credentials)"
+paths = [
+  '''^\.env\.example$''',
+  '''^tests/''',
+  '''^scripts/db-security-tests\.sh$''',
+  '''^app/sql/''',
+]
