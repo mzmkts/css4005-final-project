@@ -13,3 +13,7 @@ paths = [
   '''^scripts/db-security-tests\.sh$''',
   '''^app/sql/''',
 ]
+
+[[allowlists]]
+description = "terraform plan/apply logs (values are redacted by terraform)"
+paths = ['''^terraform/(plan|apply)\.log$''']

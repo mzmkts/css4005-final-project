@@ -29,3 +29,6 @@ crash.log
 *.tfplan
 # evidence collected during drills may contain internal IPs; keep out of git unless reviewed
 evidence/
+
+# terraform logs
+terraform/*.log
