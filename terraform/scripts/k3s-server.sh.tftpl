@@ -60,7 +60,8 @@ spec:
       replicas: 2
 EOT
 
-# ---- namespace + image pull secret (refreshed every 30 min from the node's SA token)
+# ---- namespace + image pull secret (refreshed every 4 min from the node's SA token: the metadata server may hand out a token
+#      with only ~5 min of life left, so a longer interval leaves windows where pulls fail with 401)
 kubectl create namespace app --dry-run=client -o yaml | kubectl apply -f -
 cat > /usr/local/bin/refresh-regcred.sh <<'EOS'
 #!/bin/bash
@@ -85,10 +86,10 @@ ExecStart=/usr/local/bin/refresh-regcred.sh
 EOT
 cat > /etc/systemd/system/refresh-regcred.timer <<EOT
 [Unit]
-Description=Refresh the pull secret every 30 minutes
+Description=Refresh the pull secret every 4 minutes
 [Timer]
 OnBootSec=5min
-OnUnitActiveSec=30min
+OnUnitActiveSec=4min
 [Install]
 WantedBy=timers.target
 EOT
