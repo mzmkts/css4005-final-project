@@ -129,8 +129,9 @@ META=http://metadata.google.internal/computeMetadata/v1; H='Metadata-Flavor: Goo
 PROJECT=$(curl -sf -H "$H" $META/project/project-id); ID=$(curl -sf -H "$H" $META/instance/id)
 ZONE=$(curl -sf -H "$H" $META/instance/zone | awk -F/ '{print $NF}'); NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 # nodes of VMs deleted by the autoscaler stay NotReady forever: drop those NotReady for > 10 min
-# (a VM that is merely restarting registers itself again, so this is safe)
-for N in $(kubectl get nodes -o json | jq -r '.items[] | select(([.status.conditions[]|select(.type=="Ready")][0].status)!="True") | select((now - ([.status.conditions[]|select(.type=="Ready")][0].lastTransitionTime|fromdateiso8601)) > 600) | .metadata.name'); do kubectl delete node "$N" || true; done
+# (a VM that is merely restarting registers itself again, so this is safe). The k3s node-password secret must go too:
+# the MIG recreates a VM under the SAME name with a new password, and the server rejects it while the old secret exists
+for N in $(kubectl get nodes -o json | jq -r '.items[] | select(([.status.conditions[]|select(.type=="Ready")][0].status)!="True") | select((now - ([.status.conditions[]|select(.type=="Ready")][0].lastTransitionTime|fromdateiso8601)) > 600) | .metadata.name'); do kubectl delete node "$N" || true; kubectl -n kube-system delete secret "$N.node-password.k3s" --ignore-not-found || true; done
 READY=$(kubectl -n app get pods -o json | jq '[.items[] | select(.status.phase=="Running" and ([.status.containerStatuses[]?.ready] | all))] | length')
 RESTARTS=$(kubectl -n app get pods -o json | jq '[.items[].status.containerStatuses[]?.restartCount] | add // 0')
 HPA=$(kubectl -n app get hpa -o jsonpath='{.items[0].status.currentReplicas}' 2>/dev/null || echo 0); HPA=$${HPA:-0}
