@@ -159,10 +159,12 @@ resource "google_monitoring_dashboard" "main" {
               timeSeriesQuery = {
                 timeSeriesFilter = {
                   filter = c.filter
-                  aggregation = merge(
-                    { alignmentPeriod = "60s", perSeriesAligner = c.aligner },
-                    c.reducer == "REDUCE_NONE" ? {} : { crossSeriesReducer = c.reducer, groupByFields = c.group }
-                  )
+                  aggregation = {
+                    alignmentPeriod    = "60s"
+                    perSeriesAligner   = c.aligner
+                    crossSeriesReducer = c.reducer
+                    groupByFields      = c.group
+                  }
                 }
               }
             }]

@@ -11,7 +11,7 @@ locals {
     db     = cidrsubnet(var.vpc_cidr, 8, 20)
   }
   gfe_ranges = ["130.211.0.0/22", "35.191.0.0/16"] # Google front ends / health checkers
-  iap_range  = "35.235.240.0/20"                    # Identity-Aware Proxy TCP forwarding
+  iap_range  = "35.235.240.0/20"                   # Identity-Aware Proxy TCP forwarding
 }
 
 resource "google_compute_network" "vpc" {
@@ -194,10 +194,10 @@ resource "google_compute_network_firewall_policy_rule" "next" {
 # Layer 1: VPC firewall rules. Chaining is by SERVICE ACCOUNT identity, not by CIDR.
 ############################################
 resource "google_compute_firewall" "lb_to_nodes" {
-  name          = "${var.prefix}-allow-lb-to-nodes"
-  network       = google_compute_network.vpc.name
-  direction     = "INGRESS"
-  priority      = 1000
+  name                    = "${var.prefix}-allow-lb-to-nodes"
+  network                 = google_compute_network.vpc.name
+  direction               = "INGRESS"
+  priority                = 1000
   source_ranges           = local.gfe_ranges # LB + health checks, the only internet-facing path
   target_service_accounts = [var.k3s_sa_email]
   allow {
@@ -253,11 +253,11 @@ resource "google_compute_firewall" "db_replication" {
 }
 
 resource "google_compute_firewall" "iap_ssh" {
-  name          = "${var.prefix}-allow-iap-ssh"
-  network       = google_compute_network.vpc.name
-  direction     = "INGRESS"
-  priority      = 1000
-  source_ranges = [local.iap_range]
+  name                    = "${var.prefix}-allow-iap-ssh"
+  network                 = google_compute_network.vpc.name
+  direction               = "INGRESS"
+  priority                = 1000
+  source_ranges           = [local.iap_range]
   target_service_accounts = [var.k3s_sa_email, var.db_sa_email]
   allow {
     protocol = "tcp"
