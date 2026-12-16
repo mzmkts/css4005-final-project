@@ -1,0 +1,18 @@
+# CoreDNS: send Google-internal and the private zone straight to the VPC resolver.
+# Without this, pods got NXDOMAIN for metadata.google.internal and db.<prefix>.internal
+# (found during the first deploy). k3s imports kube-system/coredns-custom automatically.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: coredns-custom
+  namespace: kube-system
+  labels:
+    project: ci-s23069584-6519
+data:
+  internal.server: |
+    google.internal:53 {
+      forward . 169.254.169.254
+    }
+    ci-s23069584-6519.internal:53 {
+      forward . 169.254.169.254
+    }
