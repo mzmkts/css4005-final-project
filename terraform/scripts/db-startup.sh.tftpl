@@ -47,7 +47,7 @@ rmdir /var/lib/mysql/lost+found 2>/dev/null || true
 # ---- MySQL --------------------------------------------------------------
 apt-get install -y mysql-server
 
-cat > /etc/mysql/mysql.conf.d/99-ci.cnf <<EOF
+cat > /etc/mysql/mysql.conf.d/zz-ci.cnf <<EOF
 [mysqld]
 bind-address = 0.0.0.0
 mysqlx = OFF

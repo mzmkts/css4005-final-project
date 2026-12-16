@@ -24,7 +24,7 @@ backup_retention_days   = 14
 # ENVIRONMENT -- fill in before `terraform apply`
 # ---------------------------------------------------------------------------
 project_id         = "ci-s23069584-6519-lab"
-alert_email        = "EMAIL"
+alert_email        = "glemillov@gmail.com"
 billing_account_id = "" # e.g. "012345-6789AB-CDEF01"; enables the $15 budget alert
 github_repo        = "mzmkts/css4005-final-project"
 region             = "us-central1"
