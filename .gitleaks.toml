@@ -10,6 +10,7 @@ description = "dummy passwords used in examples and tests (not real credentials)
 paths = [
   '''^\.env\.example$''',
   '''^tests/''',
+  '''^evidence/''',
   '''^scripts/db-security-tests\.sh$''',
   '''^app/sql/''',
 ]
