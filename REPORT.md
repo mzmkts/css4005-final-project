@@ -325,6 +325,10 @@ CPU: firing at 13:10 UTC (instance `k3s-agent-1d69`, utilisation 0.886 against 0
 
 ![](screens/08-ci-green-run13.png)
 
+**Figure 8d.** CI run #18 after the rebuild (commit 76a5143): `test`, `secret-scan` ("No leaks detected"), `iac`, `build` and `deploy` all green in 55 s on the freshly rebuilt platform (the first attempt failed only because the smoke test still pointed at the old load-balancer IP in the repository variable `LB_IP`; after updating it to the new IP `136.82.52.209` the pipeline passed).
+
+![](screens/08d-ci-green-after-rebuild.png)
+
 **Figure 8c.** History of the 13 runs: red runs were real failures stopped by the checks (formatting, gitleaks, Trivy/docker, missing manifests directory, CoreDNS rollout, pull-secret expiry), green runs followed each fix.
 
 ![](screens/08c-ci-run-history.png)
