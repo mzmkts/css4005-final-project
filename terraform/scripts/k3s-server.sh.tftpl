@@ -72,6 +72,8 @@ REGION=$(cat /etc/ci-region)
 T=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token)
 kubectl -n app create secret docker-registry regcred --docker-server="$REGION-docker.pkg.dev" \
   --docker-username=oauth2accesstoken --docker-password="$T" --dry-run=client -o yaml | kubectl apply -f -
+# the default ServiceAccount is created asynchronously after the namespace: wait for it (first boot raced and aborted the script)
+for i in $(seq 1 60); do kubectl -n app get serviceaccount default >/dev/null 2>&1 && break; sleep 2; done
 kubectl -n app patch serviceaccount default -p '{"imagePullSecrets":[{"name":"regcred"}]}'
 EOS
 chmod 0750 /usr/local/bin/refresh-regcred.sh

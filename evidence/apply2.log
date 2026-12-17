@@ -1,0 +1,2217 @@
+Acquiring state lock. This may take a few moments...
+module.loadbalancer.tls_private_key.lb: Refreshing state... [id=62c8503c8dcbbbd4d67cc8bd17574656a935ecbf]
+google_project_service.apis["cloudbilling.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/cloudbilling.googleapis.com]
+google_project_service.apis["artifactregistry.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/artifactregistry.googleapis.com]
+google_project_service.apis["billingbudgets.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/billingbudgets.googleapis.com]
+module.loadbalancer.google_compute_health_check.app: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/healthChecks/ci-s23069584-6519-app-readyz]
+google_project_service.apis["compute.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/compute.googleapis.com]
+module.storage.google_storage_bucket.files: Refreshing state... [id=ci-s23069584-6519-files]
+google_project_service.apis["monitoring.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/monitoring.googleapis.com]
+module.storage.google_storage_bucket.ops: Refreshing state... [id=ci-s23069584-6519-ops]
+google_project_service.apis["iap.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/iap.googleapis.com]
+google_project_service.apis["logging.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/logging.googleapis.com]
+google_project_service.apis["secretmanager.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/secretmanager.googleapis.com]
+google_project_service.apis["containerscanning.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/containerscanning.googleapis.com]
+google_project_service.apis["sts.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/sts.googleapis.com]
+google_project_service.apis["iamcredentials.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/iamcredentials.googleapis.com]
+google_project_service.apis["iam.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/iam.googleapis.com]
+google_project_service.apis["cloudresourcemanager.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/cloudresourcemanager.googleapis.com]
+google_project_service.apis["serviceusage.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/serviceusage.googleapis.com]
+google_project_service.apis["dns.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/dns.googleapis.com]
+google_project_service.apis["oslogin.googleapis.com"]: Refreshing state... [id=ci-s23069584-6519-lab/oslogin.googleapis.com]
+module.loadbalancer.google_compute_global_address.lb: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/addresses/ci-s23069584-6519-lb-ip]
+module.storage.google_storage_bucket_object.manifest["20-deployment.yaml"]: Refreshing state... [id=ci-s23069584-6519-ops-deploy/20-deployment.yaml]
+module.storage.google_storage_bucket_object.manifest["50-hpa.yaml"]: Refreshing state... [id=ci-s23069584-6519-ops-deploy/50-hpa.yaml]
+module.loadbalancer.google_compute_url_map.redirect: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/urlMaps/ci-s23069584-6519-redirect]
+module.storage.google_storage_bucket_object.manifest["30-service.yaml"]: Refreshing state... [id=ci-s23069584-6519-ops-deploy/30-service.yaml]
+module.storage.google_storage_bucket_object.manifest["40-ingress.yaml"]: Refreshing state... [id=ci-s23069584-6519-ops-deploy/40-ingress.yaml]
+module.storage.google_storage_bucket_object.manifest["60-pdb.yaml"]: Refreshing state... [id=ci-s23069584-6519-ops-deploy/60-pdb.yaml]
+module.storage.google_storage_bucket_object.manifest["00-namespace.yaml"]: Refreshing state... [id=ci-s23069584-6519-ops-deploy/00-namespace.yaml]
+module.storage.google_storage_bucket_object.manifest["05-coredns-custom.yaml"]: Refreshing state... [id=ci-s23069584-6519-ops-deploy/05-coredns-custom.yaml]
+module.storage.google_storage_bucket_object.manifest["70-networkpolicy.yaml"]: Refreshing state... [id=ci-s23069584-6519-ops-deploy/70-networkpolicy.yaml]
+module.storage.google_storage_bucket_object.manifest["10-configmap.yaml"]: Refreshing state... [id=ci-s23069584-6519-ops-deploy/10-configmap.yaml]
+module.loadbalancer.tls_self_signed_cert.lb: Refreshing state... [id=146036678245085281915427140658650236891]
+module.loadbalancer.google_compute_target_http_proxy.http: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/targetHttpProxies/ci-s23069584-6519-http-proxy]
+module.loadbalancer.google_compute_ssl_certificate.lb: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/sslCertificates/ci-s23069584-6519-cert-20261217071148083800000001]
+module.loadbalancer.google_compute_global_forwarding_rule.http: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/forwardingRules/ci-s23069584-6519-fr-http]
+module.security.random_password.secret_key: Refreshing state... [id=none]
+module.monitoring.google_monitoring_notification_channel.email: Refreshing state... [id=projects/ci-s23069584-6519-lab/notificationChannels/5415128138574655677]
+module.security.google_service_account.ci: Refreshing state... [id=projects/ci-s23069584-6519-lab/serviceAccounts/ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_artifact_registry_repository.app: Refreshing state... [id=projects/ci-s23069584-6519-lab/locations/us-central1/repositories/ci-s23069584-6519-repo]
+module.security.google_service_account.db: Refreshing state... [id=projects/ci-s23069584-6519-lab/serviceAccounts/ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_iam_workload_identity_pool.github: Refreshing state... [id=projects/ci-s23069584-6519-lab/locations/global/workloadIdentityPools/ci-s23069584-6519-gh]
+module.security.google_service_account.k3s: Refreshing state... [id=projects/ci-s23069584-6519-lab/serviceAccounts/ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.random_password.db["app_rw"]: Refreshing state... [id=none]
+module.security.random_password.db["app_ro"]: Refreshing state... [id=none]
+module.security.random_password.k3s_token: Refreshing state... [id=none]
+module.security.random_password.db["repl"]: Refreshing state... [id=none]
+module.security.random_password.db["admin"]: Refreshing state... [id=none]
+module.security.random_password.db["monitor"]: Refreshing state... [id=none]
+module.monitoring.data.google_project.this: Reading...
+module.network.google_compute_network.vpc: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/networks/ci-s23069584-6519-vpc]
+module.network.google_compute_network_firewall_policy.guard: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewallPolicies/ci-s23069584-6519-guard]
+module.monitoring.google_monitoring_dashboard.main: Refreshing state... [id=projects/210986770457/dashboards/c2bd5114-1e08-4f17-aeb5-14d79788914c]
+module.security.google_secret_manager_secret.s["db-admin"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-admin]
+module.security.google_secret_manager_secret.s["db-app-ro"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-app-ro]
+module.security.google_secret_manager_secret.s["db-app-rw"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-app-rw]
+module.security.google_secret_manager_secret.s["db-monitor"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-monitor]
+module.security.google_secret_manager_secret.s["db-repl"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-repl]
+module.security.google_secret_manager_secret.s["k3s-token"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-k3s-token]
+module.security.google_secret_manager_secret.s["secret-key"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-secret-key]
+module.monitoring.google_monitoring_alert_policy.cpu: Refreshing state... [id=projects/ci-s23069584-6519-lab/alertPolicies/12308489278284406076]
+module.monitoring.google_monitoring_alert_policy.db_disk: Refreshing state... [id=projects/ci-s23069584-6519-lab/alertPolicies/3845538903770728606]
+module.monitoring.google_monitoring_alert_policy.latency: Refreshing state... [id=projects/ci-s23069584-6519-lab/alertPolicies/12565137188834903591]
+module.monitoring.google_monitoring_alert_policy.http_5xx: Refreshing state... [id=projects/ci-s23069584-6519-lab/alertPolicies/3845538903770726883]
+module.monitoring.google_monitoring_alert_policy.replication_lag: Refreshing state... [id=projects/ci-s23069584-6519-lab/alertPolicies/12565137188834905637]
+module.network.google_compute_network_firewall_policy_rule.db_deny: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewallPolicies/ci-s23069584-6519-guard/rules/200]
+module.network.google_compute_network_firewall_policy_rule.ssh_deny: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewallPolicies/ci-s23069584-6519-guard/rules/100]
+module.network.google_compute_network_firewall_policy_rule.next: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewallPolicies/ci-s23069584-6519-guard/rules/10000]
+module.network.google_compute_network_firewall_policy_rule.ssh_iap_pass: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewallPolicies/ci-s23069584-6519-guard/rules/90]
+module.network.google_compute_network_firewall_policy_rule.db_internal_pass: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewallPolicies/ci-s23069584-6519-guard/rules/150]
+module.network.google_dns_managed_zone.internal: Refreshing state... [id=projects/ci-s23069584-6519-lab/managedZones/ci-s23069584-6519-internal]
+module.network.google_compute_firewall.deny_all_ingress: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewalls/ci-s23069584-6519-deny-all-ingress]
+module.network.google_compute_network_firewall_policy_association.guard: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewallPolicies/ci-s23069584-6519-guard/associations/ci-s23069584-6519-guard-assoc]
+module.network.google_compute_subnetwork.tier["app"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-app]
+module.network.google_compute_subnetwork.tier["db"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-db]
+module.network.google_compute_subnetwork.tier["public"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-public]
+module.network.google_compute_router.r: Refreshing state... [id=projects/ci-s23069584-6519-lab/regions/us-central1/routers/ci-s23069584-6519-router]
+module.security.google_secret_manager_secret_version.s["db-app-ro"]: Refreshing state... [id=projects/210986770457/secrets/ci-s23069584-6519-db-app-ro/versions/1]
+module.security.google_secret_manager_secret_version.s["db-repl"]: Refreshing state... [id=projects/210986770457/secrets/ci-s23069584-6519-db-repl/versions/1]
+module.security.google_secret_manager_secret_version.s["k3s-token"]: Refreshing state... [id=projects/210986770457/secrets/ci-s23069584-6519-k3s-token/versions/1]
+module.monitoring.data.google_project.this: Read complete after 1s [id=projects/ci-s23069584-6519-lab]
+module.security.google_secret_manager_secret_version.s["secret-key"]: Refreshing state... [id=projects/210986770457/secrets/ci-s23069584-6519-secret-key/versions/1]
+module.security.google_secret_manager_secret_version.s["db-admin"]: Refreshing state... [id=projects/210986770457/secrets/ci-s23069584-6519-db-admin/versions/1]
+module.security.google_secret_manager_secret_version.s["db-app-rw"]: Refreshing state... [id=projects/210986770457/secrets/ci-s23069584-6519-db-app-rw/versions/1]
+module.security.google_secret_manager_secret_version.s["db-monitor"]: Refreshing state... [id=projects/210986770457/secrets/ci-s23069584-6519-db-monitor/versions/1]
+module.security.google_artifact_registry_repository_iam_member.k3s_reader: Refreshing state... [id=projects/ci-s23069584-6519-lab/locations/us-central1/repositories/ci-s23069584-6519-repo/roles/artifactregistry.reader/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_service_account_iam_member.k3s_sign_self: Refreshing state... [id=projects/ci-s23069584-6519-lab/serviceAccounts/ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com/roles/iam.serviceAccountTokenCreator/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_project_iam_member.k3s_telemetry["roles/logging.logWriter"]: Refreshing state... [id=ci-s23069584-6519-lab/roles/logging.logWriter/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_project_iam_member.k3s_telemetry["roles/monitoring.metricWriter"]: Refreshing state... [id=ci-s23069584-6519-lab/roles/monitoring.metricWriter/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_project_iam_member.db_telemetry["roles/logging.logWriter"]: Refreshing state... [id=ci-s23069584-6519-lab/roles/logging.logWriter/serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_project_iam_member.db_telemetry["roles/monitoring.metricWriter"]: Refreshing state... [id=ci-s23069584-6519-lab/roles/monitoring.metricWriter/serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_project_iam_member.ci["roles/compute.viewer"]: Refreshing state... [id=ci-s23069584-6519-lab/roles/compute.viewer/serviceAccount:ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_project_iam_member.ci["roles/compute.osAdminLogin"]: Refreshing state... [id=ci-s23069584-6519-lab/roles/compute.osAdminLogin/serviceAccount:ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_project_iam_member.ci["roles/iap.tunnelResourceAccessor"]: Refreshing state... [id=ci-s23069584-6519-lab/roles/iap.tunnelResourceAccessor/serviceAccount:ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_artifact_registry_repository_iam_member.ci_writer: Refreshing state... [id=projects/ci-s23069584-6519-lab/locations/us-central1/repositories/ci-s23069584-6519-repo/roles/artifactregistry.writer/serviceAccount:ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_service_account_iam_member.ci_acts_as_k3s: Refreshing state... [id=projects/ci-s23069584-6519-lab/serviceAccounts/ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com/roles/iam.serviceAccountUser/serviceAccount:ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_iam_workload_identity_pool_provider.github: Refreshing state... [id=projects/ci-s23069584-6519-lab/locations/global/workloadIdentityPools/ci-s23069584-6519-gh/providers/github]
+module.network.google_compute_address.db_replica: Refreshing state... [id=projects/ci-s23069584-6519-lab/regions/us-central1/addresses/ci-s23069584-6519-db-replica-ip]
+module.network.google_compute_address.k3s_server: Refreshing state... [id=projects/ci-s23069584-6519-lab/regions/us-central1/addresses/ci-s23069584-6519-k3s-server-ip]
+module.network.google_compute_address.db_primary: Refreshing state... [id=projects/ci-s23069584-6519-lab/regions/us-central1/addresses/ci-s23069584-6519-db-primary-ip]
+module.network.google_compute_router_nat.nat: Refreshing state... [id=ci-s23069584-6519-lab/us-central1/ci-s23069584-6519-router/ci-s23069584-6519-nat]
+module.network.google_compute_firewall.lb_to_nodes: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewalls/ci-s23069584-6519-allow-lb-to-nodes]
+module.network.google_compute_firewall.k3s_internal: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewalls/ci-s23069584-6519-allow-k3s-internal]
+module.storage.google_storage_bucket_iam_member.app_bucket_get: Refreshing state... [id=b/ci-s23069584-6519-files/roles/storage.legacyBucketReader/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.storage.google_storage_bucket_iam_member.k3s_reads_manifests: Refreshing state... [id=b/ci-s23069584-6519-ops/roles/storage.objectViewer/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com/deploy-prefix-only//resource.name.startsWith("projects/_/buckets/ci-s23069584-6519-ops/objects/deploy/")]
+module.storage.google_storage_bucket_iam_member.app_rw: Refreshing state... [id=b/ci-s23069584-6519-files/roles/storage.objectAdmin/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.network.google_compute_firewall.iap_ssh: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewalls/ci-s23069584-6519-allow-iap-ssh]
+module.network.google_compute_firewall.db_replication: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewalls/ci-s23069584-6519-allow-db-replication]
+module.security.google_secret_manager_secret_iam_member.reader["k3s-token/k3s"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-k3s-token/roles/secretmanager.secretAccessor/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_secret_manager_secret_iam_member.reader["db-repl/db"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-repl/roles/secretmanager.secretAccessor/serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_secret_manager_secret_iam_member.reader["secret-key/k3s"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-secret-key/roles/secretmanager.secretAccessor/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_secret_manager_secret_iam_member.reader["db-app-ro/db"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-app-ro/roles/secretmanager.secretAccessor/serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_secret_manager_secret_iam_member.reader["db-app-rw/db"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-app-rw/roles/secretmanager.secretAccessor/serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_secret_manager_secret_iam_member.reader["db-monitor/db"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-monitor/roles/secretmanager.secretAccessor/serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_secret_manager_secret_iam_member.reader["db-admin/db"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-admin/roles/secretmanager.secretAccessor/serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.security.google_secret_manager_secret_iam_member.reader["db-app-rw/k3s"]: Refreshing state... [id=projects/ci-s23069584-6519-lab/secrets/ci-s23069584-6519-db-app-rw/roles/secretmanager.secretAccessor/serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com]
+module.storage.google_storage_bucket_iam_member.db_writes_backups: Refreshing state... [id=b/ci-s23069584-6519-ops/roles/storage.objectCreator/serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com/backups-prefix-only//resource.name.startsWith("projects/_/buckets/ci-s23069584-6519-ops/objects/backups/")]
+module.network.google_compute_firewall.app_to_db: Refreshing state... [id=projects/ci-s23069584-6519-lab/global/firewalls/ci-s23069584-6519-allow-app-to-db]
+module.storage.google_storage_bucket_iam_member.db_reads_backups: Refreshing state... [id=b/ci-s23069584-6519-ops/roles/storage.objectViewer/serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com/backups-prefix-only-read//resource.name.startsWith("projects/_/buckets/ci-s23069584-6519-ops/objects/backups/") || api.getAttribute("storage.googleapis.com/objectListPrefix", "").startsWith("backups/")]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+  ~ update in-place
+
+Terraform will perform the following actions:
+
+  # module.cluster.google_compute_health_check.node will be created
+  + resource "google_compute_health_check" "node" {
+      + check_interval_sec  = 15
+      + creation_timestamp  = (known after apply)
+      + healthy_threshold   = 2
+      + id                  = (known after apply)
+      + name                = "ci-s23069584-6519-node-hc"
+      + project             = "ci-s23069584-6519-lab"
+      + self_link           = (known after apply)
+      + timeout_sec         = 5
+      + type                = (known after apply)
+      + unhealthy_threshold = 4
+
+      + log_config (known after apply)
+
+      + tcp_health_check {
+          + port         = 10250
+          + proxy_header = "NONE"
+        }
+    }
+
+  # module.cluster.google_compute_instance_from_template.server will be created
+  + resource "google_compute_instance_from_template" "server" {
+      + allow_stopping_for_update  = (known after apply)
+      + can_ip_forward             = (known after apply)
+      + cpu_platform               = (known after apply)
+      + creation_timestamp         = (known after apply)
+      + current_status             = (known after apply)
+      + deletion_protection        = (known after apply)
+      + description                = (known after apply)
+      + desired_status             = (known after apply)
+      + effective_labels           = {
+          + "goog-terraform-provisioned" = "true"
+        }
+      + enable_display             = (known after apply)
+      + hostname                   = (known after apply)
+      + id                         = (known after apply)
+      + instance_id                = (known after apply)
+      + key_revocation_action_type = (known after apply)
+      + label_fingerprint          = (known after apply)
+      + labels                     = (known after apply)
+      + machine_type               = (known after apply)
+      + metadata                   = (known after apply)
+      + metadata_fingerprint       = (known after apply)
+      + metadata_startup_script    = (known after apply)
+      + min_cpu_platform           = (known after apply)
+      + name                       = "ci-s23069584-6519-k3s-server"
+      + project                    = "ci-s23069584-6519-lab"
+      + resource_policies          = (known after apply)
+      + self_link                  = (known after apply)
+      + source_instance_template   = (known after apply)
+      + tags                       = (known after apply)
+      + tags_fingerprint           = (known after apply)
+      + terraform_labels           = {
+          + "goog-terraform-provisioned" = "true"
+        }
+      + zone                       = "us-central1-a"
+
+      + advanced_machine_features (known after apply)
+
+      + attached_disk (known after apply)
+
+      + boot_disk (known after apply)
+
+      + confidential_instance_config (known after apply)
+
+      + guest_accelerator (known after apply)
+
+      + instance_encryption_key (known after apply)
+
+      + network_interface {
+          + internal_ipv6_prefix_length = (known after apply)
+          + ipv6_access_type            = (known after apply)
+          + ipv6_address                = (known after apply)
+          + name                        = (known after apply)
+          + network                     = (known after apply)
+          + network_attachment          = (known after apply)
+          + network_ip                  = "10.88.10.10"
+          + nic_type                    = (known after apply)
+          + queue_count                 = (known after apply)
+          + stack_type                  = (known after apply)
+          + subnetwork                  = "projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-app"
+          + subnetwork_project          = (known after apply)
+
+          + access_config (known after apply)
+
+          + alias_ip_range (known after apply)
+
+          + ipv6_access_config (known after apply)
+        }
+
+      + network_performance_config (known after apply)
+
+      + params (known after apply)
+
+      + reservation_affinity (known after apply)
+
+      + scheduling (known after apply)
+
+      + scratch_disk (known after apply)
+
+      + service_account (known after apply)
+    }
+
+  # module.cluster.google_compute_instance_template.agent will be created
+  + resource "google_compute_instance_template" "agent" {
+      + can_ip_forward       = false
+      + creation_timestamp   = (known after apply)
+      + effective_labels     = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "k3s-agent"
+        }
+      + id                   = (known after apply)
+      + labels               = {
+          + "course"  = "css4005"
+          + "project" = "ci-s23069584-6519"
+          + "role"    = "k3s-agent"
+        }
+      + machine_type         = "e2-small"
+      + metadata             = {
+          + "block-project-ssh-keys" = "TRUE"
+          + "enable-oslogin"         = "TRUE"
+          + "startup-script"         = <<-EOT
+                #!/bin/bash
+                # k3s AGENT -- startup script of the autoscaled instance template (MIG, 2 zones).
+                # Joins the cluster at boot; the join token is read from Secret Manager (never hard-coded).
+                # Rendered by Terraform templatefile(): shell variables use $VAR (no braces) on purpose.
+                set -euo pipefail
+                exec > >(tee -a /var/log/ci-startup.log) 2>&1
+                
+                PREFIX="ci-s23069584-6519"
+                PROJECT="ci-s23069584-6519-lab"
+                SERVER_IP="10.88.10.10"
+                K3S_VERSION="v1.31.4+k3s1"
+                MARK=/var/lib/ci-bootstrap.done
+                [ -f "$MARK" ] && { echo "already bootstrapped"; exit 0; }
+                
+                export DEBIAN_FRONTEND=noninteractive
+                apt-get update -y
+                apt-get install -y jq curl ca-certificates unattended-upgrades
+                cat > /etc/apt/apt.conf.d/20auto-upgrades <<EOT
+                APT::Periodic::Update-Package-Lists "1";
+                APT::Periodic::Unattended-Upgrade "1";
+                EOT
+                
+                META=http://metadata.google.internal/computeMetadata/v1
+                token() { curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token; }
+                secret() { curl -sf -H "Authorization: Bearer $(token)" "https://secretmanager.googleapis.com/v1/projects/$PROJECT/secrets/$PREFIX-$1/versions/latest:access" | jq -r .payload.data | base64 -d; }
+                ZONE=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/zone | awk -F/ '{print $NF}')
+                
+                # wait for the control plane
+                for i in $(seq 1 90); do curl -sk --max-time 3 "https://$SERVER_IP:6443/ping" | grep -q pong && break; sleep 10; done
+                
+                K3S_TOKEN=$(secret k3s-token)
+                curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION="$K3S_VERSION" K3S_URL="https://$SERVER_IP:6443" K3S_TOKEN="$K3S_TOKEN" sh -s - agent \
+                  --node-label "topology.kubernetes.io/zone=$ZONE"
+                unset K3S_TOKEN
+                
+                # ---- Ops Agent: node metrics + pod JSON logs -> Cloud Monitoring / Logging
+                curl -sSf -o /tmp/add-ops-repo.sh https://dl.google.com/cloudagents/add-google-cloud-ops-agent-repo.sh
+                bash /tmp/add-ops-repo.sh --also-install
+                cat > /etc/google-cloud-ops-agent/config.yaml <<'EOT'
+                logging:
+                  receivers:
+                    pods:
+                      type: files
+                      include_paths: [/var/log/pods/app_*/*/*.log]
+                      record_log_file_path: true
+                  processors:
+                    parse_cri:
+                      type: parse_regex
+                      field: message
+                      regex: '^(?<time>[^ ]+) (?<stream>stdout|stderr) (?<flag>[^ ]*) (?<log>.*)$'
+                      time_key: time
+                      time_format: '%Y-%m-%dT%H:%M:%S.%L%z'
+                    parse_app_json:
+                      type: parse_json
+                      field: log
+                  service:
+                    pipelines:
+                      pods:
+                        receivers: [pods]
+                        processors: [parse_cri, parse_app_json]
+                EOT
+                systemctl restart google-cloud-ops-agent
+                
+                touch "$MARK"
+                echo "k3s agent bootstrap finished"
+            EOT
+        }
+      + metadata_fingerprint = (known after apply)
+      + name                 = (known after apply)
+      + name_prefix          = "ci-s23069584-6519-k3s-agent-"
+      + numeric_id           = (known after apply)
+      + project              = "ci-s23069584-6519-lab"
+      + region               = "us-central1"
+      + self_link            = (known after apply)
+      + self_link_unique     = (known after apply)
+      + tags_fingerprint     = (known after apply)
+      + terraform_labels     = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "k3s-agent"
+        }
+
+      + confidential_instance_config (known after apply)
+
+      + disk {
+          + architecture           = (known after apply)
+          + auto_delete            = true
+          + boot                   = true
+          + device_name            = (known after apply)
+          + disk_size_gb           = 20
+          + disk_type              = "pd-balanced"
+          + interface              = (known after apply)
+          + mode                   = (known after apply)
+          + provisioned_iops       = (known after apply)
+          + provisioned_throughput = (known after apply)
+          + source_image           = "debian-cloud/debian-12"
+          + type                   = (known after apply)
+        }
+
+      + network_interface {
+          + internal_ipv6_prefix_length = (known after apply)
+          + ipv6_access_type            = (known after apply)
+          + ipv6_address                = (known after apply)
+          + name                        = (known after apply)
+          + network                     = (known after apply)
+          + stack_type                  = (known after apply)
+          + subnetwork                  = "projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-app"
+          + subnetwork_project          = (known after apply)
+        }
+
+      + scheduling (known after apply)
+
+      + service_account {
+          + email  = "ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com"
+          + scopes = [
+              + "https://www.googleapis.com/auth/cloud-platform",
+            ]
+        }
+
+      + shielded_instance_config {
+          + enable_integrity_monitoring = true
+          + enable_secure_boot          = true
+          + enable_vtpm                 = true
+        }
+    }
+
+  # module.cluster.google_compute_instance_template.server will be created
+  + resource "google_compute_instance_template" "server" {
+      + can_ip_forward       = false
+      + creation_timestamp   = (known after apply)
+      + effective_labels     = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "k3s-server"
+        }
+      + id                   = (known after apply)
+      + labels               = {
+          + "course"  = "css4005"
+          + "project" = "ci-s23069584-6519"
+          + "role"    = "k3s-server"
+        }
+      + machine_type         = "e2-small"
+      + metadata             = {
+          + "block-project-ssh-keys" = "TRUE"
+          + "enable-oslogin"         = "TRUE"
+          + "startup-script"         = <<-EOT
+                #!/bin/bash
+                # k3s SERVER (control plane + a worker) -- instance-template startup script.
+                # Rendered by Terraform templatefile(): shell variables use $VAR (no braces) on purpose.
+                # No keys or passwords here: secrets come from Secret Manager at boot.
+                set -euo pipefail
+                exec > >(tee -a /var/log/ci-startup.log) 2>&1
+                
+                PREFIX="ci-s23069584-6519"
+                PROJECT="ci-s23069584-6519-lab"
+                REGION="us-central1"
+                OPS_BUCKET="ci-s23069584-6519-ops"
+                SERVER_IP="10.88.10.10"
+                K3S_VERSION="v1.31.4+k3s1"
+                MARK=/var/lib/ci-bootstrap.done
+                [ -f "$MARK" ] && { echo "already bootstrapped"; exit 0; }
+                
+                export DEBIAN_FRONTEND=noninteractive
+                apt-get update -y
+                apt-get install -y jq curl ca-certificates gettext-base unattended-upgrades
+                cat > /etc/apt/apt.conf.d/20auto-upgrades <<EOT
+                APT::Periodic::Update-Package-Lists "1";
+                APT::Periodic::Unattended-Upgrade "1";
+                EOT
+                
+                META=http://metadata.google.internal/computeMetadata/v1
+                token() { curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token; }
+                secret() { curl -sf -H "Authorization: Bearer $(token)" "https://secretmanager.googleapis.com/v1/projects/$PROJECT/secrets/$PREFIX-$1/versions/latest:access" | jq -r .payload.data | base64 -d; }
+                ZONE=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/zone | awk -F/ '{print $NF}')
+                
+                # ---- k3s server: join token from the secret store, zone label for topology spreading
+                K3S_TOKEN=$(secret k3s-token)
+                curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION="$K3S_VERSION" K3S_TOKEN="$K3S_TOKEN" sh -s - server \
+                  --disable servicelb \
+                  --secrets-encryption \
+                  --tls-san "$SERVER_IP" \
+                  --node-label "topology.kubernetes.io/zone=$ZONE"
+                unset K3S_TOKEN
+                
+                export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
+                for i in $(seq 1 60); do kubectl get nodes >/dev/null 2>&1 && break; sleep 5; done
+                
+                mkdir -p /var/lib/rancher/k3s/server/manifests
+                # ---- Traefik as NodePort 30080: the cloud HTTP(S) LB forwards to this port on every agent
+                cat > /var/lib/rancher/k3s/server/manifests/traefik-config.yaml <<EOT
+                apiVersion: helm.cattle.io/v1
+                kind: HelmChartConfig
+                metadata:
+                  name: traefik
+                  namespace: kube-system
+                spec:
+                  valuesContent: |-
+                    service:
+                      type: NodePort
+                    ports:
+                      web:
+                        nodePort: 30080
+                      websecure:
+                        nodePort: 30443
+                    deployment:
+                      replicas: 2
+                EOT
+                
+                # ---- namespace + image pull secret (refreshed every 4 min from the node's SA token: the metadata server may hand out a token
+                #      with only ~5 min of life left, so a longer interval leaves windows where pulls fail with 401)
+                kubectl create namespace app --dry-run=client -o yaml | kubectl apply -f -
+                cat > /usr/local/bin/refresh-regcred.sh <<'EOS'
+                #!/bin/bash
+                set -euo pipefail
+                export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
+                META=http://metadata.google.internal/computeMetadata/v1
+                REGION=$(cat /etc/ci-region)
+                T=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token)
+                kubectl -n app create secret docker-registry regcred --docker-server="$REGION-docker.pkg.dev" \
+                  --docker-username=oauth2accesstoken --docker-password="$T" --dry-run=client -o yaml | kubectl apply -f -
+                kubectl -n app patch serviceaccount default -p '{"imagePullSecrets":[{"name":"regcred"}]}'
+                EOS
+                chmod 0750 /usr/local/bin/refresh-regcred.sh
+                echo "$REGION" > /etc/ci-region
+                /usr/local/bin/refresh-regcred.sh
+                cat > /etc/systemd/system/refresh-regcred.service <<EOT
+                [Unit]
+                Description=Refresh the Artifact Registry pull secret
+                [Service]
+                Type=oneshot
+                ExecStart=/usr/local/bin/refresh-regcred.sh
+                EOT
+                cat > /etc/systemd/system/refresh-regcred.timer <<EOT
+                [Unit]
+                Description=Refresh the pull secret every 4 minutes
+                [Timer]
+                OnBootSec=5min
+                OnUnitActiveSec=4min
+                [Install]
+                WantedBy=timers.target
+                EOT
+                
+                # ---- application Secret created from Secret Manager (never in git); mounted as files by the pods
+                umask 077
+                SECDIR=$(mktemp -d /dev/shm/appsecrets.XXXX)
+                secret db-app-rw > "$SECDIR/DB_PASSWORD"
+                secret secret-key > "$SECDIR/SECRET_KEY"
+                kubectl -n app create secret generic app-secrets \
+                  --from-file=DB_PASSWORD="$SECDIR/DB_PASSWORD" --from-file=SECRET_KEY="$SECDIR/SECRET_KEY" \
+                  --dry-run=client -o yaml | kubectl apply -f -
+                rm -rf "$SECDIR"
+                umask 022
+                
+                # ---- manifests from the ops bucket (uploaded by Terraform), rendered with envsubst
+                export IMAGE='us-central1-docker.pkg.dev/ci-s23069584-6519-lab/ci-s23069584-6519-repo/course-feedback:bootstrap' APP_NAME='course-feedback' APP_OWNER='Akhmetzhanov Kalzhan (s23069584)' FILES_BUCKET='ci-s23069584-6519-files'
+                export DB_URL='mysql+pymysql://app_rw:${DB_PASSWORD}@db.ci-s23069584-6519.internal:3306/campus' HPA_CPU='50' PASSWORD_MIN_LENGTH='15'
+                export PASSWORD_REQUIRE_SYMBOL='true'  # DB_URL keeps a literal $DB_PASSWORD placeholder: the app fills it from DB_PASSWORD_FILE
+                mkdir -p /opt/ci/manifests
+                for f in 00-namespace.yaml 05-coredns-custom.yaml 10-configmap.yaml 20-deployment.yaml 30-service.yaml 40-ingress.yaml 50-hpa.yaml 60-pdb.yaml 70-networkpolicy.yaml; do
+                  curl -sf -H "Authorization: Bearer $(token)" "https://storage.googleapis.com/storage/v1/b/$OPS_BUCKET/o/deploy%2F$f?alt=media" -o "/opt/ci/manifests/$f"
+                done
+                VARS='$IMAGE $APP_NAME $APP_OWNER $FILES_BUCKET $DB_URL $HPA_CPU $PASSWORD_MIN_LENGTH $PASSWORD_REQUIRE_SYMBOL'
+                for f in /opt/ci/manifests/*.yaml; do envsubst "$VARS" < "$f" | kubectl apply -f - ; done
+                
+                # ---- keep the cluster DNS on this (never autoscaled-away) node: when the autoscaler deletes an agent VM that
+                # ---- hosts CoreDNS, every pod loses name resolution until it is rescheduled (seen on the first deploy)
+                kubectl -n kube-system patch deployment coredns -p '{"spec":{"template":{"spec":{"nodeSelector":{"node-role.kubernetes.io/control-plane":"true"}}}}}'
+                
+                # ---- cluster metrics -> Cloud Monitoring (ready pods, restarts, HPA replicas, nodes)
+                cat > /usr/local/bin/k8s-metrics.sh <<'EOS'
+                #!/bin/bash
+                set -euo pipefail
+                export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
+                META=http://metadata.google.internal/computeMetadata/v1; H='Metadata-Flavor: Google'
+                PROJECT=$(curl -sf -H "$H" $META/project/project-id); ID=$(curl -sf -H "$H" $META/instance/id)
+                ZONE=$(curl -sf -H "$H" $META/instance/zone | awk -F/ '{print $NF}'); NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+                # nodes of VMs deleted by the autoscaler stay NotReady forever: drop those NotReady for > 10 min
+                # (a VM that is merely restarting registers itself again, so this is safe). The k3s node-password secret must go too:
+                # the MIG recreates a VM under the SAME name with a new password, and the server rejects it while the old secret exists
+                for N in $(kubectl get nodes -o json | jq -r '.items[] | select(([.status.conditions[]|select(.type=="Ready")][0].status)!="True") | select((now - ([.status.conditions[]|select(.type=="Ready")][0].lastTransitionTime|fromdateiso8601)) > 600) | .metadata.name'); do kubectl delete node "$N" || true; kubectl -n kube-system delete secret "$N.node-password.k3s" --ignore-not-found || true; done
+                READY=$(kubectl -n app get pods -o json | jq '[.items[] | select(.status.phase=="Running" and ([.status.containerStatuses[]?.ready] | all))] | length')
+                RESTARTS=$(kubectl -n app get pods -o json | jq '[.items[].status.containerStatuses[]?.restartCount] | add // 0')
+                HPA=$(kubectl -n app get hpa -o jsonpath='{.items[0].status.currentReplicas}' 2>/dev/null || echo 0); HPA=${HPA:-0}
+                NODES=$(kubectl get nodes --no-headers | awk '$2=="Ready"' | wc -l)
+                T=$(curl -sf -H "$H" $META/instance/service-accounts/default/token | jq -r .access_token)
+                series() { jq -n --arg m "$1" --argjson v "$2" --arg p "$PROJECT" --arg i "$ID" --arg z "$ZONE" --arg t "$NOW" \
+                  '{metric:{type:("custom.googleapis.com/k8s/"+$m)},resource:{type:"gce_instance",labels:{project_id:$p,instance_id:$i,zone:$z}},points:[{interval:{endTime:$t},value:{int64Value:$v}}]}'; }
+                jq -n --argjson a "$(series ready_pods $READY)" --argjson b "$(series pod_restarts $RESTARTS)" \
+                      --argjson c "$(series hpa_replicas $HPA)" --argjson d "$(series ready_nodes $NODES)" '{timeSeries:[$a,$b,$c,$d]}' \
+                 | curl -sf -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d @- \
+                   "https://monitoring.googleapis.com/v3/projects/$PROJECT/timeSeries" >/dev/null
+                EOS
+                chmod 0750 /usr/local/bin/k8s-metrics.sh
+                cat > /etc/systemd/system/k8s-metrics.service <<EOT
+                [Unit]
+                Description=Publish Kubernetes metrics
+                [Service]
+                Type=oneshot
+                ExecStart=/usr/local/bin/k8s-metrics.sh
+                EOT
+                cat > /etc/systemd/system/k8s-metrics.timer <<EOT
+                [Unit]
+                Description=Publish Kubernetes metrics every minute
+                [Timer]
+                OnBootSec=3min
+                OnUnitActiveSec=1min
+                [Install]
+                WantedBy=timers.target
+                EOT
+                systemctl daemon-reload
+                systemctl enable --now refresh-regcred.timer k8s-metrics.timer
+                
+                # ---- Ops Agent: node metrics + pod JSON logs (request_id preserved) -> Cloud Logging
+                curl -sSf -o /tmp/add-ops-repo.sh https://dl.google.com/cloudagents/add-google-cloud-ops-agent-repo.sh
+                bash /tmp/add-ops-repo.sh --also-install
+                cat > /etc/google-cloud-ops-agent/config.yaml <<'EOT'
+                logging:
+                  receivers:
+                    pods:
+                      type: files
+                      include_paths: [/var/log/pods/app_*/*/*.log]
+                      record_log_file_path: true
+                  processors:
+                    parse_cri:
+                      type: parse_regex
+                      field: message
+                      regex: '^(?<time>[^ ]+) (?<stream>stdout|stderr) (?<flag>[^ ]*) (?<log>.*)$'
+                      time_key: time
+                      time_format: '%Y-%m-%dT%H:%M:%S.%L%z'
+                    parse_app_json:
+                      type: parse_json
+                      field: log
+                  service:
+                    pipelines:
+                      pods:
+                        receivers: [pods]
+                        processors: [parse_cri, parse_app_json]
+                EOT
+                systemctl restart google-cloud-ops-agent
+                
+                touch "$MARK"
+                echo "k3s server bootstrap finished"
+            EOT
+        }
+      + metadata_fingerprint = (known after apply)
+      + name                 = (known after apply)
+      + name_prefix          = "ci-s23069584-6519-k3s-server-"
+      + numeric_id           = (known after apply)
+      + project              = "ci-s23069584-6519-lab"
+      + region               = "us-central1"
+      + self_link            = (known after apply)
+      + self_link_unique     = (known after apply)
+      + tags_fingerprint     = (known after apply)
+      + terraform_labels     = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "k3s-server"
+        }
+
+      + confidential_instance_config (known after apply)
+
+      + disk {
+          + architecture           = (known after apply)
+          + auto_delete            = true
+          + boot                   = true
+          + device_name            = (known after apply)
+          + disk_size_gb           = 20
+          + disk_type              = "pd-balanced"
+          + interface              = (known after apply)
+          + mode                   = (known after apply)
+          + provisioned_iops       = (known after apply)
+          + provisioned_throughput = (known after apply)
+          + source_image           = "debian-cloud/debian-12"
+          + type                   = (known after apply)
+        }
+
+      + network_interface {
+          + internal_ipv6_prefix_length = (known after apply)
+          + ipv6_access_type            = (known after apply)
+          + ipv6_address                = (known after apply)
+          + name                        = (known after apply)
+          + network                     = (known after apply)
+          + stack_type                  = (known after apply)
+          + subnetwork                  = "projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-app"
+          + subnetwork_project          = (known after apply)
+        }
+
+      + scheduling (known after apply)
+
+      + service_account {
+          + email  = "ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com"
+          + scopes = [
+              + "https://www.googleapis.com/auth/cloud-platform",
+            ]
+        }
+
+      + shielded_instance_config {
+          + enable_integrity_monitoring = true
+          + enable_secure_boot          = true
+          + enable_vtpm                 = true
+        }
+    }
+
+  # module.cluster.google_compute_region_autoscaler.agents will be created
+  + resource "google_compute_region_autoscaler" "agents" {
+      + creation_timestamp = (known after apply)
+      + id                 = (known after apply)
+      + name               = "ci-s23069584-6519-k3s-agents-as"
+      + project            = "ci-s23069584-6519-lab"
+      + region             = "us-central1"
+      + self_link          = (known after apply)
+      + target             = (known after apply)
+
+      + autoscaling_policy {
+          + cooldown_period = 60
+          + max_replicas    = 4
+          + min_replicas    = 2
+          + mode            = "ON"
+
+          + cpu_utilization {
+              + predictive_method = "NONE"
+              + target            = 0.6
+            }
+
+          + scale_in_control {
+              + time_window_sec = 300
+
+              + max_scaled_in_replicas {
+                  + fixed = 1
+                }
+            }
+        }
+    }
+
+  # module.cluster.google_compute_region_instance_group_manager.agents will be created
+  + resource "google_compute_region_instance_group_manager" "agents" {
+      + base_instance_name               = "ci-s23069584-6519-k3s-agent"
+      + creation_timestamp               = (known after apply)
+      + distribution_policy_target_shape = (known after apply)
+      + distribution_policy_zones        = [
+          + "us-central1-a",
+          + "us-central1-b",
+        ]
+      + fingerprint                      = (known after apply)
+      + id                               = (known after apply)
+      + instance_group                   = (known after apply)
+      + instance_group_manager_id        = (known after apply)
+      + list_managed_instances_results   = "PAGELESS"
+      + name                             = "ci-s23069584-6519-k3s-agents"
+      + project                          = "ci-s23069584-6519-lab"
+      + region                           = "us-central1"
+      + self_link                        = (known after apply)
+      + status                           = (known after apply)
+      + target_size                      = (known after apply)
+      + target_stopped_size              = (known after apply)
+      + target_suspended_size            = (known after apply)
+      + wait_for_instances               = false
+      + wait_for_instances_status        = "STABLE"
+
+      + auto_healing_policies {
+          + health_check      = (known after apply)
+          + initial_delay_sec = 420
+        }
+
+      + instance_lifecycle_policy (known after apply)
+
+      + named_port {
+          + name = "http"
+          + port = 30080
+        }
+
+      + standby_policy (known after apply)
+
+      + update_policy {
+          + max_surge_fixed       = 3
+          + max_unavailable_fixed = 0
+          + minimal_action        = "REPLACE"
+          + type                  = "PROACTIVE"
+        }
+
+      + version {
+          + instance_template = (known after apply)
+        }
+    }
+
+  # module.database.google_compute_disk.data["primary"] will be created
+  + resource "google_compute_disk" "data" {
+      + access_mode                    = (known after apply)
+      + create_snapshot_before_destroy = false
+      + creation_timestamp             = (known after apply)
+      + disk_id                        = (known after apply)
+      + effective_labels               = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "db-primary-data"
+        }
+      + enable_confidential_compute    = (known after apply)
+      + id                             = (known after apply)
+      + label_fingerprint              = (known after apply)
+      + labels                         = {
+          + "course"  = "css4005"
+          + "project" = "ci-s23069584-6519"
+          + "role"    = "db-primary-data"
+        }
+      + last_attach_timestamp          = (known after apply)
+      + last_detach_timestamp          = (known after apply)
+      + licenses                       = (known after apply)
+      + name                           = "ci-s23069584-6519-db-primary-data"
+      + physical_block_size_bytes      = (known after apply)
+      + project                        = "ci-s23069584-6519-lab"
+      + provisioned_iops               = (known after apply)
+      + provisioned_throughput         = (known after apply)
+      + self_link                      = (known after apply)
+      + size                           = 10
+      + source_disk_id                 = (known after apply)
+      + source_image_id                = (known after apply)
+      + source_instant_snapshot_id     = (known after apply)
+      + source_snapshot_id             = (known after apply)
+      + terraform_labels               = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "db-primary-data"
+        }
+      + type                           = "pd-balanced"
+      + users                          = (known after apply)
+      + zone                           = "us-central1-a"
+
+      + guest_os_features (known after apply)
+    }
+
+  # module.database.google_compute_disk.data["replica"] will be created
+  + resource "google_compute_disk" "data" {
+      + access_mode                    = (known after apply)
+      + create_snapshot_before_destroy = false
+      + creation_timestamp             = (known after apply)
+      + disk_id                        = (known after apply)
+      + effective_labels               = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "db-replica-data"
+        }
+      + enable_confidential_compute    = (known after apply)
+      + id                             = (known after apply)
+      + label_fingerprint              = (known after apply)
+      + labels                         = {
+          + "course"  = "css4005"
+          + "project" = "ci-s23069584-6519"
+          + "role"    = "db-replica-data"
+        }
+      + last_attach_timestamp          = (known after apply)
+      + last_detach_timestamp          = (known after apply)
+      + licenses                       = (known after apply)
+      + name                           = "ci-s23069584-6519-db-replica-data"
+      + physical_block_size_bytes      = (known after apply)
+      + project                        = "ci-s23069584-6519-lab"
+      + provisioned_iops               = (known after apply)
+      + provisioned_throughput         = (known after apply)
+      + self_link                      = (known after apply)
+      + size                           = 10
+      + source_disk_id                 = (known after apply)
+      + source_image_id                = (known after apply)
+      + source_instant_snapshot_id     = (known after apply)
+      + source_snapshot_id             = (known after apply)
+      + terraform_labels               = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "db-replica-data"
+        }
+      + type                           = "pd-balanced"
+      + users                          = (known after apply)
+      + zone                           = "us-central1-b"
+
+      + guest_os_features (known after apply)
+    }
+
+  # module.database.google_compute_disk_resource_policy_attachment.snap["primary"] will be created
+  + resource "google_compute_disk_resource_policy_attachment" "snap" {
+      + disk    = "ci-s23069584-6519-db-primary-data"
+      + id      = (known after apply)
+      + name    = "ci-s23069584-6519-db-snapshots"
+      + project = "ci-s23069584-6519-lab"
+      + zone    = "us-central1-a"
+    }
+
+  # module.database.google_compute_disk_resource_policy_attachment.snap["replica"] will be created
+  + resource "google_compute_disk_resource_policy_attachment" "snap" {
+      + disk    = "ci-s23069584-6519-db-replica-data"
+      + id      = (known after apply)
+      + name    = "ci-s23069584-6519-db-snapshots"
+      + project = "ci-s23069584-6519-lab"
+      + zone    = "us-central1-b"
+    }
+
+  # module.database.google_compute_instance_from_template.db["primary"] will be created
+  + resource "google_compute_instance_from_template" "db" {
+      + allow_stopping_for_update  = (known after apply)
+      + can_ip_forward             = (known after apply)
+      + cpu_platform               = (known after apply)
+      + creation_timestamp         = (known after apply)
+      + current_status             = (known after apply)
+      + deletion_protection        = (known after apply)
+      + description                = (known after apply)
+      + desired_status             = (known after apply)
+      + effective_labels           = {
+          + "goog-terraform-provisioned" = "true"
+        }
+      + enable_display             = (known after apply)
+      + hostname                   = (known after apply)
+      + id                         = (known after apply)
+      + instance_id                = (known after apply)
+      + key_revocation_action_type = (known after apply)
+      + label_fingerprint          = (known after apply)
+      + labels                     = (known after apply)
+      + machine_type               = (known after apply)
+      + metadata                   = (known after apply)
+      + metadata_fingerprint       = (known after apply)
+      + metadata_startup_script    = (known after apply)
+      + min_cpu_platform           = (known after apply)
+      + name                       = "ci-s23069584-6519-db-primary"
+      + project                    = "ci-s23069584-6519-lab"
+      + resource_policies          = (known after apply)
+      + self_link                  = (known after apply)
+      + source_instance_template   = (known after apply)
+      + tags                       = (known after apply)
+      + tags_fingerprint           = (known after apply)
+      + terraform_labels           = {
+          + "goog-terraform-provisioned" = "true"
+        }
+      + zone                       = "us-central1-a"
+
+      + advanced_machine_features (known after apply)
+
+      + attached_disk {
+          + device_name                     = "mysql-data"
+          + disk_encryption_key_raw         = (sensitive value)
+          + disk_encryption_key_rsa         = (sensitive value)
+          + disk_encryption_key_sha256      = (known after apply)
+          + disk_encryption_service_account = (known after apply)
+          + force_attach                    = (known after apply)
+          + kms_key_self_link               = (known after apply)
+          + mode                            = (known after apply)
+          + source                          = (known after apply)
+        }
+
+      + boot_disk (known after apply)
+
+      + confidential_instance_config (known after apply)
+
+      + guest_accelerator (known after apply)
+
+      + instance_encryption_key (known after apply)
+
+      + network_interface {
+          + internal_ipv6_prefix_length = (known after apply)
+          + ipv6_access_type            = (known after apply)
+          + ipv6_address                = (known after apply)
+          + name                        = (known after apply)
+          + network                     = (known after apply)
+          + network_attachment          = (known after apply)
+          + network_ip                  = "10.88.20.10"
+          + nic_type                    = (known after apply)
+          + queue_count                 = (known after apply)
+          + stack_type                  = (known after apply)
+          + subnetwork                  = "projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-db"
+          + subnetwork_project          = (known after apply)
+
+          + access_config (known after apply)
+
+          + alias_ip_range (known after apply)
+
+          + ipv6_access_config (known after apply)
+        }
+
+      + network_performance_config (known after apply)
+
+      + params (known after apply)
+
+      + reservation_affinity (known after apply)
+
+      + scheduling (known after apply)
+
+      + scratch_disk (known after apply)
+
+      + service_account (known after apply)
+    }
+
+  # module.database.google_compute_instance_from_template.db["replica"] will be created
+  + resource "google_compute_instance_from_template" "db" {
+      + allow_stopping_for_update  = (known after apply)
+      + can_ip_forward             = (known after apply)
+      + cpu_platform               = (known after apply)
+      + creation_timestamp         = (known after apply)
+      + current_status             = (known after apply)
+      + deletion_protection        = (known after apply)
+      + description                = (known after apply)
+      + desired_status             = (known after apply)
+      + effective_labels           = {
+          + "goog-terraform-provisioned" = "true"
+        }
+      + enable_display             = (known after apply)
+      + hostname                   = (known after apply)
+      + id                         = (known after apply)
+      + instance_id                = (known after apply)
+      + key_revocation_action_type = (known after apply)
+      + label_fingerprint          = (known after apply)
+      + labels                     = (known after apply)
+      + machine_type               = (known after apply)
+      + metadata                   = (known after apply)
+      + metadata_fingerprint       = (known after apply)
+      + metadata_startup_script    = (known after apply)
+      + min_cpu_platform           = (known after apply)
+      + name                       = "ci-s23069584-6519-db-replica"
+      + project                    = "ci-s23069584-6519-lab"
+      + resource_policies          = (known after apply)
+      + self_link                  = (known after apply)
+      + source_instance_template   = (known after apply)
+      + tags                       = (known after apply)
+      + tags_fingerprint           = (known after apply)
+      + terraform_labels           = {
+          + "goog-terraform-provisioned" = "true"
+        }
+      + zone                       = "us-central1-b"
+
+      + advanced_machine_features (known after apply)
+
+      + attached_disk {
+          + device_name                     = "mysql-data"
+          + disk_encryption_key_raw         = (sensitive value)
+          + disk_encryption_key_rsa         = (sensitive value)
+          + disk_encryption_key_sha256      = (known after apply)
+          + disk_encryption_service_account = (known after apply)
+          + force_attach                    = (known after apply)
+          + kms_key_self_link               = (known after apply)
+          + mode                            = (known after apply)
+          + source                          = (known after apply)
+        }
+
+      + boot_disk (known after apply)
+
+      + confidential_instance_config (known after apply)
+
+      + guest_accelerator (known after apply)
+
+      + instance_encryption_key (known after apply)
+
+      + network_interface {
+          + internal_ipv6_prefix_length = (known after apply)
+          + ipv6_access_type            = (known after apply)
+          + ipv6_address                = (known after apply)
+          + name                        = (known after apply)
+          + network                     = (known after apply)
+          + network_attachment          = (known after apply)
+          + network_ip                  = "10.88.20.11"
+          + nic_type                    = (known after apply)
+          + queue_count                 = (known after apply)
+          + stack_type                  = (known after apply)
+          + subnetwork                  = "projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-db"
+          + subnetwork_project          = (known after apply)
+
+          + access_config (known after apply)
+
+          + alias_ip_range (known after apply)
+
+          + ipv6_access_config (known after apply)
+        }
+
+      + network_performance_config (known after apply)
+
+      + params (known after apply)
+
+      + reservation_affinity (known after apply)
+
+      + scheduling (known after apply)
+
+      + scratch_disk (known after apply)
+
+      + service_account (known after apply)
+    }
+
+  # module.database.google_compute_instance_template.db["primary"] will be created
+  + resource "google_compute_instance_template" "db" {
+      + can_ip_forward       = false
+      + creation_timestamp   = (known after apply)
+      + effective_labels     = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "db-primary"
+        }
+      + id                   = (known after apply)
+      + labels               = {
+          + "course"  = "css4005"
+          + "project" = "ci-s23069584-6519"
+          + "role"    = "db-primary"
+        }
+      + machine_type         = "e2-small"
+      + metadata             = {
+          + "block-project-ssh-keys" = "TRUE"
+          + "enable-oslogin"         = "TRUE"
+          + "ops-bucket"             = "ci-s23069584-6519-ops"
+          + "startup-script"         = <<-EOT
+                #!/bin/bash
+                # MySQL 8.0 node (role: primary) -- instance-template startup script.
+                # Fully unattended: no keys, no passwords in this file. Secrets are fetched from
+                # Secret Manager with the VM's service account. Idempotent via a marker file.
+                # NOTE: this file is rendered by Terraform templatefile(); shell variables are written
+                # without braces ($VAR) on purpose so they do not clash with Terraform's interpolation.
+                set -euo pipefail
+                exec > >(tee -a /var/log/ci-startup.log) 2>&1
+                
+                ROLE="primary"
+                PREFIX="ci-s23069584-6519"
+                PROJECT="ci-s23069584-6519-lab"
+                OPS_BUCKET="ci-s23069584-6519-ops"
+                PRIMARY_IP="10.88.20.10"
+                APP_HOST="10.88.10.%"
+                DB_HOST="10.88.20.%"
+                MIN_LEN="15"
+                SERVER_ID="1"
+                MARK=/var/lib/ci-bootstrap.done
+                
+                [ -f "$MARK" ] && { echo "already bootstrapped"; exit 0; }
+                
+                export DEBIAN_FRONTEND=noninteractive
+                apt-get update -y
+                apt-get install -y jq curl unattended-upgrades
+                
+                # ---- patching: automatic security updates ----------------------------------
+                cat > /etc/apt/apt.conf.d/20auto-upgrades <<EOF
+                APT::Periodic::Update-Package-Lists "1";
+                APT::Periodic::Unattended-Upgrade "1";
+                EOF
+                
+                # ---- helpers: secrets via metadata token (no gcloud, no key files) -------
+                token() { curl -sf -H 'Metadata-Flavor: Google' 'http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token' | jq -r .access_token; }
+                secret() { curl -sf -H "Authorization: Bearer $(token)" "https://secretmanager.googleapis.com/v1/projects/$PROJECT/secrets/$PREFIX-$1/versions/latest:access" | jq -r .payload.data | base64 -d; }
+                
+                # ---- data disk: separate from the OS disk, mounted where MySQL keeps its data
+                DEV=/dev/disk/by-id/google-mysql-data
+                for i in $(seq 1 30); do [ -b "$DEV" ] && break; sleep 2; done
+                blkid "$DEV" >/dev/null 2>&1 || mkfs.ext4 -m 0 -F "$DEV"
+                mkdir -p /var/lib/mysql
+                UUID=$(blkid -s UUID -o value "$DEV")
+                grep -q "$UUID" /etc/fstab || echo "UUID=$UUID /var/lib/mysql ext4 defaults,nofail 0 2" >> /etc/fstab
+                mountpoint -q /var/lib/mysql || mount /var/lib/mysql
+                rmdir /var/lib/mysql/lost+found 2>/dev/null || true
+                
+                # ---- MySQL --------------------------------------------------------------
+                apt-get install -y mysql-server
+                
+                cat > /etc/mysql/mysql.conf.d/zz-ci.cnf <<EOF
+                [mysqld]
+                bind-address = 0.0.0.0
+                mysqlx = OFF
+                skip_name_resolve = ON
+                server-id = $SERVER_ID
+                log_bin = /var/lib/mysql/binlog
+                binlog_expire_logs_seconds = 604800
+                sync_binlog = 1
+                innodb_flush_log_at_trx_commit = 1
+                gtid_mode = ON
+                enforce_gtid_consistency = ON
+                log_replica_updates = ON
+                innodb_buffer_pool_size = 256M
+                max_connections = 100
+                EOF
+                systemctl restart mysql
+                
+                # Passwords (never written to disk except mysql's own credential store)
+                ADMIN_PW=$(secret db-admin)
+                RW_PW=$(secret db-app-rw)
+                RO_PW=$(secret db-app-ro)
+                REPL_PW=$(secret db-repl)
+                MON_PW=$(secret db-monitor)
+                
+                # root uses auth_socket on Ubuntu -> local root access without a password
+                # Server-side password policy (variant: min length $MIN_LEN, symbol required => MEDIUM policy)
+                mysql <<SQL
+                SET sql_log_bin = 0;
+                INSTALL COMPONENT 'file://component_validate_password';
+                SET sql_log_bin = 1;
+                SET PERSIST validate_password.length = $MIN_LEN;
+                SET PERSIST validate_password.policy = 'MEDIUM';
+                SET PERSIST validate_password.mixed_case_count = 1;
+                SET PERSIST validate_password.number_count = 1;
+                SET PERSIST validate_password.special_char_count = 1;
+                SQL
+                
+                # ---- PRIMARY: schema + three least-privilege roles + replication + monitoring users
+                mysql <<SQL
+                CREATE DATABASE IF NOT EXISTS campus;
+                CREATE USER IF NOT EXISTS 'admin'@'localhost' IDENTIFIED BY '$ADMIN_PW';
+                GRANT ALL PRIVILEGES ON campus.* TO 'admin'@'localhost';
+                CREATE USER IF NOT EXISTS 'app_rw'@'$APP_HOST' IDENTIFIED BY '$RW_PW' WITH MAX_USER_CONNECTIONS 50;
+                GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX ON campus.* TO 'app_rw'@'$APP_HOST';
+                CREATE USER IF NOT EXISTS 'app_ro'@'$APP_HOST' IDENTIFIED BY '$RO_PW' WITH MAX_USER_CONNECTIONS 10;
+                GRANT SELECT ON campus.* TO 'app_ro'@'$APP_HOST';
+                CREATE USER IF NOT EXISTS 'repl'@'$DB_HOST' IDENTIFIED BY '$REPL_PW';
+                GRANT REPLICATION SLAVE ON *.* TO 'repl'@'$DB_HOST';
+                CREATE USER IF NOT EXISTS 'monitor'@'localhost' IDENTIFIED BY '$MON_PW';
+                GRANT PROCESS, REPLICATION CLIENT ON *.* TO 'monitor'@'localhost';
+                GRANT SELECT ON performance_schema.* TO 'monitor'@'localhost';
+                FLUSH PRIVILEGES;
+                SQL
+                
+                # ---- scheduled logical backups to the bucket (RPO: every 2 h, snapshots every 4 h) ------
+                cat > /usr/local/bin/mysql-backup.sh <<'EOS'
+                #!/bin/bash
+                # Logical backup of the campus schema -> gs://<ops bucket>/backups/mysql/ (retention = bucket lifecycle)
+                set -euo pipefail
+                META='http://metadata.google.internal/computeMetadata/v1'
+                BUCKET=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/attributes/ops-bucket)
+                [ "$(mysql -N -e 'SELECT @@global.read_only')" = "1" ] && { echo "read-only node, skipping"; exit 0; }
+                TS=$(date -u +%Y%m%dT%H%M%SZ)
+                F=/var/tmp/campus-$TS.sql.gz
+                mysqldump --single-transaction --routines --events --triggers --set-gtid-purged=OFF --databases campus | gzip > "$F"
+                T=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token)
+                curl -sf -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/gzip' --data-binary @"$F" \
+                  "https://storage.googleapis.com/upload/storage/v1/b/$BUCKET/o?uploadType=media&name=backups/mysql/$(hostname)-$TS.sql.gz" >/dev/null
+                rm -f "$F"
+                logger -t mysql-backup "uploaded backups/mysql/$(hostname)-$TS.sql.gz"
+                EOS
+                chmod 0750 /usr/local/bin/mysql-backup.sh
+                
+                cat > /etc/systemd/system/mysql-backup.service <<EOF
+                [Unit]
+                Description=Logical MySQL backup to the ops bucket
+                [Service]
+                Type=oneshot
+                ExecStart=/usr/local/bin/mysql-backup.sh
+                EOF
+                cat > /etc/systemd/system/mysql-backup.timer <<EOF
+                [Unit]
+                Description=Logical MySQL backup every 2 hours
+                [Timer]
+                OnCalendar=*-*-* 00/2:15:00
+                Persistent=true
+                [Install]
+                WantedBy=timers.target
+                EOF
+                
+                # ---- replication lag -> custom Cloud Monitoring metric (feeds the dashboard + alert)
+                cat > /usr/local/bin/repl-lag-metric.sh <<'EOS'
+                #!/bin/bash
+                set -euo pipefail
+                META='http://metadata.google.internal/computeMetadata/v1'
+                H='Metadata-Flavor: Google'
+                [ "$(mysql -N -e 'SELECT @@global.read_only')" = "1" ] || exit 0   # only meaningful on the replica
+                LAG=$(mysql -e 'SHOW REPLICA STATUS\G' | awk '/Seconds_Behind_Source/ {print $2}')
+                { [ -z "$LAG" ] || [ "$LAG" = "NULL" ]; } && LAG=99999   # replication broken
+                PROJECT=$(curl -sf -H "$H" $META/project/project-id)
+                ID=$(curl -sf -H "$H" $META/instance/id)
+                ZONE=$(curl -sf -H "$H" $META/instance/zone | awk -F/ '{print $NF}')
+                NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+                T=$(curl -sf -H "$H" $META/instance/service-accounts/default/token | jq -r .access_token)
+                jq -n --arg p "$PROJECT" --arg i "$ID" --arg z "$ZONE" --arg t "$NOW" --argjson v "$LAG" \
+                 '{timeSeries:[{metric:{type:"custom.googleapis.com/mysql/replication_lag_seconds"},resource:{type:"gce_instance",labels:{project_id:$p,instance_id:$i,zone:$z}},points:[{interval:{endTime:$t},value:{int64Value:$v}}]}]}' \
+                 | curl -sf -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d @- \
+                   "https://monitoring.googleapis.com/v3/projects/$PROJECT/timeSeries" >/dev/null
+                EOS
+                chmod 0750 /usr/local/bin/repl-lag-metric.sh
+                cat > /etc/systemd/system/repl-lag.service <<EOF
+                [Unit]
+                Description=Publish MySQL replication lag
+                [Service]
+                Type=oneshot
+                ExecStart=/usr/local/bin/repl-lag-metric.sh
+                EOF
+                cat > /etc/systemd/system/repl-lag.timer <<EOF
+                [Unit]
+                Description=Publish MySQL replication lag every minute
+                [Timer]
+                OnBootSec=2min
+                OnUnitActiveSec=1min
+                [Install]
+                WantedBy=timers.target
+                EOF
+                
+                # ---- failover helper (used by scripts/failover-drill.sh through IAP) ----------
+                cat > /usr/local/bin/promote-replica.sh <<'EOS'
+                #!/bin/bash
+                # Promote this replica to primary. DNS is switched by the operator afterwards.
+                set -euo pipefail
+                mysql -e "STOP REPLICA; RESET REPLICA ALL; SET PERSIST super_read_only = OFF; SET PERSIST read_only = OFF;"
+                echo "promoted: read_only=$(mysql -N -e 'SELECT @@global.read_only')"
+                EOS
+                chmod 0750 /usr/local/bin/promote-replica.sh
+                
+                systemctl daemon-reload
+                systemctl enable --now mysql-backup.timer repl-lag.timer
+                
+                # ---- Ops Agent: MySQL metrics + error log -> Cloud Monitoring / Logging ------
+                curl -sSf -o /tmp/add-ops-repo.sh https://dl.google.com/cloudagents/add-google-cloud-ops-agent-repo.sh
+                bash /tmp/add-ops-repo.sh --also-install
+                install -m 0600 /dev/null /etc/google-cloud-ops-agent/config.yaml
+                cat > /etc/google-cloud-ops-agent/config.yaml <<EOF
+                metrics:
+                  receivers:
+                    mysql:
+                      type: mysql
+                      endpoint: localhost:3306
+                      username: monitor
+                      password: $MON_PW
+                  service:
+                    pipelines:
+                      mysql:
+                        receivers: [mysql]
+                logging:
+                  receivers:
+                    mysql_error:
+                      type: mysql_error
+                  service:
+                    pipelines:
+                      mysql:
+                        receivers: [mysql_error]
+                EOF
+                systemctl restart google-cloud-ops-agent
+                
+                touch "$MARK"
+                echo "bootstrap finished ($ROLE)"
+            EOT
+        }
+      + metadata_fingerprint = (known after apply)
+      + name                 = (known after apply)
+      + name_prefix          = "ci-s23069584-6519-db-primary-"
+      + numeric_id           = (known after apply)
+      + project              = "ci-s23069584-6519-lab"
+      + region               = "us-central1"
+      + self_link            = (known after apply)
+      + self_link_unique     = (known after apply)
+      + tags_fingerprint     = (known after apply)
+      + terraform_labels     = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "db-primary"
+        }
+
+      + confidential_instance_config (known after apply)
+
+      + disk {
+          + architecture           = (known after apply)
+          + auto_delete            = true
+          + boot                   = true
+          + device_name            = (known after apply)
+          + disk_size_gb           = 20
+          + disk_type              = "pd-balanced"
+          + interface              = (known after apply)
+          + mode                   = (known after apply)
+          + provisioned_iops       = (known after apply)
+          + provisioned_throughput = (known after apply)
+          + source_image           = "ubuntu-os-cloud/ubuntu-2204-lts"
+          + type                   = (known after apply)
+        }
+
+      + network_interface {
+          + internal_ipv6_prefix_length = (known after apply)
+          + ipv6_access_type            = (known after apply)
+          + ipv6_address                = (known after apply)
+          + name                        = (known after apply)
+          + network                     = (known after apply)
+          + stack_type                  = (known after apply)
+          + subnetwork                  = "projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-db"
+          + subnetwork_project          = (known after apply)
+        }
+
+      + scheduling (known after apply)
+
+      + service_account {
+          + email  = "ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com"
+          + scopes = [
+              + "https://www.googleapis.com/auth/cloud-platform",
+            ]
+        }
+
+      + shielded_instance_config {
+          + enable_integrity_monitoring = true
+          + enable_secure_boot          = true
+          + enable_vtpm                 = true
+        }
+    }
+
+  # module.database.google_compute_instance_template.db["replica"] will be created
+  + resource "google_compute_instance_template" "db" {
+      + can_ip_forward       = false
+      + creation_timestamp   = (known after apply)
+      + effective_labels     = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "db-replica"
+        }
+      + id                   = (known after apply)
+      + labels               = {
+          + "course"  = "css4005"
+          + "project" = "ci-s23069584-6519"
+          + "role"    = "db-replica"
+        }
+      + machine_type         = "e2-small"
+      + metadata             = {
+          + "block-project-ssh-keys" = "TRUE"
+          + "enable-oslogin"         = "TRUE"
+          + "ops-bucket"             = "ci-s23069584-6519-ops"
+          + "startup-script"         = <<-EOT
+                #!/bin/bash
+                # MySQL 8.0 node (role: replica) -- instance-template startup script.
+                # Fully unattended: no keys, no passwords in this file. Secrets are fetched from
+                # Secret Manager with the VM's service account. Idempotent via a marker file.
+                # NOTE: this file is rendered by Terraform templatefile(); shell variables are written
+                # without braces ($VAR) on purpose so they do not clash with Terraform's interpolation.
+                set -euo pipefail
+                exec > >(tee -a /var/log/ci-startup.log) 2>&1
+                
+                ROLE="replica"
+                PREFIX="ci-s23069584-6519"
+                PROJECT="ci-s23069584-6519-lab"
+                OPS_BUCKET="ci-s23069584-6519-ops"
+                PRIMARY_IP="10.88.20.10"
+                APP_HOST="10.88.10.%"
+                DB_HOST="10.88.20.%"
+                MIN_LEN="15"
+                SERVER_ID="2"
+                MARK=/var/lib/ci-bootstrap.done
+                
+                [ -f "$MARK" ] && { echo "already bootstrapped"; exit 0; }
+                
+                export DEBIAN_FRONTEND=noninteractive
+                apt-get update -y
+                apt-get install -y jq curl unattended-upgrades
+                
+                # ---- patching: automatic security updates ----------------------------------
+                cat > /etc/apt/apt.conf.d/20auto-upgrades <<EOF
+                APT::Periodic::Update-Package-Lists "1";
+                APT::Periodic::Unattended-Upgrade "1";
+                EOF
+                
+                # ---- helpers: secrets via metadata token (no gcloud, no key files) -------
+                token() { curl -sf -H 'Metadata-Flavor: Google' 'http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token' | jq -r .access_token; }
+                secret() { curl -sf -H "Authorization: Bearer $(token)" "https://secretmanager.googleapis.com/v1/projects/$PROJECT/secrets/$PREFIX-$1/versions/latest:access" | jq -r .payload.data | base64 -d; }
+                
+                # ---- data disk: separate from the OS disk, mounted where MySQL keeps its data
+                DEV=/dev/disk/by-id/google-mysql-data
+                for i in $(seq 1 30); do [ -b "$DEV" ] && break; sleep 2; done
+                blkid "$DEV" >/dev/null 2>&1 || mkfs.ext4 -m 0 -F "$DEV"
+                mkdir -p /var/lib/mysql
+                UUID=$(blkid -s UUID -o value "$DEV")
+                grep -q "$UUID" /etc/fstab || echo "UUID=$UUID /var/lib/mysql ext4 defaults,nofail 0 2" >> /etc/fstab
+                mountpoint -q /var/lib/mysql || mount /var/lib/mysql
+                rmdir /var/lib/mysql/lost+found 2>/dev/null || true
+                
+                # ---- MySQL --------------------------------------------------------------
+                apt-get install -y mysql-server
+                
+                cat > /etc/mysql/mysql.conf.d/zz-ci.cnf <<EOF
+                [mysqld]
+                bind-address = 0.0.0.0
+                mysqlx = OFF
+                skip_name_resolve = ON
+                server-id = $SERVER_ID
+                log_bin = /var/lib/mysql/binlog
+                binlog_expire_logs_seconds = 604800
+                sync_binlog = 1
+                innodb_flush_log_at_trx_commit = 1
+                gtid_mode = ON
+                enforce_gtid_consistency = ON
+                log_replica_updates = ON
+                innodb_buffer_pool_size = 256M
+                max_connections = 100
+                EOF
+                systemctl restart mysql
+                
+                # Passwords (never written to disk except mysql's own credential store)
+                ADMIN_PW=$(secret db-admin)
+                RW_PW=$(secret db-app-rw)
+                RO_PW=$(secret db-app-ro)
+                REPL_PW=$(secret db-repl)
+                MON_PW=$(secret db-monitor)
+                
+                # root uses auth_socket on Ubuntu -> local root access without a password
+                # Server-side password policy (variant: min length $MIN_LEN, symbol required => MEDIUM policy)
+                mysql <<SQL
+                SET sql_log_bin = 0;
+                INSTALL COMPONENT 'file://component_validate_password';
+                SET sql_log_bin = 1;
+                SET PERSIST validate_password.length = $MIN_LEN;
+                SET PERSIST validate_password.policy = 'MEDIUM';
+                SET PERSIST validate_password.mixed_case_count = 1;
+                SET PERSIST validate_password.number_count = 1;
+                SET PERSIST validate_password.special_char_count = 1;
+                SQL
+                
+                # ---- REPLICA: wait for the primary, then follow it (GTID auto-position, async binlog)
+                echo "waiting for the primary at $PRIMARY_IP ..."
+                for i in $(seq 1 120); do
+                  MYSQL_PWD="$REPL_PW" mysql -h "$PRIMARY_IP" -u repl -e 'SELECT 1' >/dev/null 2>&1 && break
+                  sleep 20
+                done
+                MYSQL_PWD="$REPL_PW" mysql -h "$PRIMARY_IP" -u repl -e 'SELECT 1' >/dev/null
+                
+                mysql <<SQL
+                RESET MASTER;
+                CHANGE REPLICATION SOURCE TO SOURCE_HOST='$PRIMARY_IP', SOURCE_USER='repl', SOURCE_PASSWORD='$REPL_PW', SOURCE_AUTO_POSITION=1, GET_SOURCE_PUBLIC_KEY=1;
+                START REPLICA;
+                SET PERSIST read_only = ON;
+                SET PERSIST super_read_only = ON;
+                SQL
+                
+                # ---- scheduled logical backups to the bucket (RPO: every 2 h, snapshots every 4 h) ------
+                cat > /usr/local/bin/mysql-backup.sh <<'EOS'
+                #!/bin/bash
+                # Logical backup of the campus schema -> gs://<ops bucket>/backups/mysql/ (retention = bucket lifecycle)
+                set -euo pipefail
+                META='http://metadata.google.internal/computeMetadata/v1'
+                BUCKET=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/attributes/ops-bucket)
+                [ "$(mysql -N -e 'SELECT @@global.read_only')" = "1" ] && { echo "read-only node, skipping"; exit 0; }
+                TS=$(date -u +%Y%m%dT%H%M%SZ)
+                F=/var/tmp/campus-$TS.sql.gz
+                mysqldump --single-transaction --routines --events --triggers --set-gtid-purged=OFF --databases campus | gzip > "$F"
+                T=$(curl -sf -H 'Metadata-Flavor: Google' $META/instance/service-accounts/default/token | jq -r .access_token)
+                curl -sf -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/gzip' --data-binary @"$F" \
+                  "https://storage.googleapis.com/upload/storage/v1/b/$BUCKET/o?uploadType=media&name=backups/mysql/$(hostname)-$TS.sql.gz" >/dev/null
+                rm -f "$F"
+                logger -t mysql-backup "uploaded backups/mysql/$(hostname)-$TS.sql.gz"
+                EOS
+                chmod 0750 /usr/local/bin/mysql-backup.sh
+                
+                cat > /etc/systemd/system/mysql-backup.service <<EOF
+                [Unit]
+                Description=Logical MySQL backup to the ops bucket
+                [Service]
+                Type=oneshot
+                ExecStart=/usr/local/bin/mysql-backup.sh
+                EOF
+                cat > /etc/systemd/system/mysql-backup.timer <<EOF
+                [Unit]
+                Description=Logical MySQL backup every 2 hours
+                [Timer]
+                OnCalendar=*-*-* 00/2:15:00
+                Persistent=true
+                [Install]
+                WantedBy=timers.target
+                EOF
+                
+                # ---- replication lag -> custom Cloud Monitoring metric (feeds the dashboard + alert)
+                cat > /usr/local/bin/repl-lag-metric.sh <<'EOS'
+                #!/bin/bash
+                set -euo pipefail
+                META='http://metadata.google.internal/computeMetadata/v1'
+                H='Metadata-Flavor: Google'
+                [ "$(mysql -N -e 'SELECT @@global.read_only')" = "1" ] || exit 0   # only meaningful on the replica
+                LAG=$(mysql -e 'SHOW REPLICA STATUS\G' | awk '/Seconds_Behind_Source/ {print $2}')
+                { [ -z "$LAG" ] || [ "$LAG" = "NULL" ]; } && LAG=99999   # replication broken
+                PROJECT=$(curl -sf -H "$H" $META/project/project-id)
+                ID=$(curl -sf -H "$H" $META/instance/id)
+                ZONE=$(curl -sf -H "$H" $META/instance/zone | awk -F/ '{print $NF}')
+                NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+                T=$(curl -sf -H "$H" $META/instance/service-accounts/default/token | jq -r .access_token)
+                jq -n --arg p "$PROJECT" --arg i "$ID" --arg z "$ZONE" --arg t "$NOW" --argjson v "$LAG" \
+                 '{timeSeries:[{metric:{type:"custom.googleapis.com/mysql/replication_lag_seconds"},resource:{type:"gce_instance",labels:{project_id:$p,instance_id:$i,zone:$z}},points:[{interval:{endTime:$t},value:{int64Value:$v}}]}]}' \
+                 | curl -sf -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d @- \
+                   "https://monitoring.googleapis.com/v3/projects/$PROJECT/timeSeries" >/dev/null
+                EOS
+                chmod 0750 /usr/local/bin/repl-lag-metric.sh
+                cat > /etc/systemd/system/repl-lag.service <<EOF
+                [Unit]
+                Description=Publish MySQL replication lag
+                [Service]
+                Type=oneshot
+                ExecStart=/usr/local/bin/repl-lag-metric.sh
+                EOF
+                cat > /etc/systemd/system/repl-lag.timer <<EOF
+                [Unit]
+                Description=Publish MySQL replication lag every minute
+                [Timer]
+                OnBootSec=2min
+                OnUnitActiveSec=1min
+                [Install]
+                WantedBy=timers.target
+                EOF
+                
+                # ---- failover helper (used by scripts/failover-drill.sh through IAP) ----------
+                cat > /usr/local/bin/promote-replica.sh <<'EOS'
+                #!/bin/bash
+                # Promote this replica to primary. DNS is switched by the operator afterwards.
+                set -euo pipefail
+                mysql -e "STOP REPLICA; RESET REPLICA ALL; SET PERSIST super_read_only = OFF; SET PERSIST read_only = OFF;"
+                echo "promoted: read_only=$(mysql -N -e 'SELECT @@global.read_only')"
+                EOS
+                chmod 0750 /usr/local/bin/promote-replica.sh
+                
+                systemctl daemon-reload
+                systemctl enable --now mysql-backup.timer repl-lag.timer
+                
+                # ---- Ops Agent: MySQL metrics + error log -> Cloud Monitoring / Logging ------
+                curl -sSf -o /tmp/add-ops-repo.sh https://dl.google.com/cloudagents/add-google-cloud-ops-agent-repo.sh
+                bash /tmp/add-ops-repo.sh --also-install
+                install -m 0600 /dev/null /etc/google-cloud-ops-agent/config.yaml
+                cat > /etc/google-cloud-ops-agent/config.yaml <<EOF
+                metrics:
+                  receivers:
+                    mysql:
+                      type: mysql
+                      endpoint: localhost:3306
+                      username: monitor
+                      password: $MON_PW
+                  service:
+                    pipelines:
+                      mysql:
+                        receivers: [mysql]
+                logging:
+                  receivers:
+                    mysql_error:
+                      type: mysql_error
+                  service:
+                    pipelines:
+                      mysql:
+                        receivers: [mysql_error]
+                EOF
+                systemctl restart google-cloud-ops-agent
+                
+                touch "$MARK"
+                echo "bootstrap finished ($ROLE)"
+            EOT
+        }
+      + metadata_fingerprint = (known after apply)
+      + name                 = (known after apply)
+      + name_prefix          = "ci-s23069584-6519-db-replica-"
+      + numeric_id           = (known after apply)
+      + project              = "ci-s23069584-6519-lab"
+      + region               = "us-central1"
+      + self_link            = (known after apply)
+      + self_link_unique     = (known after apply)
+      + tags_fingerprint     = (known after apply)
+      + terraform_labels     = {
+          + "course"                     = "css4005"
+          + "goog-terraform-provisioned" = "true"
+          + "project"                    = "ci-s23069584-6519"
+          + "role"                       = "db-replica"
+        }
+
+      + confidential_instance_config (known after apply)
+
+      + disk {
+          + architecture           = (known after apply)
+          + auto_delete            = true
+          + boot                   = true
+          + device_name            = (known after apply)
+          + disk_size_gb           = 20
+          + disk_type              = "pd-balanced"
+          + interface              = (known after apply)
+          + mode                   = (known after apply)
+          + provisioned_iops       = (known after apply)
+          + provisioned_throughput = (known after apply)
+          + source_image           = "ubuntu-os-cloud/ubuntu-2204-lts"
+          + type                   = (known after apply)
+        }
+
+      + network_interface {
+          + internal_ipv6_prefix_length = (known after apply)
+          + ipv6_access_type            = (known after apply)
+          + ipv6_address                = (known after apply)
+          + name                        = (known after apply)
+          + network                     = (known after apply)
+          + stack_type                  = (known after apply)
+          + subnetwork                  = "projects/ci-s23069584-6519-lab/regions/us-central1/subnetworks/ci-s23069584-6519-db"
+          + subnetwork_project          = (known after apply)
+        }
+
+      + scheduling (known after apply)
+
+      + service_account {
+          + email  = "ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com"
+          + scopes = [
+              + "https://www.googleapis.com/auth/cloud-platform",
+            ]
+        }
+
+      + shielded_instance_config {
+          + enable_integrity_monitoring = true
+          + enable_secure_boot          = true
+          + enable_vtpm                 = true
+        }
+    }
+
+  # module.database.google_compute_resource_policy.snapshots will be created
+  + resource "google_compute_resource_policy" "snapshots" {
+      + id        = (known after apply)
+      + name      = "ci-s23069584-6519-db-snapshots"
+      + project   = "ci-s23069584-6519-lab"
+      + region    = "us-central1"
+      + self_link = (known after apply)
+
+      + snapshot_schedule_policy {
+          + retention_policy {
+              + max_retention_days    = 14
+              + on_source_disk_delete = "KEEP_AUTO_SNAPSHOTS"
+            }
+          + schedule {
+              + hourly_schedule {
+                  + hours_in_cycle = 4
+                  + start_time     = "00:00"
+                }
+            }
+          + snapshot_properties {
+              + labels            = {
+                  + "course"  = "css4005"
+                  + "project" = "ci-s23069584-6519"
+                }
+              + storage_locations = [
+                  + "us-central1",
+                ]
+            }
+        }
+    }
+
+  # module.database.google_dns_record_set.db will be created
+  + resource "google_dns_record_set" "db" {
+      + id           = (known after apply)
+      + managed_zone = "ci-s23069584-6519-internal"
+      + name         = "db.ci-s23069584-6519.internal."
+      + project      = "ci-s23069584-6519-lab"
+      + rrdatas      = [
+          + "10.88.20.10",
+        ]
+      + ttl          = 30
+      + type         = "A"
+    }
+
+  # module.loadbalancer.google_compute_backend_service.app will be created
+  + resource "google_compute_backend_service" "app" {
+      + connection_draining_timeout_sec = 300
+      + creation_timestamp              = (known after apply)
+      + fingerprint                     = (known after apply)
+      + generated_id                    = (known after apply)
+      + health_checks                   = [
+          + "projects/ci-s23069584-6519-lab/global/healthChecks/ci-s23069584-6519-app-readyz",
+        ]
+      + id                              = (known after apply)
+      + load_balancing_scheme           = "EXTERNAL_MANAGED"
+      + name                            = "ci-s23069584-6519-backend"
+      + port_name                       = "http"
+      + project                         = "ci-s23069584-6519-lab"
+      + protocol                        = "HTTP"
+      + self_link                       = (known after apply)
+      + session_affinity                = (known after apply)
+      + timeout_sec                     = 30
+
+      + backend {
+          + balancing_mode               = "UTILIZATION"
+          + capacity_scaler              = 1
+          + group                        = (known after apply)
+          + max_connections              = (known after apply)
+          + max_connections_per_endpoint = (known after apply)
+          + max_connections_per_instance = (known after apply)
+          + max_rate                     = (known after apply)
+          + max_rate_per_endpoint        = (known after apply)
+          + max_rate_per_instance        = (known after apply)
+          + max_utilization              = 0.8
+            # (2 unchanged attributes hidden)
+        }
+
+      + cdn_policy (known after apply)
+
+      + iap (known after apply)
+
+      + log_config {
+          + enable        = true
+          + optional_mode = (known after apply)
+          + sample_rate   = 1
+        }
+    }
+
+  # module.loadbalancer.google_compute_global_forwarding_rule.https will be created
+  + resource "google_compute_global_forwarding_rule" "https" {
+      + base_forwarding_rule  = (known after apply)
+      + effective_labels      = {
+          + "course"  = "css4005"
+          + "project" = "ci-s23069584-6519"
+        }
+      + forwarding_rule_id    = (known after apply)
+      + id                    = (known after apply)
+      + ip_address            = "projects/ci-s23069584-6519-lab/global/addresses/ci-s23069584-6519-lb-ip"
+      + ip_protocol           = (known after apply)
+      + label_fingerprint     = (known after apply)
+      + labels                = {
+          + "course"  = "css4005"
+          + "project" = "ci-s23069584-6519"
+        }
+      + load_balancing_scheme = "EXTERNAL_MANAGED"
+      + name                  = "ci-s23069584-6519-fr-https"
+      + network               = (known after apply)
+      + network_tier          = (known after apply)
+      + port_range            = "443"
+      + project               = "ci-s23069584-6519-lab"
+      + psc_connection_id     = (known after apply)
+      + psc_connection_status = (known after apply)
+      + self_link             = (known after apply)
+      + subnetwork            = (known after apply)
+      + target                = (known after apply)
+      + terraform_labels      = {
+          + "course"  = "css4005"
+          + "project" = "ci-s23069584-6519"
+        }
+
+      + service_directory_registrations (known after apply)
+    }
+
+  # module.loadbalancer.google_compute_target_https_proxy.https will be created
+  + resource "google_compute_target_https_proxy" "https" {
+      + creation_timestamp = (known after apply)
+      + fingerprint        = (known after apply)
+      + id                 = (known after apply)
+      + name               = "ci-s23069584-6519-https-proxy"
+      + project            = "ci-s23069584-6519-lab"
+      + proxy_bind         = (known after apply)
+      + proxy_id           = (known after apply)
+      + quic_override      = "NONE"
+      + self_link          = (known after apply)
+      + ssl_certificates   = [
+          + "projects/ci-s23069584-6519-lab/global/sslCertificates/ci-s23069584-6519-cert-20261217071148083800000001",
+        ]
+      + tls_early_data     = (known after apply)
+      + url_map            = (known after apply)
+    }
+
+  # module.loadbalancer.google_compute_url_map.https will be created
+  + resource "google_compute_url_map" "https" {
+      + creation_timestamp = (known after apply)
+      + default_service    = (known after apply)
+      + fingerprint        = (known after apply)
+      + id                 = (known after apply)
+      + map_id             = (known after apply)
+      + name               = "ci-s23069584-6519-urlmap"
+      + project            = "ci-s23069584-6519-lab"
+      + self_link          = (known after apply)
+    }
+
+  # module.monitoring.google_monitoring_dashboard.main will be updated in-place
+  ~ resource "google_monitoring_dashboard" "main" {
+      ~ dashboard_json = jsonencode(
+          ~ {
+              - etag         = "9efb1c3077e6ebce69e9906eb95d75b2"
+              ~ mosaicLayout = {
+                  ~ tiles   = [
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                            # (2 unchanged attributes hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                          + xPos   = 0
+                          + yPos   = 0
+                            # (2 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + groupByFields      = []
+                                                        # (3 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                          + yPos   = 0
+                            # (3 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + groupByFields      = []
+                                                        # (3 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                          + xPos   = 0
+                            # (3 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + crossSeriesReducer = "REDUCE_NONE"
+                                                      + groupByFields      = []
+                                                        # (2 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                            # (4 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + crossSeriesReducer = "REDUCE_NONE"
+                                                      + groupByFields      = []
+                                                        # (2 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                          + xPos   = 0
+                            # (3 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + groupByFields      = []
+                                                        # (3 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                            # (4 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + groupByFields      = []
+                                                        # (3 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                          + xPos   = 0
+                            # (3 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + groupByFields      = []
+                                                        # (3 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                            # (4 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + groupByFields      = []
+                                                        # (3 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                          + xPos   = 0
+                            # (3 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + crossSeriesReducer = "REDUCE_NONE"
+                                                      + groupByFields      = []
+                                                        # (2 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                            # (4 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + crossSeriesReducer = "REDUCE_NONE"
+                                                      + groupByFields      = []
+                                                        # (2 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                          + xPos   = 0
+                            # (3 unchanged attributes hidden)
+                        },
+                      ~ {
+                          ~ widget = {
+                              ~ xyChart = {
+                                  ~ dataSets = [
+                                      ~ {
+                                          - targetAxis      = "Y1"
+                                          ~ timeSeriesQuery = {
+                                              ~ timeSeriesFilter = {
+                                                  ~ aggregation = {
+                                                      + crossSeriesReducer = "REDUCE_NONE"
+                                                      + groupByFields      = []
+                                                        # (2 unchanged attributes hidden)
+                                                    }
+                                                    # (1 unchanged attribute hidden)
+                                                }
+                                            }
+                                            # (1 unchanged attribute hidden)
+                                        },
+                                    ]
+                                }
+                                # (1 unchanged attribute hidden)
+                            }
+                            # (4 unchanged attributes hidden)
+                        },
+                    ]
+                    # (1 unchanged attribute hidden)
+                }
+              - name         = "projects/210986770457/dashboards/c2bd5114-1e08-4f17-aeb5-14d79788914c"
+                # (1 unchanged attribute hidden)
+            }
+        )
+        id             = "projects/210986770457/dashboards/c2bd5114-1e08-4f17-aeb5-14d79788914c"
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.security.google_service_account_iam_member.ci_wif will be created
+  + resource "google_service_account_iam_member" "ci_wif" {
+      + etag               = (known after apply)
+      + id                 = (known after apply)
+      + member             = "principalSet://iam.googleapis.com/projects/210986770457/locations/global/workloadIdentityPools/ci-s23069584-6519-gh/attribute.repository/mzmkts/css4005-final-project"
+      + role               = "roles/iam.workloadIdentityUser"
+      + service_account_id = "projects/ci-s23069584-6519-lab/serviceAccounts/ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com"
+    }
+
+  # module.storage.google_storage_bucket_object.manifest["20-deployment.yaml"] will be updated in-place
+  ~ resource "google_storage_bucket_object" "manifest" {
+      ~ crc32c              = "5WhWhA==" -> (known after apply)
+      ~ detect_md5hash      = "SoA13r03O+hE4Y36+izy3g==" -> "different hash"
+      ~ generation          = 1797491492684799 -> (known after apply)
+        id                  = "ci-s23069584-6519-ops-deploy/20-deployment.yaml"
+      ~ md5hash             = "SoA13r03O+hE4Y36+izy3g==" -> (known after apply)
+        name                = "deploy/20-deployment.yaml"
+        # (17 unchanged attributes hidden)
+    }
+
+Plan: 21 to add, 2 to change, 0 to destroy.
+
+Changes to Outputs:
+  ~ ci           = {
+      ~ k3s_server                 = null -> "ci-s23069584-6519-k3s-server"
+        # (3 unchanged attributes hidden)
+    }
+  ~ ssh_via_iap  = {
+      ~ db_primary = null -> "gcloud compute ssh ci-s23069584-6519-db-primary --zone us-central1-a --tunnel-through-iap"
+      ~ db_replica = null -> "gcloud compute ssh ci-s23069584-6519-db-replica --zone us-central1-b --tunnel-through-iap"
+      ~ k3s_server = null -> "gcloud compute ssh ci-s23069584-6519-k3s-server --zone us-central1-a --tunnel-through-iap"
+    }
+module.security.google_service_account_iam_member.ci_wif: Creating...
+module.storage.google_storage_bucket_object.manifest["20-deployment.yaml"]: Modifying... [id=ci-s23069584-6519-ops-deploy/20-deployment.yaml]
+module.monitoring.google_monitoring_dashboard.main: Modifying... [id=projects/210986770457/dashboards/c2bd5114-1e08-4f17-aeb5-14d79788914c]
+module.storage.google_storage_bucket_object.manifest["20-deployment.yaml"]: Modifications complete after 1s [id=ci-s23069584-6519-ops-deploy/20-deployment.yaml]
+module.monitoring.google_monitoring_dashboard.main: Modifications complete after 1s [id=projects/210986770457/dashboards/c2bd5114-1e08-4f17-aeb5-14d79788914c]
+module.security.google_service_account_iam_member.ci_wif: Creation complete after 7s [id=projects/ci-s23069584-6519-lab/serviceAccounts/ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com/roles/iam.workloadIdentityUser/principalSet://iam.googleapis.com/projects/210986770457/locations/global/workloadIdentityPools/ci-s23069584-6519-gh/attribute.repository/mzmkts/css4005-final-project]
+module.database.google_dns_record_set.db: Creating...
+module.database.google_compute_instance_template.db["primary"]: Creating...
+module.database.google_compute_disk.data["primary"]: Creating...
+module.database.google_compute_disk.data["replica"]: Creating...
+module.database.google_compute_resource_policy.snapshots: Creating...
+module.database.google_compute_instance_template.db["replica"]: Creating...
+module.database.google_compute_disk.data["replica"]: Creation complete after 2s [id=projects/ci-s23069584-6519-lab/zones/us-central1-b/disks/ci-s23069584-6519-db-replica-data]
+module.database.google_compute_instance_template.db["replica"]: Creation complete after 2s [id=projects/ci-s23069584-6519-lab/global/instanceTemplates/ci-s23069584-6519-db-replica-20261217071937803800000001]
+module.database.google_dns_record_set.db: Creation complete after 3s [id=projects/ci-s23069584-6519-lab/managedZones/ci-s23069584-6519-internal/rrsets/db.ci-s23069584-6519.internal./A]
+module.database.google_compute_resource_policy.snapshots: Creation complete after 3s [id=projects/ci-s23069584-6519-lab/regions/us-central1/resourcePolicies/ci-s23069584-6519-db-snapshots]
+module.database.google_compute_disk.data["primary"]: Creation complete after 3s [id=projects/ci-s23069584-6519-lab/zones/us-central1-a/disks/ci-s23069584-6519-db-primary-data]
+module.database.google_compute_disk_resource_policy_attachment.snap["primary"]: Creating...
+module.database.google_compute_disk_resource_policy_attachment.snap["replica"]: Creating...
+module.database.google_compute_disk_resource_policy_attachment.snap["replica"]: Creation complete after 3s [id=ci-s23069584-6519-lab/us-central1-b/ci-s23069584-6519-db-replica-data/ci-s23069584-6519-db-snapshots]
+module.database.google_compute_disk_resource_policy_attachment.snap["primary"]: Creation complete after 4s [id=ci-s23069584-6519-lab/us-central1-a/ci-s23069584-6519-db-primary-data/ci-s23069584-6519-db-snapshots]
+module.database.google_compute_instance_template.db["primary"]: Still creating... [10s elapsed]
+module.database.google_compute_instance_template.db["primary"]: Creation complete after 13s [id=projects/ci-s23069584-6519-lab/global/instanceTemplates/ci-s23069584-6519-db-primary-20261217071937944700000002]
+module.database.google_compute_instance_from_template.db["replica"]: Creating...
+module.database.google_compute_instance_from_template.db["primary"]: Creating...
+module.database.google_compute_instance_from_template.db["replica"]: Still creating... [10s elapsed]
+module.database.google_compute_instance_from_template.db["primary"]: Still creating... [10s elapsed]
+module.database.google_compute_instance_from_template.db["primary"]: Creation complete after 17s [id=projects/ci-s23069584-6519-lab/zones/us-central1-a/instances/ci-s23069584-6519-db-primary]
+module.database.google_compute_instance_from_template.db["replica"]: Still creating... [20s elapsed]
+module.database.google_compute_instance_from_template.db["replica"]: Creation complete after 30s [id=projects/ci-s23069584-6519-lab/zones/us-central1-b/instances/ci-s23069584-6519-db-replica]
+module.cluster.google_compute_health_check.node: Creating...
+module.cluster.google_compute_instance_template.agent: Creating...
+module.cluster.google_compute_instance_template.server: Creating...
+module.cluster.google_compute_instance_template.agent: Creation complete after 2s [id=projects/ci-s23069584-6519-lab/global/instanceTemplates/ci-s23069584-6519-k3s-agent-20261217072020771000000003]
+module.cluster.google_compute_health_check.node: Still creating... [10s elapsed]
+module.cluster.google_compute_instance_template.server: Still creating... [10s elapsed]
+module.cluster.google_compute_health_check.node: Creation complete after 12s [id=projects/ci-s23069584-6519-lab/global/healthChecks/ci-s23069584-6519-node-hc]
+module.cluster.google_compute_instance_template.server: Creation complete after 13s [id=projects/ci-s23069584-6519-lab/global/instanceTemplates/ci-s23069584-6519-k3s-server-20261217072020900100000004]
+module.cluster.google_compute_instance_from_template.server: Creating...
+module.cluster.google_compute_instance_from_template.server: Still creating... [10s elapsed]
+module.cluster.google_compute_instance_from_template.server: Still creating... [20s elapsed]
+module.cluster.google_compute_instance_from_template.server: Creation complete after 26s [id=projects/ci-s23069584-6519-lab/zones/us-central1-a/instances/ci-s23069584-6519-k3s-server]
+module.cluster.google_compute_region_instance_group_manager.agents: Creating...
+module.cluster.google_compute_region_instance_group_manager.agents: Still creating... [10s elapsed]
+module.cluster.google_compute_region_instance_group_manager.agents: Still creating... [20s elapsed]
+module.cluster.google_compute_region_instance_group_manager.agents: Still creating... [30s elapsed]
+module.cluster.google_compute_region_instance_group_manager.agents: Creation complete after 37s [id=projects/ci-s23069584-6519-lab/regions/us-central1/instanceGroupManagers/ci-s23069584-6519-k3s-agents]
+module.cluster.google_compute_region_autoscaler.agents: Creating...
+module.loadbalancer.google_compute_backend_service.app: Creating...
+module.cluster.google_compute_region_autoscaler.agents: Still creating... [10s elapsed]
+module.loadbalancer.google_compute_backend_service.app: Still creating... [10s elapsed]
+module.cluster.google_compute_region_autoscaler.agents: Creation complete after 20s [id=projects/ci-s23069584-6519-lab/regions/us-central1/autoscalers/ci-s23069584-6519-k3s-agents-as]
+module.loadbalancer.google_compute_backend_service.app: Still creating... [20s elapsed]
+module.loadbalancer.google_compute_backend_service.app: Still creating... [30s elapsed]
+module.loadbalancer.google_compute_backend_service.app: Still creating... [40s elapsed]
+module.loadbalancer.google_compute_backend_service.app: Still creating... [50s elapsed]
+module.loadbalancer.google_compute_backend_service.app: Still creating... [1m0s elapsed]
+module.loadbalancer.google_compute_backend_service.app: Creation complete after 1m4s [id=projects/ci-s23069584-6519-lab/global/backendServices/ci-s23069584-6519-backend]
+module.loadbalancer.google_compute_url_map.https: Creating...
+module.loadbalancer.google_compute_url_map.https: Still creating... [10s elapsed]
+module.loadbalancer.google_compute_url_map.https: Creation complete after 13s [id=projects/ci-s23069584-6519-lab/global/urlMaps/ci-s23069584-6519-urlmap]
+module.loadbalancer.google_compute_target_https_proxy.https: Creating...
+module.loadbalancer.google_compute_target_https_proxy.https: Still creating... [10s elapsed]
+module.loadbalancer.google_compute_target_https_proxy.https: Creation complete after 12s [id=projects/ci-s23069584-6519-lab/global/targetHttpsProxies/ci-s23069584-6519-https-proxy]
+module.loadbalancer.google_compute_global_forwarding_rule.https: Creating...
+module.loadbalancer.google_compute_global_forwarding_rule.https: Still creating... [10s elapsed]
+module.loadbalancer.google_compute_global_forwarding_rule.https: Still creating... [20s elapsed]
+module.loadbalancer.google_compute_global_forwarding_rule.https: Creation complete after 23s [id=projects/ci-s23069584-6519-lab/global/forwardingRules/ci-s23069584-6519-fr-https]
+
+Apply complete! Resources: 21 added, 2 changed, 0 destroyed.
+
+Outputs:
+
+app_url = "https://136.82.52.209/ (self-signed certificate)"
+ci = {
+  "k3s_server" = "ci-s23069584-6519-k3s-server"
+  "service_account" = "ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com"
+  "workload_identity_provider" = "projects/210986770457/locations/global/workloadIdentityPools/ci-s23069584-6519-gh/providers/github"
+  "zone" = "us-central1-a"
+}
+lb_ip = "136.82.52.209"
+registry_url = "us-central1-docker.pkg.dev/ci-s23069584-6519-lab/ci-s23069584-6519-repo"
+ssh_via_iap = {
+  "db_primary" = "gcloud compute ssh ci-s23069584-6519-db-primary --zone us-central1-a --tunnel-through-iap"
+  "db_replica" = "gcloud compute ssh ci-s23069584-6519-db-replica --zone us-central1-b --tunnel-through-iap"
+  "k3s_server" = "gcloud compute ssh ci-s23069584-6519-k3s-server --zone us-central1-a --tunnel-through-iap"
+}
+
+real	4m28.506s
+user	0m8.765s
+sys	0m1.155s
