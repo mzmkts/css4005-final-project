@@ -1,0 +1,720 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+### subnets (3 tiers, variant CIDR 10.88.0.0/16)
+NAME: ci-s23069584-6519-app
+REGION: us-central1
+RANGE: 10.88.10.0/24
+PRIVATE_IP_GOOGLE_ACCESS: True
+PURPOSE: PRIVATE
+NAME: ci-s23069584-6519-db
+REGION: us-central1
+RANGE: 10.88.20.0/24
+PRIVATE_IP_GOOGLE_ACCESS: True
+PURPOSE: PRIVATE
+NAME: ci-s23069584-6519-public
+REGION: us-central1
+RANGE: 10.88.0.0/24
+PRIVATE_IP_GOOGLE_ACCESS: True
+PURPOSE: PRIVATE
+NAME: default
+REGION: us-central1
+RANGE: 10.128.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-west1
+RANGE: 10.132.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: us-west1
+RANGE: 10.138.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-east1
+RANGE: 10.140.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: us-east1
+RANGE: 10.142.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-northeast1
+RANGE: 10.146.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-southeast1
+RANGE: 10.148.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: us-east4
+RANGE: 10.150.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: australia-southeast1
+RANGE: 10.152.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-west2
+RANGE: 10.154.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-west3
+RANGE: 10.156.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: southamerica-east1
+RANGE: 10.158.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-south1
+RANGE: 10.160.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: northamerica-northeast1
+RANGE: 10.162.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-west4
+RANGE: 10.164.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-north1
+RANGE: 10.166.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: us-west2
+RANGE: 10.168.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-east2
+RANGE: 10.170.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-west6
+RANGE: 10.172.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-northeast2
+RANGE: 10.174.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-northeast3
+RANGE: 10.178.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: us-west3
+RANGE: 10.180.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: us-west4
+RANGE: 10.182.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-southeast2
+RANGE: 10.184.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-central2
+RANGE: 10.186.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: northamerica-northeast2
+RANGE: 10.188.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-south2
+RANGE: 10.190.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: australia-southeast2
+RANGE: 10.192.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: southamerica-west1
+RANGE: 10.194.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-west8
+RANGE: 10.198.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-west9
+RANGE: 10.200.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: us-east5
+RANGE: 10.202.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-southwest1
+RANGE: 10.204.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: us-south1
+RANGE: 10.206.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: me-west1
+RANGE: 10.208.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-west12
+RANGE: 10.210.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: me-central1
+RANGE: 10.212.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-west10
+RANGE: 10.214.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: africa-south1
+RANGE: 10.218.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: northamerica-south1
+RANGE: 10.224.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: europe-north2
+RANGE: 10.226.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+NAME: default
+REGION: asia-southeast3
+RANGE: 10.232.0.0/20
+PRIVATE_IP_GOOGLE_ACCESS: False
+PURPOSE: PRIVATE
+### routes
+NAME: default-route-25bde78c1837086b
+DEST_RANGE: 0.0.0.0/0
+NEXT_HOP_GATEWAY: default-internet-gateway
+NEXT_HOP_INSTANCE: 
+PRIORITY: 1000
+NAME: default-route-4dfc82f20f3f0656
+DEST_RANGE: 0.0.0.0/0
+NEXT_HOP_GATEWAY: default-internet-gateway
+NEXT_HOP_INSTANCE: 
+PRIORITY: 1000
+NAME: default-route-r-01110a5590e63ddb
+DEST_RANGE: 10.172.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-01991aed53af94a7
+DEST_RANGE: 10.140.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-063c26bcc79f320b
+DEST_RANGE: 10.166.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-0ebacbab58bf4f96
+DEST_RANGE: 10.88.0.0/24
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-0ef5e507018c5373
+DEST_RANGE: 10.210.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-11023f264164d3d7
+DEST_RANGE: 10.156.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-13ec0d8be6afcb4c
+DEST_RANGE: 10.162.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-1aa72ace07c5b858
+DEST_RANGE: 10.192.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-1bf3f8517faffe34
+DEST_RANGE: 10.174.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-1f2cdb19c8b8378e
+DEST_RANGE: 10.148.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-20cca3c3d44c6ea3
+DEST_RANGE: 10.200.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-2143847cb88608a3
+DEST_RANGE: 10.132.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-2250c706b295e580
+DEST_RANGE: 10.194.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-2704502bc8a3cca1
+DEST_RANGE: 10.138.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-2786cab166ce9148
+DEST_RANGE: 10.170.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-2c2d433c5c839b18
+DEST_RANGE: 10.208.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-2fbc37a62d2182ed
+DEST_RANGE: 10.180.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-3ae4eb01fdae939a
+DEST_RANGE: 10.188.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-4331433e292bad7c
+DEST_RANGE: 10.164.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-49ce8537d58e5643
+DEST_RANGE: 10.226.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-4a0aec9ce789f5af
+DEST_RANGE: 10.224.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-4d07c970e58f01be
+DEST_RANGE: 10.184.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-5277d941d02cfbb4
+DEST_RANGE: 10.218.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-58ae02f360265a77
+DEST_RANGE: 10.160.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-601d228f34f42ae8
+DEST_RANGE: 10.214.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-62dd7fe1f5dd56d1
+DEST_RANGE: 10.88.10.0/24
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-65629cd5374d7a60
+DEST_RANGE: 10.204.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-6ba21802f0095e66
+DEST_RANGE: 10.168.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-713f446acd6653f2
+DEST_RANGE: 10.212.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-7f03e44293eef789
+DEST_RANGE: 10.146.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-82e5915b8e992bbe
+DEST_RANGE: 10.178.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-8c8406b420c10120
+DEST_RANGE: 10.158.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-97cd497348502d83
+DEST_RANGE: 10.206.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-9c0aca517e22165b
+DEST_RANGE: 10.152.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-a5c1429abeface21
+DEST_RANGE: 10.202.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-b01837abe5d23749
+DEST_RANGE: 10.232.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-b4826f0a52c465b5
+DEST_RANGE: 10.142.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-c05736dcd62bfa36
+DEST_RANGE: 10.154.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-c4d3d3ef1ba17f09
+DEST_RANGE: 10.182.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-d857bcd0c7023728
+DEST_RANGE: 10.150.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-d86507941c3c6c45
+DEST_RANGE: 10.186.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-e5035d70cc6d5750
+DEST_RANGE: 10.190.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-efab530c448d8eac
+DEST_RANGE: 10.128.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-fb4c36d581f59a45
+DEST_RANGE: 10.198.0.0/20
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+NAME: default-route-r-fc1f11017e3d8314
+DEST_RANGE: 10.88.20.0/24
+NEXT_HOP_GATEWAY: 
+NEXT_HOP_INSTANCE: 
+PRIORITY: 0
+### cloud NAT
+NAME: ci-s23069584-6519-nat
+NAT_IP_ALLOCATE_OPTION: AUTO_ONLY
+SOURCE_SUBNETWORK_IP_RANGES_TO_NAT: LIST_OF_SUBNETWORKS
+### second layer: network firewall policy rules (deny-by-default guard)
+ERROR: (gcloud.compute.network-firewall-policies.rules) Invalid choice: 'list'.
+Maybe you meant:
+  gcloud compute firewall-policies list-rules
+  gcloud compute network-firewall-policies list
+  gcloud compute firewall-policies list
+  gcloud compute firewall-rules list
+  gcloud compute forwarding-rules list
+  gcloud compute managed-rulesets list
+  gcloud compute network-firewall-policies clone-rules
+  gcloud compute network-firewall-policies export-rules
+  gcloud compute network-firewall-policies import-rules
+  gcloud compute firewall-policies clone-rules
+  gcloud compute network-firewall-policies rules create
+  gcloud compute network-firewall-policies rules delete
+  gcloud compute network-firewall-policies rules describe
+  gcloud compute network-firewall-policies rules update
+To search the help text of gcloud commands, run:
+  gcloud help -- SEARCH_TERMS
+### service accounts and their project roles (least privilege)
+EMAIL: ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com
+DISPLAY NAME: ci-s23069584-6519 MySQL VMs
+EMAIL: ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com
+DISPLAY NAME: ci-s23069584-6519 GitHub Actions deployer
+EMAIL: 210986770457-compute@developer.gserviceaccount.com
+EMAIL: ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com
+DISPLAY NAME: ci-s23069584-6519 k3s server and agents
+MEMBERS: serviceAccount:ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ROLE: roles/compute.osAdminLogin
+MEMBERS: serviceAccount:ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ROLE: roles/compute.viewer
+MEMBERS: serviceAccount:ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com
+MEMBERS: serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ROLE: roles/logging.logWriter
+MEMBERS: serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ROLE: roles/logging.logWriter
+MEMBERS: serviceAccount:ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ROLE: roles/monitoring.metricWriter
+MEMBERS: serviceAccount:ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ROLE: roles/monitoring.metricWriter
+### secrets (names only) and a version count
+ci-s23069584-6519-db-admin  versions=1
+ci-s23069584-6519-db-app-ro  versions=1
+ci-s23069584-6519-db-app-rw  versions=1
+ci-s23069584-6519-db-monitor  versions=1
+ci-s23069584-6519-db-repl  versions=1
+ci-s23069584-6519-k3s-token  versions=1
+ci-s23069584-6519-secret-key  versions=1
+### load balancer: forwarding rules, url map, backend, health check, certificate
+NAME: ci-s23069584-6519-fr-http
+IP_ADDRESS: 136.68.150.73
+PORT_RANGE: 80-80
+TARGET: ci-s23069584-6519-http-proxy
+NAME: ci-s23069584-6519-fr-https
+IP_ADDRESS: 136.68.150.73
+PORT_RANGE: 443-443
+TARGET: ci-s23069584-6519-https-proxy
+NAME: ci-s23069584-6519-redirect
+DEFAULT_SERVICE: 
+NAME: ci-s23069584-6519-urlmap
+DEFAULT_SERVICE: ci-s23069584-6519-backend
+backends:
+- group: ci-s23069584-6519-k3s-agents
+healthChecks:
+- ci-s23069584-6519-app-readyz
+loadBalancingScheme: EXTERNAL_MANAGED
+logConfig:
+  enable: true
+  optionalMode: EXCLUDE_ALL_OPTIONAL
+  sampleRate: 1.0
+name: ci-s23069584-6519-backend
+port: 80
+portName: http
+protocol: HTTP
+NAME: ci-s23069584-6519-app-readyz
+TYPE: HTTP
+REQUEST_PATH: /readyz
+PORT: 30080
+TCP_HEALTH_CHECK_PORT: 
+NAME: ci-s23069584-6519-node-hc
+TYPE: TCP
+REQUEST_PATH: 
+PORT: 
+TCP_HEALTH_CHECK_PORT: 10250
+NAME: ci-s23069584-6519-cert-20261216094548260600000001
+TYPE: SELF_MANAGED
+EXPIRE_TIME: 2027-01-15T01:45:44.000-08:00
+### bucket JSON: files bucket (versioning, lifecycle, BPA, encryption)
+{
+  "name": "ci-s23069584-6519-files",
+  "location": "US-CENTRAL1",
+  "versioning": null,
+  "lifecycle_config": {
+    "rule": [
+      {
+        "action": {
+          "type": "Delete"
+        },
+        "condition": {
+          "daysSinceNoncurrentTime": 30,
+          "isLive": false
+        }
+      },
+      {
+        "action": {
+          "storageClass": "NEARLINE",
+          "type": "SetStorageClass"
+        },
+        "condition": {
+          "age": 30,
+          "matchesStorageClass": [
+            "STANDARD"
+          ]
+        }
+      },
+      {
+        "action": {
+          "type": "AbortIncompleteMultipartUpload"
+        },
+        "condition": {
+          "age": 7
+        }
+      }
+    ]
+  },
+  "public_access_prevention": "enforced",
+  "uniform_bucket_level_access": true,
+  "default_kms_key": null
+}
+### bucket JSON: ops bucket (backups lifecycle 14 d)
+{
+  "name": "ci-s23069584-6519-ops",
+  "versioning": null,
+  "lifecycle_config": {
+    "rule": [
+      {
+        "action": {
+          "type": "Delete"
+        },
+        "condition": {
+          "age": 14,
+          "matchesPrefix": [
+            "backups/"
+          ]
+        }
+      },
+      {
+        "action": {
+          "type": "Delete"
+        },
+        "condition": {
+          "daysSinceNoncurrentTime": 7,
+          "isLive": false
+        }
+      }
+    ]
+  },
+  "public_access_prevention": "enforced"
+}
+### artifact registry images (immutable tags)
+Encryption: Google-managed key
+Repository Size: 482.146MB
+dockerConfig:
+  immutableTags: true
+format: DOCKER
+name: projects/ci-s23069584-6519-lab/locations/us-central1/repositories/ci-s23069584-6519-repo
+Listing items under project ci-s23069584-6519-lab, location us-central1, repository ci-s23069584-6519-repo.
+IMAGE: course-feedback
+TAGS: 
+CREATE_TIME: 2026-12-16T11:23:02
+IMAGE: course-feedback
+TAGS: 94f78d1cc88a906e45bd04565f34438404cd0e8e
+CREATE_TIME: 2026-12-16T11:23:02
+IMAGE: course-feedback
+TAGS: 
+### workload: deployment template (requests, limits, probes, security context)
+Pod Template:
+  Labels:       app=course-feedback
+                project=ci-s23069584-6519
+  Annotations:  kubectl.kubernetes.io/restartedAt: 2026-12-16T15:07:47Z
+  Containers:
+   app:
+    Image:      us-central1-docker.pkg.dev/ci-s23069584-6519-lab/ci-s23069584-6519-repo/course-feedback:42ae76ab7fc45b7a789df53af198675d94f4c4f9
+    Port:       8000/TCP
+    Host Port:  0/TCP
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:      100m
+      memory:   128Mi
+    Liveness:   http-get http://:http/healthz delay=10s timeout=1s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:http/readyz delay=5s timeout=1s period=5s #success=1 #failure=2
+    Startup:    http-get http://:http/healthz delay=0s timeout=1s period=3s #success=1 #failure=30
+    Environment Variables from:
+      app-config  ConfigMap  Optional: false
+    Environment:
+      DB_PASSWORD_FILE:  /secrets/DB_PASSWORD
+      SECRET_KEY_FILE:   /secrets/SECRET_KEY
+      GIT_SHA:           42ae76ab7fc45b7a789df53af198675d94f4c4f9
+      APP_VERSION:       42ae76a
+    Mounts:
+      /secrets from secrets (ro)
+      /tmp from tmp (rw)
+  Volumes:
+   secrets:
+    Type:        Secret (a volume populated by a Secret)
+    SecretName:  app-secrets
+    Optional:    false
+   tmp:
+    Type:                       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:                     
+    SizeLimit:                  <unset>
+  Topology Spread Constraints:  kubernetes.io/hostname:ScheduleAnyway when max skew 1 is exceeded for selector app=course-feedback
+                                topology.kubernetes.io/zone:ScheduleAnyway when max skew 1 is exceeded for selector app=course-feedback
+  Node-Selectors:               <none>
+  Tolerations:                  <none>
+Conditions:
+### workload: service, ingress, pdb, networkpolicy, hpa, topology spread
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+NAME                      TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)   AGE
+service/course-feedback   ClusterIP   10.43.147.77   <none>        80/TCP    6h5m
+NAME                                        CLASS     HOSTS   ADDRESS   PORTS   AGE
+ingress.networking.k8s.io/course-feedback   traefik   *                 80      6h5m
+NAME                                         MIN AVAILABLE   MAX UNAVAILABLE   ALLOWED DISRUPTIONS   AGE
+poddisruptionbudget.policy/course-feedback   1               N/A               1                     6h5m
+NAME                                                POD-SELECTOR          AGE
+networkpolicy.networking.k8s.io/only-from-ingress   app=course-feedback   6h5m
+NAME                                                  REFERENCE                    TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2         8         2          6h5m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+[{"labelSelector":{"matchLabels":{"app":"course-feedback"}},"maxSkew":1,"topologyKey":"topology.kubernetes.io/zone","whenUnsatisfiable":"ScheduleAnyway"},{"labelSelector":{"matchLabels":{"app":"course-feedback"}},"maxSkew":1,"topologyKey":"kubernetes.io/hostname","whenUnsatisfiable":"ScheduleAnyway"}]
+### cluster now
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+NAME                               STATUS   ROLES                  AGE     VERSION        ZONE
+ci-s23069584-6519-k3s-agent-1d69   Ready    <none>                 6h4m    v1.31.4+k3s1   us-central1-b
+ci-s23069584-6519-k3s-agent-2jzn   Ready    <none>                 8m47s   v1.31.4+k3s1   us-central1-b
+ci-s23069584-6519-k3s-agent-lrfq   Ready    <none>                 11m     v1.31.4+k3s1   us-central1-a
+ci-s23069584-6519-k3s-agent-s2q2   Ready    <none>                 9m56s   v1.31.4+k3s1   us-central1-a
+ci-s23069584-6519-k3s-server       Ready    control-plane,master   6h37m   v1.31.4+k3s1   us-central1-a
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE                               NOMINATED NODE   READINESS GATES
+course-feedback-5fd69b7c89-878lw   1/1     Running   0          7m57s   10.42.16.2   ci-s23069584-6519-k3s-agent-s2q2   <none>           <none>
+course-feedback-5fd69b7c89-gssvp   1/1     Running   0          8m16s   10.42.15.2   ci-s23069584-6519-k3s-agent-lrfq   <none>           <none>
+### terraform: state size, fmt, validate
+resources in state: 137
+fmt: ok
+Success! The configuration is valid.

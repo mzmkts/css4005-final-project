@@ -1,0 +1,8 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+restoring backups/mysql/ci-s23069584-6519-db-primary-20261216T141511Z.sql.gz
+rows in campus_restore.items: 15373
+rows in campus.items:         15373
+RESTORE took 1 s (RTO budget 14400 s)

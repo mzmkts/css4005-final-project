@@ -1,0 +1,59 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+### grants
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+Grants for app_rw@10.88.10.%
+GRANT USAGE ON *.* TO `app_rw`@`10.88.10.%`
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, INDEX, ALTER ON `campus`.* TO `app_rw`@`10.88.10.%`
+Grants for app_ro@10.88.10.%
+GRANT USAGE ON *.* TO `app_ro`@`10.88.10.%`
+GRANT SELECT ON `campus`.* TO `app_ro`@`10.88.10.%`
+Grants for admin@localhost
+GRANT USAGE ON *.* TO `admin`@`localhost`
+GRANT ALL PRIVILEGES ON `campus`.* TO `admin`@`localhost`
+### app_ro: INSERT must be DENIED (run from a k3s node, the only allowed source)
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+--------------
+INSERT INTO items(title,description) VALUES('x','y')
+--------------
+ERROR 1142 (42000) at line 1: INSERT command denied to user 'app_ro'@'10.88.10.10' for table 'items'
+(denied as expected)
+### app_rw: DROP DATABASE must be DENIED
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+--------------
+DROP DATABASE campus
+--------------
+ERROR 1044 (42000) at line 1: Access denied for user 'app_rw'@'10.88.10.%' to database 'campus'
+(denied as expected)
+### weak password must be REJECTED by validate_password (min length 15 + symbol)
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+ERROR 1819 (HY000) at line 1: Your password does not satisfy the current policy requirements
+(rejected: too short)
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+ERROR 1819 (HY000) at line 1: Your password does not satisfy the current policy requirements
+(rejected: no symbol)
+### app password checker endpoint
+{"ok":false,"min_length":15,"require_symbol":true,"rules":{"min_length":false,"has_upper":true,"has_lower":true,"has_digit":true,"has_symbol":true,"not_common":true}}
+{"ok":true,"min_length":15,"require_symbol":true,"rules":{"min_length":true,"has_upper":true,"has_lower":true,"has_digit":true,"has_symbol":true,"not_common":true}}
+### DB port from the internet (your laptop) must TIME OUT
+bash: connect: No route to host
+bash: line 1: /dev/tcp/10.88.20.10/3306: No route to host
+unreachable (good)
+### DB port from the public tier: no VM lives in the public subnet; the policy rule db_deny blocks any source outside app/db subnets

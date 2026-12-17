@@ -1,0 +1,33 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+items before: 100
+T0 15:06:23 stopping primary
+Stopping instance(s) ci-s23069584-6519-db-primary...
+................................................................done.
+Updated [https://compute.googleapis.com/compute/v1/projects/ci-s23069584-6519-lab/zones/us-central1-a/instances/ci-s23069584-6519-db-primary].
+promoting replica
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+promoted: read_only=0
+moving DNS record to the replica
+NAME: db.ci-s23069584-6519.internal.
+TYPE: A
+TTL: 30
+DATA: 10.88.20.11
+restarting pods so they open new connections
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+deployment.apps/course-feedback restarted
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+Waiting for deployment "course-feedback" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "course-feedback" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "course-feedback" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "course-feedback" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "course-feedback" rollout to finish: 1 old replicas are pending termination...
+deployment "course-feedback" successfully rolled out
+items after: 100  (data loss = 0 rows)
+RESULT: failover took 108 s  (RTO budget 14400 s)
+write test on the new primary:
+{"title":"after failover","description":"","id":15374,"created_at":"2026-12-16T15:08:11.790990","attachment_name":null}
+To fail back: start ci-s23069584-6519-db-primary, re-seed it from the new primary (or rebuild with terraform) and move the DNS record back.

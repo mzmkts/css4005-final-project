@@ -57,6 +57,10 @@ spec:
               app: course-feedback
       containers:
         - name: app
+          lifecycle:
+            preStop:
+              exec:
+                command: ["sleep", "10"]   # keep serving while Traefik/LB drop this endpoint (avoids a 502 at pod termination)
           image: ${IMAGE}
           imagePullPolicy: IfNotPresent # tags are immutable (git SHA)
           ports:

@@ -1,0 +1,46 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+draining: node/ci-s23069584-6519-k3s-agent-1d69 
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+node/ci-s23069584-6519-k3s-agent-1d69 cordoned
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+node/ci-s23069584-6519-k3s-agent-1d69 already cordoned
+evicting pod app/course-feedback-7dc9488584-m2gg4
+evicting pod kube-system/traefik-57b79cf995-v7mjt
+pod/course-feedback-7dc9488584-m2gg4 evicted
+pod/traefik-57b79cf995-v7mjt evicted
+node/ci-s23069584-6519-k3s-agent-1d69 drained
+15:00:16 200
+15:00:18 200
+15:00:21 200
+15:00:23 200
+15:00:25 200
+15:00:27 200
+15:00:30 200
+15:00:32 200
+15:00:34 200
+15:00:36 200
+15:00:39 200
+15:00:41 200
+15:00:43 200
+15:00:46 200
+15:00:48 200
+15:00:51 200
+15:00:53 200
+15:00:56 200
+15:00:58 200
+15:01:00 200
+15:01:02 200
+15:01:05 200
+15:01:07 200
+15:01:09 200
+15:01:12 200
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+NAME                               READY   STATUS    RESTARTS       AGE     IP           NODE                           NOMINATED NODE   READINESS GATES
+course-feedback-7dc9488584-jp5f4   1/1     Running   0              70s     10.42.0.16   ci-s23069584-6519-k3s-server   <none>           <none>
+course-feedback-7dc9488584-srxzn   1/1     Running   1 (169m ago)   3h18m   10.42.0.12   ci-s23069584-6519-k3s-server   <none>           <none>

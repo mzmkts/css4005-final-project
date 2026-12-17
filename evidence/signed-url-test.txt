@@ -1,0 +1,13 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+item id: 15375
+{"title":"signed url test","description":"attachment","id":15375,"created_at":"2026-12-16T15:16:21","attachment_name":"hello.txt"}
+redirect to: https://storage.googleapis.com/ci-s23069584-6519-files/items/15375/e2db81fbc331458f8dde2d47b57830f2?<signature hidden>
+X-Goog-Expires=300
+download now:
+hello from ci-s23069584-6519 15:16:21
+
+HTTP 200
+waiting 310 s for the URL to expire ...
+download after expiry:
+HTTP 400

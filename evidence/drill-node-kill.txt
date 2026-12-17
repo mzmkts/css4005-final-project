@@ -1,0 +1,75 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+deleting ci-s23069584-6519-k3s-agent-lrfq (us-central1-a)
+14:56:08 200
+14:56:10 200
+14:56:12 200
+14:56:15 200
+14:56:17 200
+14:56:19 200
+14:56:21 200
+14:56:23 200
+14:56:26 200
+14:56:28 200
+14:56:30 200
+14:56:32 200
+14:56:35 200
+14:56:37 200
+14:56:39 200
+14:56:42 200
+14:56:44 200
+14:56:46 200
+14:56:49 200
+14:56:51 200
+14:56:54 200
+14:56:56 200
+14:56:59 200
+14:57:01 200
+14:57:03 200
+Deleted [https://www.googleapis.com/compute/v1/projects/ci-s23069584-6519-lab/zones/us-central1-a/instances/ci-s23069584-6519-k3s-agent-lrfq].
+14:57:05 200
+14:57:08 200
+14:57:10 200
+14:57:12 200
+14:57:14 200
+14:57:16 200
+14:57:19 200
+14:57:21 200
+14:57:23 200
+14:57:25 200
+14:57:28 200
+14:57:30 200
+14:57:33 200
+14:57:35 200
+14:57:38 200
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+NAME                               STATUS     ROLES                  AGE     VERSION        ZONE
+ci-s23069584-6519-k3s-agent-1d69   Ready      <none>                 4h35m   v1.31.4+k3s1   us-central1-b
+ci-s23069584-6519-k3s-agent-3xsx   NotReady   <none>                 5h5m    v1.31.4+k3s1   us-central1-a
+ci-s23069584-6519-k3s-agent-c35t   NotReady   <none>                 114m    v1.31.4+k3s1   us-central1-a
+ci-s23069584-6519-k3s-agent-jpd2   NotReady   <none>                 115m    v1.31.4+k3s1   us-central1-b
+ci-s23069584-6519-k3s-agent-lrfq   NotReady   <none>                 166m    v1.31.4+k3s1   us-central1-a
+ci-s23069584-6519-k3s-agent-z99x   NotReady   <none>                 166m    v1.31.4+k3s1   us-central1-b
+ci-s23069584-6519-k3s-server       Ready      control-plane,master   5h8m    v1.31.4+k3s1   us-central1-a
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+NAME                               READY   STATUS    RESTARTS       AGE     IP           NODE                               NOMINATED NODE   READINESS GATES
+course-feedback-7dc9488584-m2gg4   1/1     Running   0              58m     10.42.5.14   ci-s23069584-6519-k3s-agent-1d69   <none>           <none>
+course-feedback-7dc9488584-srxzn   1/1     Running   1 (166m ago)   3h14m   10.42.0.12   ci-s23069584-6519-k3s-server       <none>           <none>
+NAME: ci-s23069584-6519-k3s-agent-lrfq
+ZONE: us-central1-a
+STATUS: 
+HEALTH_STATE: UNKNOWN
+ACTION: RECREATING
+INSTANCE_TEMPLATE: ci-s23069584-6519-k3s-agent-20261216094721541600000005
+VERSION_NAME: 
+LAST_ERROR: 
+NAME: ci-s23069584-6519-k3s-agent-1d69
+ZONE: us-central1-b
+STATUS: RUNNING
+HEALTH_STATE: HEALTHY
+ACTION: NONE
+INSTANCE_TEMPLATE: ci-s23069584-6519-k3s-agent-20261216094721541600000005
+VERSION_NAME: 
+LAST_ERROR: 

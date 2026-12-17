@@ -1,0 +1,223 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+### snapshots (disk backups, RPO 4 h, retention 14 d)
+NAME: ci-s23069584-6519-d-us-central1-a-20261216124921-4jsko2vh
+SRC_DISK: ci-s23069584-6519-db-primary-data
+CREATION_TIMESTAMP: 2026-12-16T04:49:21.791-08:00
+STORAGE_BYTES: 7162304
+
+NAME: ci-s23069584-6519-d-us-central1-b-20261216124921-9mgbujst
+SRC_DISK: ci-s23069584-6519-db-replica-data
+CREATION_TIMESTAMP: 2026-12-16T04:49:21.868-08:00
+STORAGE_BYTES: 8754240
+### snapshot schedule policy
+NAME: ci-s23069584-6519-db-snapshots
+REGION: us-central1
+HOURS_IN_CYCLE: 4
+MAX_RETENTION_DAYS: 14
+### disks
+NAME: ci-s23069584-6519-db-primary
+ZONE: us-central1-a
+SIZE_GB: 20
+TYPE: pd-balanced
+RESOURCE_POLICIES: 
+
+NAME: ci-s23069584-6519-db-primary-data
+ZONE: us-central1-a
+SIZE_GB: 10
+TYPE: pd-balanced
+RESOURCE_POLICIES: ['ci-s23069584-6519-db-snapshots']
+
+NAME: ci-s23069584-6519-k3s-agent-lrfq
+ZONE: us-central1-a
+SIZE_GB: 20
+TYPE: pd-balanced
+RESOURCE_POLICIES: 
+
+NAME: ci-s23069584-6519-k3s-server
+ZONE: us-central1-a
+SIZE_GB: 20
+TYPE: pd-balanced
+RESOURCE_POLICIES: 
+
+NAME: ci-s23069584-6519-db-replica
+ZONE: us-central1-b
+SIZE_GB: 20
+TYPE: pd-balanced
+RESOURCE_POLICIES: 
+
+NAME: ci-s23069584-6519-db-replica-data
+ZONE: us-central1-b
+SIZE_GB: 10
+TYPE: pd-balanced
+RESOURCE_POLICIES: ['ci-s23069584-6519-db-snapshots']
+
+NAME: ci-s23069584-6519-k3s-agent-1d69
+ZONE: us-central1-b
+SIZE_GB: 20
+TYPE: pd-balanced
+RESOURCE_POLICIES: 
+### instances (no external IPs)
+NAME: ci-s23069584-6519-db-primary
+ZONE: us-central1-a
+MACHINE_TYPE: e2-small
+STATUS: TERMINATED
+INTERNAL_IP: 10.88.20.10
+EXTERNAL_IP: 
+
+NAME: ci-s23069584-6519-k3s-agent-lrfq
+ZONE: us-central1-a
+MACHINE_TYPE: e2-small
+STATUS: RUNNING
+INTERNAL_IP: 10.88.10.15
+EXTERNAL_IP: 
+
+NAME: ci-s23069584-6519-k3s-server
+ZONE: us-central1-a
+MACHINE_TYPE: e2-small
+STATUS: RUNNING
+INTERNAL_IP: 10.88.10.10
+EXTERNAL_IP: 
+
+NAME: ci-s23069584-6519-db-replica
+ZONE: us-central1-b
+MACHINE_TYPE: e2-small
+STATUS: RUNNING
+INTERNAL_IP: 10.88.20.11
+EXTERNAL_IP: 
+
+NAME: ci-s23069584-6519-k3s-agent-1d69
+ZONE: us-central1-b
+MACHINE_TYPE: e2-small
+STATUS: RUNNING
+INTERNAL_IP: 10.88.10.6
+EXTERNAL_IP: 
+### MIG autoscaler
+autoHealingPolicies:
+- healthCheck: https://www.googleapis.com/compute/v1/projects/ci-s23069584-6519-lab/global/healthChecks/ci-s23069584-6519-node-hc
+  initialDelaySec: 420
+name: ci-s23069584-6519-k3s-agents
+targetSize: 2
+ERROR: (gcloud.compute) Invalid choice: 'region-autoscalers'.
+Maybe you meant:
+  gcloud compute accelerator-types
+  gcloud compute addresses
+  gcloud compute advice
+  gcloud compute backend-buckets
+  gcloud compute backend-services
+  gcloud compute commitments
+  gcloud compute composite-health-checks
+  gcloud compute config-ssh
+  gcloud compute connect-to-serial-port
+  gcloud compute copy-files
+  gcloud compute diagnose
+  gcloud compute disk-types
+  gcloud compute disks
+  gcloud compute external-vpn-gateways
+  gcloud compute firewall-policies
+  gcloud compute firewall-rules
+  gcloud compute forwarding-rules
+  gcloud compute future-reservations
+  gcloud compute global-vm-extension-policies
+  gcloud compute health-aggregation-policies
+  gcloud compute health-checks
+  gcloud compute health-sources
+  gcloud compute hosts
+  gcloud compute http-health-checks
+  gcloud compute https-health-checks
+  gcloud compute image-views
+  gcloud compute images
+  gcloud compute instance-groups
+### artifact registry
+Listing items under project ci-s23069584-6519-lab, location us-central1, repository ci-s23069584-6519-repo.
+
+IMAGE: us-central1-docker.pkg.dev/ci-s23069584-6519-lab/ci-s23069584-6519-repo/course-feedback
+TAGS: 
+CREATE_TIME: 2026-12-16T11:23:02
+
+IMAGE: us-central1-docker.pkg.dev/ci-s23069584-6519-lab/ci-s23069584-6519-repo/course-feedback
+TAGS: 
+CREATE_TIME: 2026-12-16T11:23:02
+
+### secrets (names only)
+NAME: ci-s23069584-6519-db-admin
+CREATED: 2026-12-16T09:45:47
+
+NAME: ci-s23069584-6519-db-app-ro
+CREATED: 2026-12-16T09:45:45
+
+NAME: ci-s23069584-6519-db-app-rw
+CREATED: 2026-12-16T09:45:46
+
+NAME: ci-s23069584-6519-db-monitor
+CREATED: 2026-12-16T09:45:46
+
+NAME: ci-s23069584-6519-db-repl
+CREATED: 2026-12-16T09:45:46
+
+NAME: ci-s23069584-6519-k3s-token
+CREATED: 2026-12-16T09:45:45
+
+NAME: ci-s23069584-6519-secret-key
+CREATED: 2026-12-16T09:45:44
+### buckets
+NAME: ci-s23069584-6519-files
+LOCATION: US-CENTRAL1
+VERSIONING_ENABLED: True
+PUBLIC_ACCESS_PREVENTION: enforced
+
+NAME: ci-s23069584-6519-ops
+LOCATION: US-CENTRAL1
+VERSIONING_ENABLED: True
+PUBLIC_ACCESS_PREVENTION: enforced
+
+NAME: ci-s23069584-6519-tfstate
+LOCATION: US-CENTRAL1
+VERSIONING_ENABLED: True
+PUBLIC_ACCESS_PREVENTION: enforced
+### budget
+DISPLAY_NAME: budget-15
+UNITS: 15
+THRESHOLD_PERCENT: [0.5, 0.9, 1.0]
+### monitoring alert policies
+DISPLAY_NAME: ci-s23069584-6519 MySQL replication lag above 300 s
+ENABLED: True
+
+DISPLAY_NAME: ci-s23069584-6519 CPU above 80%
+ENABLED: True
+
+DISPLAY_NAME: ci-s23069584-6519 p95 latency above 1 s
+ENABLED: True
+
+DISPLAY_NAME: ci-s23069584-6519 5xx errors above 10/min
+ENABLED: True
+
+DISPLAY_NAME: ci-s23069584-6519 DB disk usage above 80%
+ENABLED: True
+### terraform output (no secret values)
+app_url = "https://136.68.150.73/ (self-signed certificate)"
+ci = {
+  "k3s_server" = "ci-s23069584-6519-k3s-server"
+  "service_account" = "ci-s23069584-6519-ci@ci-s23069584-6519-lab.iam.gserviceaccount.com"
+  "workload_identity_provider" = "projects/210986770457/locations/global/workloadIdentityPools/ci-s23069584-6519-gh/providers/github"
+  "zone" = "us-central1-a"
+}
+lb_ip = "136.68.150.73"
+registry_url = "us-central1-docker.pkg.dev/ci-s23069584-6519-lab/ci-s23069584-6519-repo"
+ssh_via_iap = {
+}
+### DNS record (after failover)
+NAME: ci-s23069584-6519.internal.
+TYPE: NS
+TTL: 21600
+RRDATAS: ['ns-gcp-private.googledomains.com.']
+
+NAME: ci-s23069584-6519.internal.
+TYPE: SOA
+TTL: 21600
+RRDATAS: ['ns-gcp-private.googledomains.com. cloud-dns-hostmaster.google.com. 1 21600 3600 259200 300']
+
+NAME: db.ci-s23069584-6519.internal.
+TYPE: A
+TTL: 30
+RRDATAS: ['10.88.20.11']

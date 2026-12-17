@@ -1,0 +1,33 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+NAME                               READY   STATUS    RESTARTS       AGE    IP           NODE                               NOMINATED NODE   READINESS GATES
+course-feedback-7dc9488584-n8ll9   1/1     Running   0              57m    10.42.11.4   ci-s23069584-6519-k3s-agent-lrfq   <none>           <none>
+course-feedback-7dc9488584-srxzn   1/1     Running   1 (107m ago)   135m   10.42.0.12   ci-s23069584-6519-k3s-server       <none>           <none>
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+deleting pod/course-feedback-7dc9488584-n8ll9
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+pod "course-feedback-7dc9488584-n8ll9" deleted
+13:59:14 200
+13:59:16 200
+13:59:19 200
+13:59:21 200
+13:59:23 200
+13:59:26 200
+13:59:28 200
+13:59:30 200
+13:59:32 200
+13:59:35 200
+13:59:37 200
+13:59:40 200
+13:59:42 200
+13:59:45 200
+13:59:47 200
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+NAME                               READY   STATUS    RESTARTS       AGE    IP           NODE                               NOMINATED NODE   READINESS GATES
+course-feedback-7dc9488584-m2gg4   1/1     Running   0              41s    10.42.5.14   ci-s23069584-6519-k3s-agent-1d69   <none>           <none>
+course-feedback-7dc9488584-srxzn   1/1     Running   1 (108m ago)   136m   10.42.0.12   ci-s23069584-6519-k3s-server       <none>           <none>

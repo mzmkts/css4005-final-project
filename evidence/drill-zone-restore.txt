@@ -1,0 +1,17 @@
+[environment: untagged] Read more to tag: g.co/cloud/project-env-tag.
+Updated property [core/project].
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+node/ci-s23069584-6519-k3s-agent-1d69 uncordoned
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+deployment.apps/course-feedback restarted
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+NAME                               READY   STATUS        RESTARTS       AGE     IP           NODE                               NOMINATED NODE   READINESS GATES
+course-feedback-7dc9488584-jp5f4   1/1     Terminating   0              2m13s   10.42.0.16   ci-s23069584-6519-k3s-server       <none>           <none>
+course-feedback-7dc9488584-srxzn   1/1     Running       1 (170m ago)   3h19m   10.42.0.12   ci-s23069584-6519-k3s-server       <none>           <none>
+course-feedback-fd56b896f-5nhxj    0/1     Pending       0              0s      <none>       <none>                             <none>           <none>
+course-feedback-fd56b896f-mnpnn    1/1     Running       0              7s      10.42.5.15   ci-s23069584-6519-k3s-agent-1d69   <none>           <none>

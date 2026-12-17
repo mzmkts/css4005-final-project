@@ -1,0 +1,862 @@
+12:16:03
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 16%/50%   2     8     8     115m
+pod/course-feedback-7dc9488584-9zbxb   1/1   Running   0               6m9s
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (4m23s ago)   6m9s
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               6m24s
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               6m54s
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (3m34s ago)   6m39s
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (4m21s ago)   32m
+pod/course-feedback-7dc9488584-x2ddr   1/1   Running   1 (4m4s ago)    6m24s
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               33m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:16:32
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     8     115m
+pod/course-feedback-7dc9488584-9zbxb   1/1   Running   0               6m38s
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (4m52s ago)   6m38s
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               6m53s
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               7m23s
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (4m3s ago)    7m8s
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (4m50s ago)   33m
+pod/course-feedback-7dc9488584-x2ddr   1/1   Running   1 (4m33s ago)   6m53s
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               33m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:17:01
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     8     116m
+pod/course-feedback-7dc9488584-9zbxb   1/1   Running   0               7m7s
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (5m21s ago)   7m7s
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               7m22s
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               7m52s
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (4m32s ago)   7m37s
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (5m19s ago)   33m
+pod/course-feedback-7dc9488584-x2ddr   1/1   Running   1 (5m2s ago)    7m22s
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               34m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:17:30
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     8     116m
+pod/course-feedback-7dc9488584-9zbxb   1/1   Running   0               7m35s
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (5m49s ago)   7m35s
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               7m50s
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               8m20s
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (5m ago)      8m5s
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (5m47s ago)   34m
+pod/course-feedback-7dc9488584-x2ddr   1/1   Running   1 (5m30s ago)   7m50s
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               34m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:17:58
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 4%/50%   2     8     8     117m
+pod/course-feedback-7dc9488584-9zbxb   1/1   Running   0               8m3s
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (6m17s ago)   8m3s
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               8m18s
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               8m48s
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (5m28s ago)   8m33s
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (6m15s ago)   34m
+pod/course-feedback-7dc9488584-x2ddr   1/1   Running   1 (5m58s ago)   8m18s
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               35m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:18:26
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 4%/50%   2     8     8     117m
+pod/course-feedback-7dc9488584-9zbxb   1/1   Running   0               8m31s
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (6m45s ago)   8m31s
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               8m46s
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               9m16s
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (5m56s ago)   9m1s
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (6m43s ago)   35m
+pod/course-feedback-7dc9488584-x2ddr   1/1   Running   1 (6m26s ago)   8m46s
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               35m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:18:55
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     8     118m
+pod/course-feedback-7dc9488584-9zbxb   1/1   Running   0               9m
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (7m14s ago)   9m
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               9m15s
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               9m45s
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (6m25s ago)   9m30s
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (7m12s ago)   35m
+pod/course-feedback-7dc9488584-x2ddr   1/1   Running   1 (6m55s ago)   9m15s
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               36m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:19:22
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     7     118m
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (7m42s ago)   9m28s
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               9m43s
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               10m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (6m53s ago)   9m58s
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (7m40s ago)   36m
+pod/course-feedback-7dc9488584-x2ddr   1/1   Running   1 (7m23s ago)   9m43s
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               36m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:19:50
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     7     119m
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (8m10s ago)   9m56s
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               10m
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               10m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (7m21s ago)   10m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (8m8s ago)    36m
+pod/course-feedback-7dc9488584-x2ddr   1/1   Running   1 (7m51s ago)   10m
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               37m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:20:20
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     6     119m
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (8m38s ago)   10m
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               10m
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               11m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (7m49s ago)   10m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (8m36s ago)   37m
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               37m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:20:47
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     6     120m
+pod/course-feedback-7dc9488584-j6rcq   1/1   Running   1 (9m7s ago)    10m
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               11m
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               11m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (8m18s ago)   11m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (9m5s ago)    37m
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               37m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:21:16
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     5     120m
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               11m
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               12m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (8m46s ago)   11m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (9m33s ago)   38m
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               38m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:21:45
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     5     120m
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               12m
+pod/course-feedback-7dc9488584-mlf45   1/1   Running   0               12m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (9m15s ago)   12m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (10m ago)     38m
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               38m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:22:14
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     4     121m
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0               12m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (9m44s ago)   12m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (10m ago)     39m
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0               39m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:22:42
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     4     121m
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0             13m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (10m ago)   13m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (11m ago)   39m
+pod/course-feedback-7dc9488584-xzhrr   1/1   Running   0             39m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:23:11
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     4     122m
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0             13m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (10m ago)   13m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (11m ago)   40m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:23:40
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     3     122m
+pod/course-feedback-7dc9488584-kdqq7   1/1   Running   0             13m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (11m ago)   14m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (11m ago)   40m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:24:07
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     3     123m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (11m ago)   14m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (12m ago)   41m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:24:36
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     123m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (12m ago)   15m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (12m ago)   41m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:25:04
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     124m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (12m ago)   15m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (13m ago)   42m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:25:34
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     124m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (13m ago)   16m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (13m ago)   42m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:26:02
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     125m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (13m ago)   16m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (14m ago)   42m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:26:31
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     125m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (14m ago)   17m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (14m ago)   43m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:26:59
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     126m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (14m ago)   17m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (15m ago)   43m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:27:27
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     126m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (14m ago)   18m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (15m ago)   44m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:27:56
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     127m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (15m ago)   18m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (16m ago)   44m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:28:24
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     127m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (15m ago)   18m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (16m ago)   45m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:28:53
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     128m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (16m ago)   19m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (17m ago)   45m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:29:22
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     128m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (16m ago)   19m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (17m ago)   46m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:29:50
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     129m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (17m ago)   20m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (18m ago)   46m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:30:18
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     129m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (17m ago)   20m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (18m ago)   47m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:30:47
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     129m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (18m ago)   21m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (19m ago)   47m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:31:14
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     130m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (18m ago)   21m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (19m ago)   48m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:31:42
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     130m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (19m ago)   22m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (20m ago)   48m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:32:11
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     131m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (19m ago)   22m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (20m ago)   49m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:32:40
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     131m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (20m ago)   23m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (20m ago)   49m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:33:09
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 8%/50%   2     8     2     132m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (20m ago)   23m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (21m ago)   50m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:33:37
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     132m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (21m ago)   24m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (21m ago)   50m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:34:06
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     133m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (21m ago)   24m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (22m ago)   51m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:34:33
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     133m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (22m ago)   25m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (22m ago)   51m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:35:01
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     134m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (22m ago)   25m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (23m ago)   51m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:35:30
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     134m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (23m ago)   26m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (23m ago)   52m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:35:59
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     135m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (23m ago)   26m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (24m ago)   52m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:36:28
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     135m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (23m ago)   27m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (24m ago)   53m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:36:56
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     136m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (24m ago)   27m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (25m ago)   53m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:37:25
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     136m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (24m ago)   27m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (25m ago)   54m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:37:53
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     137m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (25m ago)   28m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (26m ago)   54m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:38:22
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     137m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (25m ago)   28m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (26m ago)   55m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:38:51
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     138m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (26m ago)   29m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (27m ago)   55m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:39:20
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     138m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (26m ago)   29m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (27m ago)   56m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:39:48
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     139m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (27m ago)   30m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (28m ago)   56m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:40:16
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     139m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (27m ago)   30m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (28m ago)   57m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:40:45
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     140m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (28m ago)   31m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (29m ago)   57m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:41:16
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     140m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (28m ago)   31m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (29m ago)   58m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:41:47
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     141m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (29m ago)   32m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (30m ago)   58m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:42:14
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     141m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (29m ago)   32m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (30m ago)   59m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:42:43
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     141m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (30m ago)   33m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (31m ago)   59m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:43:11
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     142m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (30m ago)   33m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (31m ago)   60m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:43:39
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     142m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (31m ago)   34m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (31m ago)   60m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:44:08
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     143m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (31m ago)   34m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (32m ago)   61m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:44:37
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     143m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (32m ago)   35m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (32m ago)   61m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:45:06
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     144m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (32m ago)   35m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (33m ago)   62m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:45:34
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     144m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (33m ago)   36m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (33m ago)   62m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:46:01
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     145m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (33m ago)   36m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (34m ago)   62m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:46:30
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     145m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (34m ago)   37m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (34m ago)   63m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:46:59
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     146m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (34m ago)   37m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (35m ago)   63m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:47:26
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     146m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (34m ago)   38m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (35m ago)   64m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:47:56
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     147m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (35m ago)   38m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (36m ago)   64m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:48:26
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     147m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (35m ago)   39m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (36m ago)   65m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:48:55
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     148m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (36m ago)   39m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (37m ago)   65m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:49:24
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     148m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (36m ago)   39m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (37m ago)   66m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:49:52
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     149m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (37m ago)   40m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (38m ago)   66m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:50:21
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     149m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (37m ago)   40m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (38m ago)   67m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:50:50
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     150m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (38m ago)   41m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (39m ago)   67m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:51:19
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     150m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (38m ago)   41m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (39m ago)   68m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:51:49
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     151m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (39m ago)   42m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (40m ago)   68m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:52:18
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     151m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (39m ago)   42m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (40m ago)   69m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:52:48
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     152m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (40m ago)   43m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (41m ago)   69m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:53:18
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     152m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (40m ago)   43m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (41m ago)   70m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:53:46
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     152m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (41m ago)   44m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (42m ago)   70m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:54:15
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     153m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (41m ago)   44m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (42m ago)   71m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:54:43
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     153m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (42m ago)   45m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (43m ago)   71m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:55:11
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     154m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (42m ago)   45m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (43m ago)   72m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:55:40
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 7%/50%   2     8     2     154m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (43m ago)   46m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (43m ago)   72m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:56:09
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     155m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (43m ago)   46m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (44m ago)   73m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:56:37
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     155m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (44m ago)   47m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (44m ago)   73m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:57:06
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 5%/50%   2     8     2     156m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (44m ago)   47m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (45m ago)   74m
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+5
+12:57:35
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+horizontalpodautoscaler.autoscaling/course-feedback   Deployment/course-feedback   cpu: 6%/50%   2     8     2     156m
+pod/course-feedback-7dc9488584-p2mpn   1/1   Running   1 (45m ago)   48m
+pod/course-feedback-7dc9488584-srxzn   1/1   Running   1 (45m ago)   74m
+Using private SSH key [/home/glemillov

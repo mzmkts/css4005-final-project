@@ -1,0 +1,224 @@
+### kubectl get nodes -L topology.kubernetes.io/zone
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+NAME                               STATUS   ROLES                  AGE    VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION         CONTAINER-RUNTIME          ZONE
+ci-s23069584-6519-k3s-agent-1d69   Ready    <none>                 84m    v1.31.4+k3s1   10.88.10.6    <none>        Debian GNU/Linux 12 (bookworm)   6.1.0-58-cloud-amd64   containerd://1.7.23-k3s2   us-central1-b
+ci-s23069584-6519-k3s-agent-3xsx   Ready    <none>                 115m   v1.31.4+k3s1   10.88.10.4    <none>        Debian GNU/Linux 12 (bookworm)   6.1.0-58-cloud-amd64   containerd://1.7.23-k3s2   us-central1-a
+ci-s23069584-6519-k3s-server       Ready    control-plane,master   118m   v1.31.4+k3s1   10.88.10.10   <none>        Debian GNU/Linux 12 (bookworm)   6.1.0-58-cloud-amd64   containerd://1.7.23-k3s2   us-central1-a
+### kubectl -n app get pods -o wide
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE                               NOMINATED NODE   READINESS GATES
+course-feedback-7dc9488584-srxzn   1/1     Running   0          4m22s   10.42.0.12   ci-s23069584-6519-k3s-server       <none>           <none>
+course-feedback-7dc9488584-xzhrr   1/1     Running   0          4m38s   10.42.3.11   ci-s23069584-6519-k3s-agent-3xsx   <none>           <none>
+### kubectl -n app get hpa
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+NAME              REFERENCE                    TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+course-feedback   Deployment/course-feedback   cpu: 6%/50%   2         8         2          86m
+### kubectl -n app rollout history deployment/course-feedback
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+deployment.apps/course-feedback 
+REVISION  CHANGE-CAUSE
+1         <none>
+2         <none>
+4         <none>
+5         <none>
+6         <none>
+
+### ss -tulpn (k3s server)
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+Netid State  Recv-Q Send-Q    Local Address:Port  Peer Address:PortProcess                                   
+udp   UNCONN 0      0               0.0.0.0:5355       0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=11))
+udp   UNCONN 0      0               0.0.0.0:8472       0.0.0.0:*                                             
+udp   UNCONN 0      0            127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=20))
+udp   UNCONN 0      0         127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=18))
+udp   UNCONN 0      0      10.88.10.10%ens4:68         0.0.0.0:*    users:(("systemd-network",pid=267,fd=18))
+udp   UNCONN 0      0                  [::]:5355          [::]:*    users:(("systemd-resolve",pid=376,fd=13))
+tcp   LISTEN 0      4096          127.0.0.1:10248      0.0.0.0:*    users:(("k3s-server",pid=1397,fd=171))   
+tcp   LISTEN 0      4096          127.0.0.1:10249      0.0.0.0:*    users:(("k3s-server",pid=1397,fd=207))   
+tcp   LISTEN 0      20            127.0.0.1:25         0.0.0.0:*    users:(("exim4",pid=715,fd=4))           
+tcp   LISTEN 0      4096          127.0.0.1:10256      0.0.0.0:*    users:(("k3s-server",pid=1397,fd=204))   
+tcp   LISTEN 0      4096          127.0.0.1:10257      0.0.0.0:*    users:(("k3s-server",pid=1397,fd=160))   
+tcp   LISTEN 0      4096          127.0.0.1:10258      0.0.0.0:*    users:(("k3s-server",pid=1397,fd=208))   
+tcp   LISTEN 0      4096          127.0.0.1:10259      0.0.0.0:*    users:(("k3s-server",pid=1397,fd=156))   
+tcp   LISTEN 0      4096          127.0.0.1:6444       0.0.0.0:*    users:(("k3s-server",pid=1397,fd=20))    
+tcp   LISTEN 0      4096         127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=21))
+tcp   LISTEN 0      4096            0.0.0.0:5355       0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=12))
+tcp   LISTEN 0      128             0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=870,fd=3))            
+tcp   LISTEN 0      4096          127.0.0.1:10010      0.0.0.0:*    users:(("containerd",pid=1422,fd=12))    
+tcp   LISTEN 0      128             0.0.0.0:20202      0.0.0.0:*    users:(("fluent-bit",pid=8098,fd=135))   
+tcp   LISTEN 0      4096      127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=376,fd=19))
+tcp   LISTEN 0      4096                  *:6443             *:*    users:(("k3s-server",pid=1397,fd=15))    
+tcp   LISTEN 0      20                [::1]:25            [::]:*    users:(("exim4",pid=715,fd=5))           
+tcp   LISTEN 0      4096               [::]:5355          [::]:*    users:(("systemd-resolve",pid=376,fd=14))
+tcp   LISTEN 0      128                [::]:22            [::]:*    users:(("sshd",pid=870,fd=4))            
+tcp   LISTEN 0      4096                  *:10250            *:*    users:(("k3s-server",pid=1397,fd=168))   
+tcp   LISTEN 0      4096                  *:20201            *:*    users:(("otelopscol",pid=8076,fd=4))     
+### systemctl status k3s
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+● k3s.service - Lightweight Kubernetes
+     Loaded: loaded (/etc/systemd/system/k3s.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-12-16 09:48:54 UTC; 1h 59min ago
+       Docs: https://k3s.io
+   Main PID: 1397 (k3s-server)
+      Tasks: 95
+     Memory: 887.7M
+        CPU: 11min 3.644s
+     CGroup: /system.slice/k3s.service
+             ├─ 1397 "/usr/local/bin/k3s server"
+             ├─ 1422 "containerd "
+             ├─ 2040 /var/lib/rancher/k3s/data/c3b3bbf39f70985bb27180c065eb5928b00f3fad75e5c614e8736017d239b9e0/bin/containerd-shim-runc-v2 -namespace k8s.io -id d2051afa4b160786d853232b53bd57713cde53750c08a9d56ac862aa72b97aa6 -address /run/k3s/containerd/containerd.sock
+             ├─ 2110 /var/lib/rancher/k3s/data/c3b3bbf39f70985bb27180c065eb5928b00f3fad75e5c614e8736017d239b9e0/bin/containerd-shim-runc-v2 -namespace k8s.io -id a7ec60a02b37f886e5ff0358d5aae46e771b69d320120dd0eef5e67e088c61c9 -address /run/k3s/containerd/containerd.sock
+             ├─ 3201 /var/lib/rancher/k3s/data/c3b3bbf39f70985bb27180c065eb5928b00f3fad75e5c614e8736017d239b9e0/bin/containerd-shim-runc-v2 -namespace k8s.io -id 2963583ab401bbb6adbdd58c49b455ce804a4f8278c894468475d709d6867e5f -address /run/k3s/containerd/containerd.sock
+             ├─21875 /var/lib/rancher/k3s/data/c3b3bbf39f70985bb27180c065eb5928b00f3fad75e5c614e8736017d239b9e0/bin/containerd-shim-runc-v2 -namespace k8s.io -id 596bb9a5f8121ce87cd19f9876c47d1fa396a830021e6c2f44868cf261917832 -address /run/k3s/containerd/containerd.sock
+### ss -tulpn (db primary)
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+Netid State  Recv-Q Send-Q    Local Address:Port  Peer Address:PortProcess                                   
+udp   UNCONN 0      0             127.0.0.1:323        0.0.0.0:*    users:(("chronyd",pid=1274,fd=5))        
+udp   UNCONN 0      0         127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=367,fd=13))
+udp   UNCONN 0      0      10.88.20.10%ens4:68         0.0.0.0:*    users:(("systemd-network",pid=361,fd=15))
+udp   UNCONN 0      0                 [::1]:323           [::]:*    users:(("chronyd",pid=1274,fd=6))        
+tcp   LISTEN 0      128             0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=848,fd=3))            
+tcp   LISTEN 0      100             0.0.0.0:3306       0.0.0.0:*    users:(("mysqld",pid=4827,fd=16))        
+tcp   LISTEN 0      4096      127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=367,fd=14))
+tcp   LISTEN 0      128             0.0.0.0:20202      0.0.0.0:*    users:(("fluent-bit",pid=4449,fd=249))   
+tcp   LISTEN 0      128                [::]:22            [::]:*    users:(("sshd",pid=848,fd=4))            
+tcp   LISTEN 0      4096                  *:20201            *:*    users:(("otelopscol",pid=4472,fd=4))     
+### systemctl status mysql (primary)
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+● mysql.service - MySQL Community Server
+     Loaded: loaded (/lib/systemd/system/mysql.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-12-16 09:58:10 UTC; 1h 50min ago
+    Process: 4817 ExecStartPre=/usr/share/mysql/mysql-systemd-start pre (code=exited, status=0/SUCCESS)
+   Main PID: 4827 (mysqld)
+     Status: "Server is operational"
+      Tasks: 39 (limit: 2302)
+     Memory: 379.7M
+        CPU: 1min 12.470s
+     CGroup: /system.slice/mysql.service
+             └─4827 /usr/sbin/mysqld
+
+Dec 16 09:58:08 ci-s23069584-6519-db-primary systemd[1]: Starting MySQL Community Server...
+Dec 16 09:58:10 ci-s23069584-6519-db-primary systemd[1]: Started MySQL Community Server.
+### replication status (replica)
+Using private SSH key [/home/glemillov/.ssh/google_compute_engine] to log in.
+WARNING: 
+
+To increase the performance of the tunnel, consider installing NumPy. For instructions,
+please see https://cloud.google.com/iap/docs/using-tcp-forwarding#increasing_the_tcp_upload_bandwidth
+
+                  Source_Host: 10.88.20.10
+           Replica_IO_Running: Yes
+          Replica_SQL_Running: Yes
+        Seconds_Behind_Source: 0
+    Replica_SQL_Running_State: Replica has read all relay log; waiting for more updates
+            Executed_Gtid_Set: e79135be-f935-11f1-b217-42010a58140a:1-14
+### snapshots
+WARNING: The following filter keys were not present in any resource : name, sourceDisk
+### firewall rules
+NAME: ci-s23069584-6519-allow-app-to-db
+DIRECTION: INGRESS
+PRIORITY: 1000
+SOURCE_RANGES: 
+SOURCE_SERVICE_ACCOUNTS: ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com
+TARGET_SERVICE_ACCOUNTS: ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ALLOW: tcp:3306
+
+NAME: ci-s23069584-6519-allow-db-replication
+DIRECTION: INGRESS
+PRIORITY: 1000
+SOURCE_RANGES: 
+SOURCE_SERVICE_ACCOUNTS: ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com
+TARGET_SERVICE_ACCOUNTS: ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ALLOW: tcp:3306
+
+NAME: ci-s23069584-6519-allow-iap-ssh
+DIRECTION: INGRESS
+PRIORITY: 1000
+SOURCE_RANGES: 35.235.240.0/20
+SOURCE_SERVICE_ACCOUNTS: 
+TARGET_SERVICE_ACCOUNTS: ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com,ci-s23069584-6519-db@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ALLOW: tcp:22
+
+NAME: ci-s23069584-6519-allow-k3s-internal
+DIRECTION: INGRESS
+PRIORITY: 1000
+SOURCE_RANGES: 
+SOURCE_SERVICE_ACCOUNTS: ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com
+TARGET_SERVICE_ACCOUNTS: ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ALLOW: icmp,tcp:6443,tcp:10250,tcp:30000-32767,udp:8472
+
+NAME: ci-s23069584-6519-allow-lb-to-nodes
+DIRECTION: INGRESS
+PRIORITY: 1000
+SOURCE_RANGES: 130.211.0.0/22,35.191.0.0/16
+SOURCE_SERVICE_ACCOUNTS: 
+TARGET_SERVICE_ACCOUNTS: ci-s23069584-6519-k3s@ci-s23069584-6519-lab.iam.gserviceaccount.com
+ALLOW: tcp:30080,tcp:10250
+
+NAME: ci-s23069584-6519-deny-all-ingress
+DIRECTION: INGRESS
+PRIORITY: 65000
+SOURCE_RANGES: 0.0.0.0/0
+SOURCE_SERVICE_ACCOUNTS: 
+TARGET_SERVICE_ACCOUNTS: 
+ALLOW: 
+### bucket settings
+lifecycle_config:
+  rule:
+  - action:
+      type: Delete
+    condition:
+      daysSinceNoncurrentTime: 30
+      isLive: false
+  - action:
+      storageClass: NEARLINE
+      type: SetStorageClass
+    condition:
+      age: 30
+      matchesStorageClass:
+      - STANDARD
+  - action:
+      type: AbortIncompleteMultipartUpload
+    condition:
+      age: 7
+public_access_prevention: enforced
+uniform_bucket_level_access: true

@@ -1,0 +1,40 @@
+### gcloud compute instances list
+Listed 0 items.
+### gcloud compute disks list
+Listed 0 items.
+### gcloud compute addresses list
+Listed 0 items.
+### gcloud compute forwarding-rules list
+Listed 0 items.
+### gcloud compute networks list
+NAME: default
+SUBNET_MODE: AUTO
+BGP_ROUTING_MODE: REGIONAL
+IPV4_RANGE: 
+GATEWAY_IPV4: 
+INTERNAL_IPV6_RANGE: 
+### gcloud storage buckets list
+---
+creation_time: 2026-12-16T08:57:25+0000
+default_storage_class: STANDARD
+generation: 1797411445401158044
+location: US-CENTRAL1
+location_type: region
+metageneration: 2
+name: ci-s23069584-6519-tfstate
+public_access_prevention: enforced
+soft_delete_policy:
+  effectiveTime: '2026-12-16T08:57:25.635000+00:00'
+  retentionDurationSeconds: '604800'
+storage_url: gs://ci-s23069584-6519-tfstate/
+uniform_bucket_level_access: true
+update_time: 2026-12-16T08:57:33+0000
+versioning_enabled: true
+### gcloud secrets list
+Listed 0 items.
+### gcloud artifacts repositories list
+Listing items under project ci-s23069584-6519-lab, across all locations.
+
+Listed 0 items.
+### gcloud dns managed-zones list
+Listed 0 items.
