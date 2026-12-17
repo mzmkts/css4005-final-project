@@ -17,3 +17,7 @@ paths = [
 [[allowlists]]
 description = "terraform plan/apply logs (values are redacted by terraform)"
 paths = ['''^terraform/(plan|apply)\.log$''']
+
+[[allowlists]]
+description = "command output saved as report evidence (terraform masks secret values; files reviewed before commit)"
+paths = ['''^evidence/''']
